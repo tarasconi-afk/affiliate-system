@@ -1,6 +1,6 @@
 {
-  "commit": "bad911385411418b3dca91aaa3e38d5d6424f6ef",
-  "gerado_em": "2026-11-28T10:35:12.075Z",
+  "commit": "75f23afa8bb822c59328518277fde59448c8b247",
+  "gerado_em": "2026-11-29T10:35:16.528Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 64.4 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 63.6 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de bad9113 + npm ci"
+      "msg": "checkout limpo de 75f23af + npm ci"
     },
     {
       "estado": "PASS",
@@ -134,14 +134,11 @@
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B07MMBKG7C",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0DRVGCVPD",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B00I3PODXE",
-    "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B076YGD5BZ",
-    "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0F2JMYPQ9",
     "/como-escolher-furadeira/ B07MMBKG7C",
     "/como-escolher-furadeira/ B084BJWNV6",
     "/como-escolher-furadeira/ B07JK2YZTY",
     "/como-escolher-furadeira/ B00I3PODXE",
-    "/como-escolher-furadeira/ B076YGD5BZ",
-    "/como-escolher-furadeira/ B0F2JMYPQ9",
+    "/como-escolher-furadeira/ B0GWLZYG3B",
     "/como-escolher-furadeira-para-concreto/ B084BJWNV6",
     "/como-escolher-furadeira-para-concreto/ B07JK2YZTY",
     "/como-escolher-serra-tico-tico/ B076KPD1DX",
@@ -173,15 +170,11 @@
     "/esmerilhadeira-qual-a-melhor/ B093G21YJ8",
     "/furadeira-ou-parafusadeira/ B07MMBKG7C",
     "/furadeira-ou-parafusadeira/ B00I3PODXE",
-    "/furadeira-ou-parafusadeira/ B076YGD5BZ",
-    "/furadeira-ou-parafusadeira/ B0F2JMYPQ9",
     "/furadeira-ou-parafusadeira/ B0GWLZYG3B",
     "/lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/ B0777LYKK6",
     "/lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/ B0BFFZ7XRR",
     "/mandril-10mm-ou-13mm/ B07MMBKG7C",
     "/mandril-10mm-ou-13mm/ B00I3PODXE",
-    "/mandril-10mm-ou-13mm/ B076YGD5BZ",
-    "/mandril-10mm-ou-13mm/ B0F2JMYPQ9",
     "/mandril-10mm-ou-13mm/ B0GWLZYG3B",
     "/nm-chave-de-impacto/ B0DRVGCVPD",
     "/parafusadeira-12v-ou-18v/ B07MMBKG7C",
@@ -189,13 +182,9 @@
     "/parafusadeira-12v-ou-18v/ B099NZQHRB",
     "/parafusadeira-brushless-ou-com-escovas/ B07MMBKG7C",
     "/parafusadeira-brushless-ou-com-escovas/ B00I3PODXE",
-    "/parafusadeira-brushless-ou-com-escovas/ B076YGD5BZ",
-    "/parafusadeira-brushless-ou-com-escovas/ B0F2JMYPQ9",
     "/parafusadeira-com-ou-sem-impacto/ B07MMBKG7C",
     "/parafusadeira-com-ou-sem-impacto/ B00I3PODXE",
-    "/parafusadeira-com-ou-sem-impacto/ B076YGD5BZ",
     "/parafusadeira-com-ou-sem-impacto/ B0DRVGCVPD",
-    "/parafusadeira-com-ou-sem-impacto/ B0F2JMYPQ9",
     "/parafusadeira-dewalt-dcd777-vale-a-pena/ B099NZQHRB",
     "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B00FAM1V7E",
     "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B07MMBKG7C",
@@ -203,8 +192,6 @@
     "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B00I3PODXE",
     "/parafusadeira-para-montar-moveis-como-escolher/ B07MMBKG7C",
     "/parafusadeira-para-montar-moveis-como-escolher/ B00I3PODXE",
-    "/parafusadeira-para-montar-moveis-como-escolher/ B076YGD5BZ",
-    "/parafusadeira-para-montar-moveis-como-escolher/ B0F2JMYPQ9",
     "/parafusadeira-para-montar-moveis-como-escolher/ B0GWLZYG3B",
     "/qual-disco-de-corte-para-ceramica/ B01FXEWXGQ",
     "/qual-disco-de-corte-para-ceramica/ B0BRYJ2JW5",
@@ -231,14 +218,12 @@
     "/torque-nm-parafusadeira/ B07MMBKG7C",
     "/torque-nm-parafusadeira/ B0DRVGCVPD",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B07MMBKG7C",
-    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B00I3PODXE",
-    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B076YGD5BZ",
-    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
+    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B00I3PODXE"
   ],
   "sitemap_urls": 47,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-bad9113.zip",
-    "sha256": "ebe7255146b64b8a93ea1a4c5bda721d89823e8526f3d67dcd620201272c6fc0",
+    "arquivo": "ferramenta-clara-v2-75f23af.zip",
+    "sha256": "d4ef2f25afed03fb185f1848b1c34c77df064f93e327a9d0fe662814f9d58c5e",
     "arquivos": 388
   },
   "arquivos": [
@@ -1724,13 +1709,13 @@
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "e802793dd6368ad6096711df718b2bd7cc656fce5c330a6755dbd8f798fdee77",
-      "bytes": 68802
+      "sha256": "9f571626a047a67a536d40f62fda5cf8e1674ef663540be18c027c7bb72a539c",
+      "bytes": 63677
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "db80a5732979b71965acd13ef18072d3c84870bdfb2b2b6d874f99683acd955f",
-      "bytes": 63807
+      "sha256": "14ebe3caa7f6f2bdf2a4317772285f356f148a854f98bb6e6505fac375d39366",
+      "bytes": 61253
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
@@ -1799,8 +1784,8 @@
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
-      "sha256": "12496d2dc3fdc1e08167b38931fd95119b27e4fba7d6bc2dd2d51e50af5dacbe",
-      "bytes": 46425
+      "sha256": "e1fbe17e6386ca7fba6bdaad3ae84eb519e47967a0f1999c7dd76f965d2ac8e5",
+      "bytes": 41300
     },
     {
       "caminho": "guias/index.html",
@@ -2069,8 +2054,8 @@
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
-      "sha256": "79a9bdade1a7a857b860f0463354773688de564f136fe4581a525e5cdbc5f9d9",
-      "bytes": 48095
+      "sha256": "1a51a25f531cc8fcc21ec409996a8fe5043f0202c78ae54359fbd15bce207919",
+      "bytes": 42970
     },
     {
       "caminho": "martelete-combinado-rompedor-demolidor/index.html",
@@ -2089,13 +2074,13 @@
     },
     {
       "caminho": "parafusadeira-brushless-ou-com-escovas/index.html",
-      "sha256": "08e29b29808da14b6bfaefcde9bf05156cfcf2cbf1569942b7db72e4709bf06b",
-      "bytes": 52266
+      "sha256": "c58b71075e655b6b8ee44fafb869b7c630a8b1d884566d5fa1ae8906bd291473",
+      "bytes": 47141
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
-      "sha256": "6576d05386b59d3f4969cc57f328ffc6516e12ba45d7da2ec660d09cbe6b02be",
-      "bytes": 60711
+      "sha256": "b026430d8add9e7cd1e990f84dffe99c0d55f626ac396bbcefbcb2f58d831f67",
+      "bytes": 55586
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
@@ -2109,8 +2094,8 @@
     },
     {
       "caminho": "parafusadeira-para-montar-moveis-como-escolher/index.html",
-      "sha256": "64756e925a6ff8c6d5b118ce7c7893da24a868e0f6b422df3e17acd369ee00d4",
-      "bytes": 61827
+      "sha256": "8ccc7faa3bb0aac372eaabea2c4810effa550e39aba8a4aae7a2ba01a9fa47c4",
+      "bytes": 56702
     },
     {
       "caminho": "privacidade/index.html",
@@ -2179,8 +2164,8 @@
     },
     {
       "caminho": "velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/index.html",
-      "sha256": "97a21f6be01077ac7f60ea5108fcb2d10e6757df03173bf84def9833c70c8182",
-      "bytes": 47914
+      "sha256": "a3e38049db2ac32d20b439916fcf4c8b4ad62966cc042371c1bb0aca74b35ef8",
+      "bytes": 42789
     }
   ],
   "rollback": "republicar o V1 a partir de 642004d (ou o ZIP do V1 gerado por scripts/artefato-v1.sh); ver docs/V2-DEPLOY.md"
