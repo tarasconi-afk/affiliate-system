@@ -1,6 +1,6 @@
 {
-  "commit": "75f23afa8bb822c59328518277fde59448c8b247",
-  "gerado_em": "2026-11-29T10:35:16.528Z",
+  "commit": "5e815098628831badbbacca217c37c46115c7cdb",
+  "gerado_em": "2026-11-30T18:37:17.415Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 63.6 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 62.7 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 75f23af + npm ci"
+      "msg": "checkout limpo de 5e81509 + npm ci"
     },
     {
       "estado": "PASS",
@@ -222,8 +222,8 @@
   ],
   "sitemap_urls": 47,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-75f23af.zip",
-    "sha256": "d4ef2f25afed03fb185f1848b1c34c77df064f93e327a9d0fe662814f9d58c5e",
+    "arquivo": "ferramenta-clara-v2-5e81509.zip",
+    "sha256": "d83522c5925be56060aeec48ce1c873f1250f2e89495a3f1986606bc8cbdd3ec",
     "arquivos": 388
   },
   "arquivos": [
@@ -1679,8 +1679,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "05ec2b3bc0f28434d94fc977c8c895078456dcb4c2726f7ccda06b82856d3828",
-      "bytes": 12054
+      "sha256": "5ed26556166e647c2aaa062ad6836fd9f31069c02c84dbdbfb6664a2d8e044d6",
+      "bytes": 12036
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -1789,8 +1789,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "e196260d8405507c6ae544e77bddc25cbea9f808ea333960a3a6823e08b0ae48",
-      "bytes": 74382
+      "sha256": "7c846c9f3f5353fc02b25548da7e72c8e4c2d3354573cf9c71103522d2a10c7d",
+      "bytes": 74364
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2039,8 +2039,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "253f7f5fc7635a7f7a6952ee2acf25d3d3f3c9362aa6097c8daba5d911e08a53",
-      "bytes": 90890
+      "sha256": "c744fbd3549f9112c17b631dff7220d6383b73133565341fe6878075df715701",
+      "bytes": 90945
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2119,8 +2119,8 @@
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "d836ee6387a72eacc08e4c673e810a90f489d96fbdd09a5ef1eb30a95778d607",
-      "bytes": 38076
+      "sha256": "2b7712240fd024ed117a2f1bb62221e2e1e0c6ef998822020615f7f1d3b5abf8",
+      "bytes": 38131
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
@@ -2129,7 +2129,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "e0399588f8f965ed0a5a4b2d146692d8d0c8e007f7bc1ecd1127ad6d35b44330",
+      "sha256": "e8a6bb59620d96c98e157d282c4faceb04cd6c2bbcb79b67ec3ad3be90a10621",
       "bytes": 5428
     },
     {
@@ -2149,8 +2149,8 @@
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "cf8827d03800cb1f14c233ac0120220bc3e04f06156012a7653c39f2600bb4e1",
-      "bytes": 48842
+      "sha256": "8cae1a766e5432e333e9bcf03b2b8adcb5b444aa393e924c55d600f17cabd9ed",
+      "bytes": 49008
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
