@@ -1,6 +1,6 @@
 {
-  "commit": "35e5a33cd0c77a18756ab565f52d35b9e41a56f2",
-  "gerado_em": "2026-12-01T10:35:32.180Z",
+  "commit": "d06ae9683ee6d3826d21ba987cc1ef9e835d4932",
+  "gerado_em": "2026-12-02T10:35:38.624Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 61.8 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 61.0 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 35e5a33 + npm ci"
+      "msg": "checkout limpo de d06ae96 + npm ci"
     },
     {
       "estado": "PASS",
@@ -213,9 +213,9 @@
   ],
   "sitemap_urls": 47,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-35e5a33.zip",
-    "sha256": "a68226bb287572faad9c890c7a776d0ce7028bbf00fcc85c0912b50ecc4c7f2f",
-    "arquivos": 388
+    "arquivo": "ferramenta-clara-v2-d06ae96.zip",
+    "sha256": "4a769702e5985c0b7a1ce556c74edd30ea9c4c7cd7117a9b0123e777fcb7ee22",
+    "arquivos": 389
   },
   "arquivos": [
     {
@@ -1207,6 +1207,11 @@
       "caminho": "_astro/pagina-serra-de-esquadria-ou-serra-de-bancada-qual-escolher.CUzzRIcp.webp",
       "sha256": "01f007335b87439504f766a309678a0736d19d587fe44054d313d05f35e51619",
       "bytes": 126674
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj.webp",
+      "sha256": "2da7950fd92e22f2838e8c5cb601333f917116dfe46599468e1fb9942b93d6a0",
+      "bytes": 138454
     },
     {
       "caminho": "_astro/pagina-serra-marmore-tamanhos-e-diferencas.CbLYix6C_1tkrnI.avif",
