@@ -1,6 +1,6 @@
 {
-  "commit": "f8607290f40a91591aab330cce1f5a31bd0c7c32",
-  "gerado_em": "2026-12-03T10:35:40.615Z",
+  "commit": "204b7ee8640b6c7af8d5686b1710ecfea708e937",
+  "gerado_em": "2026-12-03T11:42:34.383Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 60.2 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 60.1 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de f860729 + npm ci"
+      "msg": "checkout limpo de 204b7ee + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (48 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (51 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 87,
+  "scripts_executaveis_no_html": 93,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -196,6 +196,13 @@
     "/qual-disco-de-corte-para-ceramica/ B0D34NWW8Y",
     "/qual-disco-de-corte-para-ceramica/ B093G21YJ8",
     "/qual-serra-circular-comprar/ B07HFZ21PT",
+    "/serra-marmore-e-a-mesma-coisa-que-makita/ B0778THVV2",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0BRYJ2JW5",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0BZWMTYYL",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0GLFFPG1C",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0778THVV2",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0D34NWW8Y",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B093G21YJ8",
     "/serra-marmore-tamanhos-e-diferencas/ B0778THVV2",
     "/serra-marmore-tamanhos-e-diferencas/ B0D34NWW8Y",
     "/serra-marmore-tamanhos-e-diferencas/ B093G21YJ8",
@@ -217,11 +224,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B07MMBKG7C",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B00I3PODXE"
   ],
-  "sitemap_urls": 47,
+  "sitemap_urls": 50,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-f860729.zip",
-    "sha256": "9c6c2ef55674e98a607f0c5cb06cd5f612215d7a407e2377c07054dd0d409f8f",
-    "arquivos": 393
+    "arquivo": "ferramenta-clara-v2-204b7ee.zip",
+    "sha256": "cbb0dd28e0d38f186f73c8cdc653309b926d0999cd5b43d020b1a1993225be20",
+    "arquivos": 418
   },
   "arquivos": [
     {
@@ -1215,14 +1222,124 @@
       "bytes": 126674
     },
     {
-      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX.webp",
-      "sha256": "441abe761886c367389c4f2c770489663cf05aaf17b03034b75bf92bd34039af",
-      "bytes": 127518
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_1At0pu.webp",
+      "sha256": "39f9b899860baf03e937f336415305b4b56342abcf594b3d09dbbf735f5fddc3",
+      "bytes": 50226
     },
     {
-      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj.webp",
-      "sha256": "2da7950fd92e22f2838e8c5cb601333f917116dfe46599468e1fb9942b93d6a0",
-      "bytes": 138454
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_1LhVFu.avif",
+      "sha256": "a8c3352b7fbe32a077314fccec446edb46a57dbda3631589893a2a1506ae6f42",
+      "bytes": 8176
+    },
+    {
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_1j6ghd.avif",
+      "sha256": "e090919326137daeee9484a1892826df3cf9946b6c3b6664c6b261c8b8e21f5c",
+      "bytes": 44578
+    },
+    {
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_2uKrnj.webp",
+      "sha256": "353404e22fed81595db204141d8456e0e9e23f0c8756f7edff2ba81d31a1d062",
+      "bytes": 30402
+    },
+    {
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_HU5jE.webp",
+      "sha256": "ab5d2068a5e32b658a817fe92594023d6501e354d7d4af731cefe72fe216dd99",
+      "bytes": 15614
+    },
+    {
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_Z1hiod8.avif",
+      "sha256": "b702fa3280bd4409bc5cec36e9801b9ac7c1409e5c2e01915d939ab46e4c2692",
+      "bytes": 28266
+    },
+    {
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_Z1w3P4M.avif",
+      "sha256": "236fee13b025a910eb33a62b07a8adfb2db14f43f0712fc88905acafa37f851b",
+      "bytes": 16464
+    },
+    {
+      "caminho": "_astro/pagina-serra-de-esquadria-para-que-serve.C86ukcea_ZSnNOi.webp",
+      "sha256": "b546d03ec9bcddbe0b7f9870ae2f82bec2b3b90766de6fc8cb88afaceba94121",
+      "bytes": 82026
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_1a7nn9.webp",
+      "sha256": "0fc02e7883d0fbb0d2ef9c5f19dbf74b5d1a13257e1ff8eefb8e890a4879f50d",
+      "bytes": 116694
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_1ubhM1.webp",
+      "sha256": "aad7f1f63b58f7b1560e8fdcc227f52cd175a82abadb31c5dbf98a49fee582a1",
+      "bytes": 38594
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_2Fu9c.avif",
+      "sha256": "b199bcf5cc86e4b085c654d130be9831a8807d4c437e1e797fbb0051f9484757",
+      "bytes": 9304
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_Z1IcgH6.avif",
+      "sha256": "c3c751ebc9c04af17d2aae125145d3b76099c8c5f30a4f0897663552e4e81a84",
+      "bytes": 20609
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_Z1O85aC.webp",
+      "sha256": "c7ca8d5958b911a4cb77a6649db5e2961732195e735abf715a63209f7368af13",
+      "bytes": 17994
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_Z1vilPo.webp",
+      "sha256": "13e9927fac459c868e48396cd8611fc0e832afaa0c373a94c960051d074a4083",
+      "bytes": 67286
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_ZT58l0.avif",
+      "sha256": "c7404eaadd5f3322df8f25d58d03620850a88df2fa1c7e68181f1d40f7811955",
+      "bytes": 60995
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_nH0dJ.avif",
+      "sha256": "ffb8de26c928e7a11e9295973ed22461e9f1bd688a722a149eac8998627fafde",
+      "bytes": 37600
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_1PntOt.webp",
+      "sha256": "25e5bb70a870f50c4f9afef0e7220a05f912e4cf0adfb1d5f6a7e9af85c383a6",
+      "bytes": 16112
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_2bly8.avif",
+      "sha256": "73df134036ab3e5aed626ae997bec727dfcfcbf81bd6935c64712d0d170101ef",
+      "bytes": 66875
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_HpDxb.webp",
+      "sha256": "9f9f83e41c441878874e913ea14959f2f1407db7b7fd7d768cf3d901f50fd637",
+      "bytes": 38740
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_Z226kGX.avif",
+      "sha256": "bbf011c1e7e352364e62dbe8aad7eff562544c8063728cf5d0d8f10134a3a5fb",
+      "bytes": 21155
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_Z2aP3ru.webp",
+      "sha256": "6869b45b33b8775ad4aa979a14c8c84734ff403734faac72fda019091462333f",
+      "bytes": 71386
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_ZQHdeb.avif",
+      "sha256": "655fae16f9c1501971330b9f6a90ba7db1e87d9e5703fb2bac0176c3c4596c50",
+      "bytes": 40141
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_ZT8upF.avif",
+      "sha256": "6d5f8683d2023949f9b24ecfeb465a7bd7bd26090cfd92959eb58baeae8a7393",
+      "bytes": 8548
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_ZcvE3.webp",
+      "sha256": "210fc60bcf3a8e1cb2e390853adfaa8aa99e88af4e51edf7220315fa242b91b5",
+      "bytes": 127644
     },
     {
       "caminho": "_astro/pagina-serra-marmore-para-que-serve-e-como-escolher.DQ7u3fSk.webp",
@@ -1701,8 +1818,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "5ed26556166e647c2aaa062ad6836fd9f31069c02c84dbdbfb6664a2d8e044d6",
-      "bytes": 12036
+      "sha256": "7542f808d2abaf3ca89ab83ecbfc8b103ff6acc3602638f7edc41740173c1daa",
+      "bytes": 12243
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -1746,8 +1863,8 @@
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "afd331d9a3456b5ca78abc217a6e7a9fb4fa2c5c8da55375de76e05b000723ad",
-      "bytes": 46432
+      "sha256": "ac79b6943ed8fad8615e56bcd59b2255cc3b122498b37d3fc9463f897b7b0d7f",
+      "bytes": 46451
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -1766,28 +1883,28 @@
     },
     {
       "caminho": "disco-de-corte-diferencas-entre-tipos/index.html",
-      "sha256": "72886d21a29969dacb47899c5fbe4bfc892bf9fc0f98181282f3697e32ca51cd",
-      "bytes": 54737
+      "sha256": "8e0b21425cddd0dfbfc32fd4091b830db1b6941ad4f58f4d13de6ea8ed49e9d3",
+      "bytes": 54783
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "5cbae3819e42d6d7cff0ff105b6e1658fe1190de1297ad6eef462ac6427728f5",
-      "bytes": 40923
+      "sha256": "83643028c727eda2dfbf742e84050fb9e9e8d9822962d4aae176e85c0bbf5049",
+      "bytes": 40942
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "e1c9f07020df005da8b7f1faeaf7ab193867e579644ee1643babc7c66c8325c1",
-      "bytes": 51342
+      "sha256": "334577d26b0ae2b34c71869ede91f8a774381eb1f7973392e361f0b95b06639a",
+      "bytes": 51361
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "b5ba5951040c7c474520e77fefec4204d2cad4f58e451d6c239f987fef34e4a3",
-      "bytes": 50319
+      "sha256": "98373c2c81e2f38c912e706f8218dba2a32127b67e40c143333d7e46eba07dda",
+      "bytes": 50338
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "d4003eaa3847c982af87c07310e7d2968f9230d846c720782fa379334522f1ff",
-      "bytes": 51181
+      "sha256": "4f1c3e17b734b79a11e618526a14c37ef977babbaffc06986a881e590fe00698",
+      "bytes": 51295
     },
     {
       "caminho": "favicon.svg",
@@ -1811,8 +1928,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "7c846c9f3f5353fc02b25548da7e72c8e4c2d3354573cf9c71103522d2a10c7d",
-      "bytes": 74364
+      "sha256": "a0feb7a2c13c26bfcb0802c66df73385b2d4b01788b29c6726c2047fe2ff451d",
+      "bytes": 80349
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2061,8 +2178,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "9c3afe7a3dcb5e0669924a7f5249e6d286d9d26620a5ff29fe71a4569deea950",
-      "bytes": 90490
+      "sha256": "40e376cfbf054ac9a2f59eb772479aeccb2d2943ab809f3d8207826d59ba1bfe",
+      "bytes": 97989
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2126,13 +2243,13 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "474cd10f63b5f4134b2a0a5fef8f0cbe4e0b5196fbf64f09d75f9132754a2e97",
-      "bytes": 51920
+      "sha256": "3fc9e752232e9bddcc13afa534c8cb1b5b7dd2e2403ec4385f07677aecf2e6c1",
+      "bytes": 52186
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "af68e96e6da0269fc77d8a1890b039914cab9c2706afb061b31ed1edddd63c90",
-      "bytes": 51913
+      "sha256": "dd7fd3fc9c4413c289bc948b28c0adec6df2087a277748cbdca4df9472ae1e9c",
+      "bytes": 51932
     },
     {
       "caminho": "robots.txt",
@@ -2140,19 +2257,34 @@
       "bytes": 75
     },
     {
+      "caminho": "serra-de-esquadria-para-que-serve/index.html",
+      "sha256": "ecdbb19a2bce839229db6e202449eaf5b8766cdf7f73242646bd16fd27e42c18",
+      "bytes": 49190
+    },
+    {
+      "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
+      "sha256": "c3cd3077e6266322b33629078f67e396e47078c1a26a71faf286a84094903ed8",
+      "bytes": 38303
+    },
+    {
+      "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
+      "sha256": "002a047d3d45c720f1e804ecaf2f5fd894c54a666f3cd2a32beecd74daaeb872",
+      "bytes": 51787
+    },
+    {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "1a8f0044afb7be8643fff7ea104c1a4fc1d25cc87d9d99d76ef37b59cfd2929d",
-      "bytes": 38380
+      "sha256": "3c3d2eb8a39567f85f50773cfa35dfe800ac9f7e716a4576b4b7a8f1ed74c01d",
+      "bytes": 38523
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "3783738aece85f4de3333a4994a5426144d26999a5a0cac5911d6fbe84b65007",
-      "bytes": 39430
+      "sha256": "1fcb02c91da891184b109e8f0715c0b0340c804e25196ec642a571f7b1b77fd9",
+      "bytes": 39449
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "e8a6bb59620d96c98e157d282c4faceb04cd6c2bbcb79b67ec3ad3be90a10621",
-      "bytes": 5428
+      "sha256": "6c336c23c1440007dfac8b42817aad5103be02b38ba34310bf9c4af79e21cc22",
+      "bytes": 5804
     },
     {
       "caminho": "sobre/index.html",
@@ -2161,8 +2293,8 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "f115463703daddbd3b41a22c4784cacb39890c953f79db980f31e15b5503157c",
-      "bytes": 42409
+      "sha256": "c5c36fe3c28eaa3c700b26019cc02c8a232894d0af80fce01dae4225b7a52055",
+      "bytes": 42428
     },
     {
       "caminho": "tipos-de-brocas/index.html",
@@ -2171,13 +2303,13 @@
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "ad4a9e48746c9a345c2fde5ba8ba418d71a99ba04cfeb407efef1a197d3c5e84",
-      "bytes": 49257
+      "sha256": "fa534f893a4475736531f2c48853a371ec0d232abb39fd5d933482b19a89fecb",
+      "bytes": 49400
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
-      "sha256": "3c445918e9bd1d42417aa1df976f19bcc4d1e3dee4865dc1db6b3523a6131608",
-      "bytes": 55421
+      "sha256": "fcf41eeda29244641759a5ad34073ab30e5b48c6e992158ec074ee091111fde1",
+      "bytes": 55440
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
