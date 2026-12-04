@@ -1,6 +1,6 @@
 {
-  "commit": "652e98dd2bc8186f15e3ed3e39a754a0b318bfc2",
-  "gerado_em": "2026-12-04T10:36:15.453Z",
+  "commit": "67ca159a593b7379cbd7f8d0f549961a16561cea",
+  "gerado_em": "2026-12-04T14:29:06.465Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 652e98d + npm ci"
+      "msg": "checkout limpo de 67ca159 + npm ci"
     },
     {
       "estado": "PASS",
@@ -236,8 +236,8 @@
   ],
   "sitemap_urls": 50,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-652e98d.zip",
-    "sha256": "b10eede0e91d7cfa87b1cedd682010e33e8ac6a2862a46370d3895c98165a954",
+    "arquivo": "ferramenta-clara-v2-67ca159.zip",
+    "sha256": "55874e86724f0a14c6f6f1f6710dbac7e6329a4d648652ed29b35d85f1b71f73",
     "arquivos": 419
   },
   "arquivos": [
@@ -1833,8 +1833,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "7542f808d2abaf3ca89ab83ecbfc8b103ff6acc3602638f7edc41740173c1daa",
-      "bytes": 12243
+      "sha256": "0885681cfc4b72b04cb2dd24465390b8902ec074db1f5add65c280201760069f",
+      "bytes": 12248
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -1853,7 +1853,7 @@
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "3975e02c649b2c3ce8552b828ab787b25fc7bc3554040a7411387758be37c372",
+      "sha256": "47e4aec98ce2446e257acc2d773b603e6e60d9e5d4a414a31ac268f7fa13e451",
       "bytes": 61404
     },
     {
@@ -1868,12 +1868,12 @@
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "9ffce8485ce93ab17f23519b7c1e5e3b45f96dbd6985be2fb02f1a6457f5f05a",
+      "sha256": "c8644376664f495bbb48ee20c5dc605e0bf670e819bba4cbea68c7a10d94b903",
       "bytes": 63088
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "9caf569169cde65b25156fe0fc8802fe3a0cfb243212c2988b222ff3beb9542d",
+      "sha256": "780dca5b77b5bfc674f0540cf0e275cd43955996dc3aa965984e0b8a977a29bb",
       "bytes": 44766
     },
     {
@@ -1943,8 +1943,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "a0feb7a2c13c26bfcb0802c66df73385b2d4b01788b29c6726c2047fe2ff451d",
-      "bytes": 80349
+      "sha256": "098079d0c1c19fc30202130da73bfb017ec0d45ddfa4baf7f34a31693c8e4501",
+      "bytes": 80353
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2193,8 +2193,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "40e376cfbf054ac9a2f59eb772479aeccb2d2943ab809f3d8207826d59ba1bfe",
-      "bytes": 97989
+      "sha256": "c62b32e1b95a1e52ade65fe3da9ef5f7757ecec10015b9800b6903043d9f2806",
+      "bytes": 98031
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2278,8 +2278,8 @@
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "95cb8986ae1539feef1300739c5c1cef6f3734b4db1d053900c7d5084ea8d75f",
-      "bytes": 38947
+      "sha256": "9b09fbc4771cb7d4395bc9ff1b024c56e6d7ef80803f8dd3fb5bfdb1e55404d2",
+      "bytes": 38990
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
@@ -2288,8 +2288,8 @@
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "aa0601cba9723b971b25f74bf7921ff50bf0b33d462ded7199e4e4a39d5a0135",
-      "bytes": 39480
+      "sha256": "31cf2e0e6d7a1e922a352c5495da37fca94ff2ab5acfda45390ede3066a18c87",
+      "bytes": 39667
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
@@ -2298,7 +2298,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "6c336c23c1440007dfac8b42817aad5103be02b38ba34310bf9c4af79e21cc22",
+      "sha256": "ba66dda20c6cef02f619987f4a903edbee988a1e28d3c87d0d5c439dd9376975",
       "bytes": 5804
     },
     {
@@ -2313,13 +2313,13 @@
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "74652b0f70a328eeda4948cca8a888f667154eb82a6bbad898690255d8959da1",
+      "sha256": "4fbfc7e83c89bd57c4ec72c5b7b3c9f48bba36eb93164bb3ef45824ef555c904",
       "bytes": 63025
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "2a3c3f62ac2495e9b44af4d1fa1c90434bd6b38716435702e6591067e5babe35",
-      "bytes": 50357
+      "sha256": "d0569bf36e26697845c9e7bfadf6741ac5f6dbb55c8ce1b56c0bc8d1c8839518",
+      "bytes": 50400
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
