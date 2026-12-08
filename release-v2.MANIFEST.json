@@ -1,6 +1,6 @@
 {
-  "commit": "0cc46952d82e9e68a5782db0199f9ad920bf9814",
-  "gerado_em": "2026-12-08T10:35:39.746Z",
+  "commit": "2de7352618c69a78a3d569386d4a35ec4a4eba66",
+  "gerado_em": "2026-12-08T12:10:56.930Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 55.4 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 55.3 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 0cc4695 + npm ci"
+      "msg": "checkout limpo de 2de7352 + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (51 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (52 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 93,
+  "scripts_executaveis_no_html": 95,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -162,6 +162,8 @@
     "/mandril-10mm-ou-13mm/ B00I3PODXE",
     "/mandril-10mm-ou-13mm/ B076YGD5BZ",
     "/nm-chave-de-impacto/ B0DRVGCVPD",
+    "/o-que-e-serra-policorte-e-para-que-serve/ B0D1RJXL4S",
+    "/o-que-e-serra-policorte-e-para-que-serve/ B093G21YJ8",
     "/parafusadeira-brushless-ou-com-escovas/ B00I3PODXE",
     "/parafusadeira-brushless-ou-com-escovas/ B076YGD5BZ",
     "/parafusadeira-com-ou-sem-impacto/ B00I3PODXE",
@@ -208,11 +210,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B00I3PODXE",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B076YGD5BZ"
   ],
-  "sitemap_urls": 50,
+  "sitemap_urls": 51,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-0cc4695.zip",
-    "sha256": "bdf7bcea12458e3ef33c78b7e78e10c650bfd857cfe5665af54086c043b77340",
-    "arquivos": 424
+    "arquivo": "ferramenta-clara-v2-2de7352.zip",
+    "sha256": "3667d651cbf52dea27c2c2d7248f962aa6dcff2f476c461e3e17765422eacedf",
+    "arquivos": 432
   },
   "arquivos": [
     {
@@ -1041,9 +1043,44 @@
       "bytes": 65988
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe.webp",
-      "sha256": "8a17133c08dcf4d087d2d8d899db43320be9ef840f1259c6f85af5b20c4dcc49",
-      "bytes": 123144
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_15WYX5.avif",
+      "sha256": "7d897645567c26c70de7178dff658af353db63c79b5754eaba18a6e0abb005ab",
+      "bytes": 35806
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_1Rnn7u.webp",
+      "sha256": "b52f22e2e6c75c6a875e3c6121b990de7f9ae88eb97bef747c31a219b9bf1397",
+      "bytes": 110146
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_2wausU.avif",
+      "sha256": "57a42b762eeb9efc332616e070eab415525653e928f0a214fff4f41b7affa341",
+      "bytes": 8016
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_ElU96.webp",
+      "sha256": "288540c8a18992c321e0d45f75afbd30cef161cbb2363f54272fa4280f9a8d4d",
+      "bytes": 15712
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_KhIBC.avif",
+      "sha256": "d0390bc0109e6cd91d3b6799b448dcf72ccbb2b4803768823593c16a3fe8f813",
+      "bytes": 19049
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_Z16vPHc.webp",
+      "sha256": "1c23edf1d9bf3f737502e8d08e11bf54f2ad09d3a5028f26d3af0596a390991c",
+      "bytes": 35610
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_ZN2m63.webp",
+      "sha256": "ec3e5a9a05a9470f084f4be790e29a13d199f802de5dc7d3fdcae5b2df0cc91f",
+      "bytes": 62378
+    },
+    {
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_ZbO8AE.avif",
+      "sha256": "81ab035bf333a7581a1f353122543a89600eb1f1dabbf7a14ab6c85bc4da99cb",
+      "bytes": 60165
     },
     {
       "caminho": "_astro/pagina-parafusadeira-com-ou-sem-impacto.CHCf4p2w_1vFqIx.webp",
@@ -1942,8 +1979,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "098079d0c1c19fc30202130da73bfb017ec0d45ddfa4baf7f34a31693c8e4501",
-      "bytes": 80353
+      "sha256": "a531b01a08b040dd9f9cd709bf0d405aa77d7a9645093f76db2f4da14ea011a6",
+      "bytes": 82325
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2192,8 +2229,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "c62b32e1b95a1e52ade65fe3da9ef5f7757ecec10015b9800b6903043d9f2806",
-      "bytes": 98031
+      "sha256": "b26f910c6dfe290cd7170322afce38f4df043950a5cdb86a34b8f83b95724d50",
+      "bytes": 100503
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2219,6 +2256,11 @@
       "caminho": "nm-chave-de-impacto/index.html",
       "sha256": "ee62b51dcec2ed319b46f4baece2b280c67a2f02e7dce022baf3e96e967593c4",
       "bytes": 48252
+    },
+    {
+      "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
+      "sha256": "f86e2017b9068a527b4b7aa3864cb5e3178637acae73ba5c86c7b08918afebee",
+      "bytes": 39028
     },
     {
       "caminho": "parafusadeira-12v-ou-18v/index.html",
@@ -2297,8 +2339,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "ba66dda20c6cef02f619987f4a903edbee988a1e28d3c87d0d5c439dd9376975",
-      "bytes": 5804
+      "sha256": "5312f415472150f4eb44a7bf4a1da5f9a49878a8b4d1bba474ea2aa8801bfacd",
+      "bytes": 5930
     },
     {
       "caminho": "sobre/index.html",
