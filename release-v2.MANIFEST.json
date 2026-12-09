@@ -1,6 +1,6 @@
 {
-  "commit": "cdc5b874136e26efa33cf2ec10b1784fa750d2de",
-  "gerado_em": "2026-12-09T10:36:20.734Z",
+  "commit": "ba58f4d9ed317098b9c2eceedca4282449dfe96f",
+  "gerado_em": "2026-12-09T12:10:59.884Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de cdc5b87 + npm ci"
+      "msg": "checkout limpo de ba58f4d + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (52 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (53 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 95,
+  "scripts_executaveis_no_html": 97,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -208,6 +208,12 @@
     "/qual-disco-de-corte-para-ceramica/ B0BRYJ2JW5",
     "/qual-disco-de-corte-para-ceramica/ B0GLFFPG1C",
     "/qual-disco-de-corte-para-ceramica/ B0778THVV2",
+    "/qual-potencia-escolher-para-furadeira/ B07JQ9G1BD",
+    "/qual-potencia-escolher-para-furadeira/ B083DMSXSK",
+    "/qual-potencia-escolher-para-furadeira/ B084BJWNV6",
+    "/qual-potencia-escolher-para-furadeira/ B09FN9NVHY",
+    "/qual-potencia-escolher-para-furadeira/ B00TX9V56C",
+    "/qual-potencia-escolher-para-furadeira/ B07JK2YZTY",
     "/serra-de-esquadria-para-que-serve/ B0BCXG16GG",
     "/serra-marmore-e-a-mesma-coisa-que-makita/ B0778THVV2",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B01FXEWXGQ",
@@ -246,11 +252,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B076YGD5BZ",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 51,
+  "sitemap_urls": 52,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-cdc5b87.zip",
-    "sha256": "341ba495ed0d80fe5f1f1afbf38df2d2b742c5cd79fa5d1b0240a980afbf4eed",
-    "arquivos": 435
+    "arquivo": "ferramenta-clara-v2-ba58f4d.zip",
+    "sha256": "c213c4551a60182a7829266682b262b157a636cb6c28daf21276c272b1521441",
+    "arquivos": 443
   },
   "arquivos": [
     {
@@ -1239,9 +1245,44 @@
       "bytes": 120204
     },
     {
-      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9.webp",
-      "sha256": "acaf13a190239580aa7af1d0e1d5b8c73cd7b9811d3179abc2217079ac31eaed",
-      "bytes": 162288
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_1mbx0s.avif",
+      "sha256": "275c75f4c7b66351efc3ce425c359810cba4dbf9d9926659138bc900eae105da",
+      "bytes": 7125
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_28Mphr.webp",
+      "sha256": "81e08b946f4c1c29b6164d9920d943d00da17828a62fcfa17d5359882d6eecfc",
+      "bytes": 71492
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_29iEPP.avif",
+      "sha256": "62cbbfbfa3e6a494fffb82613d9b04c177fb1eb003827e7606359f399d9b22f4",
+      "bytes": 18060
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_2nfAVz.webp",
+      "sha256": "bbf454890251ed0bbce0671dece1a4ed02a1635d7e0e887baacf3dc82d5a462a",
+      "bytes": 144222
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_Z1YUKYc.webp",
+      "sha256": "2cd2b77345baecdde6293ac5ac1211633132c574ac79d21040301a3f10b934be",
+      "bytes": 14074
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_Z1cND8O.webp",
+      "sha256": "3363926757e09c7753667de577356b2b0bf29e990f03eaa57d35e1795e14f9a2",
+      "bytes": 36744
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_Zlb66y.avif",
+      "sha256": "e779ac5cb0b762ad49aca33ae3a26ebb3e6d29d6e49230d57188339a36e8068a",
+      "bytes": 74911
+    },
+    {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9_ZoEX4Q.avif",
+      "sha256": "8c233012a1cbcf8d856b73117a1aa79e7b22c65db590857a551e945b97204e83",
+      "bytes": 38535
     },
     {
       "caminho": "_astro/pagina-qual-serra-circular-comprar.12lH7feY_1IjGOn.avif",
@@ -1935,18 +1976,18 @@
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "979289ec0b1425d86ba0adc57a2fe7648ff5bb34c5f25f97f7aed350eff79a94",
-      "bytes": 44719
+      "sha256": "b3f47bc1cfe43d0c35aba4413c765b880ae5bd9c62956bb0d2912f7ccd0a472d",
+      "bytes": 44802
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "d6c6e949a6fc8b290a24dd932be7ff22c1b2245106220609429d781e299f122b",
-      "bytes": 64528
+      "sha256": "3fd85d7cfdfa2ddf26c1f3103f6a0b1e5d1195b84209837219cd30dbd5a41aaf",
+      "bytes": 64629
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
-      "sha256": "c51f30661fc6f91d13f26cd249436eede7423bdd9eaa5127e1226c9dfe1065cf",
-      "bytes": 34378
+      "sha256": "df944129bc5ca552b604771f3faaa02f7a53731c70ee7e69d024763519478fd9",
+      "bytes": 34461
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
@@ -1960,8 +2001,8 @@
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "743f8c78b6d6b45bbbbbdad5f2c4a1e6386ad6ef05a6f94a94b2e8ceabae97d0",
-      "bytes": 51304
+      "sha256": "e323a8fc0dc356abc112d0623c7efa7a7b4ce589e37638e9e9bbc15cbf9e00f0",
+      "bytes": 51387
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
@@ -2030,8 +2071,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "a531b01a08b040dd9f9cd709bf0d405aa77d7a9645093f76db2f4da14ea011a6",
-      "bytes": 82325
+      "sha256": "7282e48a60d41287dea320b74d4a3f0d72df710115c1e9a5b8c58a95de01bf47",
+      "bytes": 84276
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2280,8 +2321,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "b26f910c6dfe290cd7170322afce38f4df043950a5cdb86a34b8f83b95724d50",
-      "bytes": 100503
+      "sha256": "b33cab933389c9db0c3797c70a0cf2f5357fc51af5e2f0619c25a342241b5c64",
+      "bytes": 102942
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2354,6 +2395,11 @@
       "bytes": 52046
     },
     {
+      "caminho": "qual-potencia-escolher-para-furadeira/index.html",
+      "sha256": "f0bf1ae18d24cea5febb3ee06736744c7d0b0d91e957ba4f1c51ea1b5a6d1ecd",
+      "bytes": 62485
+    },
+    {
       "caminho": "qual-serra-circular-comprar/index.html",
       "sha256": "80b67378db8310ed71debce01e6d50337f951a053648426645a601696a24c6b2",
       "bytes": 50806
@@ -2390,8 +2436,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "5312f415472150f4eb44a7bf4a1da5f9a49878a8b4d1bba474ea2aa8801bfacd",
-      "bytes": 5930
+      "sha256": "54750b31f04fbd90e6f8c8d15d41000d44145ffaf19727641d41734ccfa566b2",
+      "bytes": 6053
     },
     {
       "caminho": "sobre/index.html",
@@ -2405,8 +2451,8 @@
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "2953a648a086b96ba405032f3841f4492ec16bc2813ab1655e2145c42e2040c4",
-      "bytes": 63523
+      "sha256": "83a386cafdb90ca2ec69f9f9f86eac4df9f11fdf29bc1827db50376b8589da65",
+      "bytes": 63624
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
