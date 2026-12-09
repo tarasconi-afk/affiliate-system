@@ -1,6 +1,6 @@
 {
-  "commit": "9a69f851af2bec560c28afb019eb570b7aeef030",
-  "gerado_em": "2026-12-08T16:01:17.987Z",
+  "commit": "cdc5b874136e26efa33cf2ec10b1784fa750d2de",
+  "gerado_em": "2026-12-09T10:36:20.734Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 55.2 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 54.2 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 9a69f85 + npm ci"
+      "msg": "checkout limpo de cdc5b87 + npm ci"
     },
     {
       "estado": "PASS",
@@ -124,6 +124,7 @@
   "ofertas_publicadas": [
     "/broca-ideal-para-furar-ferro/ B083DMSXSK",
     "/broca-ideal-para-furar-ferro/ B00TX9V56C",
+    "/broca-ideal-para-furar-parede/ B07JQ9G1BD",
     "/broca-ideal-para-furar-parede/ B083DMSXSK",
     "/broca-ideal-para-furar-parede/ B084BJWNV6",
     "/broca-ideal-para-furar-parede/ B09FN9NVHY",
@@ -136,12 +137,13 @@
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B076YGD5BZ",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0F2JMYPQ9",
     "/como-escolher-furadeira/ B076KPXF6P",
+    "/como-escolher-furadeira/ B07JQ9G1BD",
     "/como-escolher-furadeira/ B084BJWNV6",
     "/como-escolher-furadeira/ B09FN9NVHY",
     "/como-escolher-furadeira/ B076B93CHK",
     "/como-escolher-furadeira/ B07JK2YZTY",
-    "/como-escolher-furadeira/ B00I3PODXE",
     "/como-escolher-furadeira-para-concreto/ B076KPXF6P",
+    "/como-escolher-furadeira-para-concreto/ B07JQ9G1BD",
     "/como-escolher-furadeira-para-concreto/ B084BJWNV6",
     "/como-escolher-furadeira-para-concreto/ B09FN9NVHY",
     "/como-escolher-furadeira-para-concreto/ B076B93CHK",
@@ -227,11 +229,11 @@
     "/tamanhos-de-disco-de-corte/ B0GLFFPG1C",
     "/tamanhos-de-disco-de-corte/ B093G21YJ8",
     "/tipos-de-brocas/ B076KPXF6P",
+    "/tipos-de-brocas/ B07JQ9G1BD",
     "/tipos-de-brocas/ B083DMSXSK",
     "/tipos-de-brocas/ B084BJWNV6",
     "/tipos-de-brocas/ B09FN9NVHY",
     "/tipos-de-brocas/ B00TX9V56C",
-    "/tipos-de-brocas/ B07JK2YZTY",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B076KXWDWX",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B0778THVV2",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B0D34NWW8Y",
@@ -246,9 +248,9 @@
   ],
   "sitemap_urls": 51,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-9a69f85.zip",
-    "sha256": "e15cc870e8970236f2444c4d98abfdd9ed35f63d845b94c10127cccd013ac8ce",
-    "arquivos": 433
+    "arquivo": "ferramenta-clara-v2-cdc5b87.zip",
+    "sha256": "341ba495ed0d80fe5f1f1afbf38df2d2b742c5cd79fa5d1b0240a980afbf4eed",
+    "arquivos": 435
   },
   "arquivos": [
     {
@@ -1237,6 +1239,11 @@
       "bytes": 120204
     },
     {
+      "caminho": "_astro/pagina-qual-potencia-escolher-para-furadeira.W5TnHfY9.webp",
+      "sha256": "acaf13a190239580aa7af1d0e1d5b8c73cd7b9811d3179abc2217079ac31eaed",
+      "bytes": 162288
+    },
+    {
       "caminho": "_astro/pagina-qual-serra-circular-comprar.12lH7feY_1IjGOn.avif",
       "sha256": "f247c895cf87c738f7974af5317f8fa8b9a34418d293d04a86520434400e7c87",
       "bytes": 8526
@@ -1772,6 +1779,11 @@
       "bytes": 132112
     },
     {
+      "caminho": "_astro/produto-b07jq9g1bd.Bqehfnm4.webp",
+      "sha256": "4fd53544b379b7fbe5252fa71f6c337f92a45e5e786b051a9fb382b099792b9c",
+      "bytes": 119152
+    },
+    {
       "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK.webp",
       "sha256": "3c4964493c53196e9ae302705d01d9cc6bf1b615de86d1eedef4ab59fd9065f6",
       "bytes": 133710
@@ -1928,8 +1940,8 @@
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "c4af9dd209722b027583b3ad80b3202e9b8426efdf132ebb0ac51605b67183c5",
-      "bytes": 62083
+      "sha256": "d6c6e949a6fc8b290a24dd932be7ff22c1b2245106220609429d781e299f122b",
+      "bytes": 64528
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
@@ -1943,13 +1955,13 @@
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "e357591a339186ad2b41af368d096b6600294942c8e2a63aea751799576b78d0",
-      "bytes": 59405
+      "sha256": "81a9ca9a077276313c95e9d8c0855f021109a3747eedce7600ed7088904e30c0",
+      "bytes": 59379
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "3cdd55d3e3dd1985ee7f314b4f4c3ce9dc6c2275f67c56b17ebb7e4383edb89b",
-      "bytes": 48859
+      "sha256": "743f8c78b6d6b45bbbbbdad5f2c4a1e6386ad6ef05a6f94a94b2e8ceabae97d0",
+      "bytes": 51304
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
@@ -2393,8 +2405,8 @@
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "1c41563aabf9795d259e19203d8c6dfb2b94c213d3a2acc5825635737445c517",
-      "bytes": 63543
+      "sha256": "2953a648a086b96ba405032f3841f4492ec16bc2813ab1655e2145c42e2040c4",
+      "bytes": 63523
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
