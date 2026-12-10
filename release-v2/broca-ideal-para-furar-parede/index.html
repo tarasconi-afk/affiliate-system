@@ -61,7 +61,9 @@ Concreto e alvenaria.</q></li></ul></div></li><li id="fonte-10" data-astro-cid-f
 
         (function () { var U = HITS_URL; function s(o) { try { navigator.sendBeacon(U, new Blob([JSON.stringify(o)], { type: 'text/plain' })); } catch (e) {} }
           s({ e: 'pv', p: location.pathname, r: document.referrer });
-          document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('a[rel~="sponsored"]'); if (!a) return; var m = /\/dp\/([A-Z0-9]{10})/.exec(a.href); s({ e: 'aff', p: location.pathname, a: m ? m[1] : '', k: m ? 'produto' : /\/s\?/.test(a.href) ? 'busca' : 'outro' }); }, true);
+          function aff(ev) { if (ev.type === 'auxclick' && ev.button !== 1) return; var a = ev.target.closest && ev.target.closest('a[rel~="sponsored"]'); if (!a) return; var m = /\/dp\/([A-Z0-9]{10})/.exec(a.href); s({ e: 'aff', p: location.pathname, a: m ? m[1] : '', k: m ? 'produto' : /\/s\?/.test(a.href) ? 'busca' : 'outro' }); }
+          // 10/12: clique do meio (nova aba) não dispara 'click'; era clique na Amazon que o contador perdia.
+          document.addEventListener('click', aff, true); document.addEventListener('auxclick', aff, true);
         })();
       })();</script><!-- lab:contador:fim --></body></html><script>
   // Número de citação leva à fonte DENTRO da lista recolhida (04/11): abre o <details> antes de rolar até ela. Sem isso,
