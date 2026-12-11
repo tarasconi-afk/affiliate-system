@@ -1,6 +1,6 @@
 {
-  "commit": "b819c1ba082c8d69a1efbcd8aebc491007865e13",
-  "gerado_em": "2026-12-11T10:36:27.668Z",
+  "commit": "cd84cab9f350f958fb1901081d78778c64d983da",
+  "gerado_em": "2026-12-11T12:10:35.599Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de b819c1b + npm ci"
+      "msg": "checkout limpo de cd84cab + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (53 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (54 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 98,
+  "scripts_executaveis_no_html": 100,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -124,6 +124,9 @@
   "ofertas_publicadas": [
     "/bateria-parafusadeira-serve-em-outra-marca/ B07MMBKG7C",
     "/bosch-ou-makita-parafusadeira/ B07MMBKG7C",
+    "/broca-escalonada-para-que-serve-e-quando-usar/ B083DMSXSK",
+    "/broca-escalonada-para-que-serve-e-quando-usar/ B00TX9V56C",
+    "/broca-escalonada-para-que-serve-e-quando-usar/ B07V3WLFCZ",
     "/broca-ideal-para-furar-ferro/ B083DMSXSK",
     "/broca-ideal-para-furar-ferro/ B00TX9V56C",
     "/broca-ideal-para-furar-ferro/ B07V3WLFCZ",
@@ -273,11 +276,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B076YGD5BZ",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 52,
+  "sitemap_urls": 53,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-b819c1b.zip",
-    "sha256": "de1a11ba971264f2068c4b857a501ce00a78f7022167a52be0e08f40e68d0202",
-    "arquivos": 448
+    "arquivo": "ferramenta-clara-v2-cd84cab.zip",
+    "sha256": "fe8931e6c97d38b4f35769ea30a1f258e77c4ea5c257a49286d6925b2de2d020",
+    "arquivos": 456
   },
   "arquivos": [
     {
@@ -501,9 +504,44 @@
       "bytes": 43702
     },
     {
-      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV.webp",
-      "sha256": "aa1466238735e2a9b8dd8c2c07dd4c93e1e52cee033fbbe3613a5cb0e55bf8dd",
-      "bytes": 63358
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_1hGX0j.avif",
+      "sha256": "a39cdc072939a939ad03a2c30f76fcacda2671e940a61c2e2da1ab62b0a2f81f",
+      "bytes": 13817
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_1lR5WT.webp",
+      "sha256": "bdfc1d642a5b04c1d59862e9b5f38f30e8e1cc6a9808409bf7ec33b79dd0ca9f",
+      "bytes": 56532
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_1ofXb5.avif",
+      "sha256": "3c1801056bc2dbe20775a8224e33badd9fe1f040d3792043f74e87a054e3098c",
+      "bytes": 33965
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_2pENhB.avif",
+      "sha256": "19e35f24c0e3d7b20c9c3afd16150eabb0c523c00c1491e8ea913427fac2fb45",
+      "bytes": 6563
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_4YDHO.webp",
+      "sha256": "a71f5d3892bab319a529ff142e32f10419761a5eabe0720fa186f489a45e3439",
+      "bytes": 11090
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_Z12Xbyt.webp",
+      "sha256": "c25b947aabbe4aa4f1bc8390f67f97d5a7cd166e40a54db6af56e404573995c0",
+      "bytes": 22356
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_ZNKqOx.webp",
+      "sha256": "9cdf25ff44f79738b342bd2dfc496878832ebf93c4ec8c1ff024425f0fcf9b14",
+      "bytes": 36706
+    },
+    {
+      "caminho": "_astro/pagina-broca-escalonada-para-que-serve-e-quando-usar.DEte59RV_umonL.avif",
+      "sha256": "b3325b61b92fe6fe4436b5092e82b04a77caed809521f054f45f68c214ca414c",
+      "bytes": 22572
     },
     {
       "caminho": "_astro/pagina-broca-ideal-para-furar-ferro.DG7w7A0k_1ByH1a.avif",
@@ -2002,8 +2040,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "fe99e441441121056371c502d6e86234412baed5e0108bbc769c0afe022a2413",
-      "bytes": 12716
+      "sha256": "f0b1d030f27791fd4584a7f23632630a2f179fe7fa73606a0ad940e636f3d688",
+      "bytes": 12742
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2016,9 +2054,14 @@
       "bytes": 37921
     },
     {
+      "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
+      "sha256": "1e213cca8181f6701d61feeaab48d2d3953de0ff01106e670958129bf30bd44b",
+      "bytes": 48144
+    },
+    {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "74802c9b05a7306fbbbbfe36d25b6d354ad3e271a9168db346df58eafd5b54df",
-      "bytes": 47197
+      "sha256": "f755596e943015e46db23c8c76f4b8aabd3abe5570f9c8e7a4a737742eb97404",
+      "bytes": 47643
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
@@ -2027,8 +2070,8 @@
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
-      "sha256": "eba2ac151fe9538d693d624cb5d27c8f55b5f1f5e28173a18a843d3aa41a45d8",
-      "bytes": 36856
+      "sha256": "a7e5a4485f3b192c0079012897b8dc7bc6a26533aa330048e623950e1bbe29ce",
+      "bytes": 37302
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
@@ -2117,8 +2160,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "f293bf53a8d422f19ff73d54858bda5e43a34485fa3506e527e9d1643ec0d367",
-      "bytes": 84625
+      "sha256": "fc24f83c9e9d15ac13f643bc6259bc4677ece3c5b7cd4c6f311c2cc1a19aa932",
+      "bytes": 86691
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2367,8 +2410,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "fa6b7fb751db5dd3298bf2ddc7af2c9f1a668e85f87ccb55467b0bfc240267ce",
-      "bytes": 103291
+      "sha256": "838245d4cf88c5ada70ece949c75f4c46b885f53b2319b613c864d5ec96cdec8",
+      "bytes": 105863
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2442,8 +2485,8 @@
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
-      "sha256": "b25223184423f6cafa459e2558f9fa615b2bf10be998f4d7a6046228ad4464c3",
-      "bytes": 63706
+      "sha256": "84fa1a81b7eebe32ee7f86d8abaa6a6cead8774fa510a25807e4109a79bef72b",
+      "bytes": 63934
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
@@ -2482,8 +2525,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "787ae2bdb770755c0f0b5295b6370b43c53aa5c2e81dbdbcc73c8d90186eb3f5",
-      "bytes": 6043
+      "sha256": "874b849b81a4ccc1396a24b45e2f297a09c37f47298a0040856c8941b240cf3f",
+      "bytes": 6174
     },
     {
       "caminho": "sobre/index.html",
@@ -2492,8 +2535,8 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "49de26de804f845f7d9e4d51ab5d8ecb1e470ed6f727132a2e096c516a8e28d9",
-      "bytes": 43467
+      "sha256": "5e6df9453b102a38dbdfae21e60e289ebd2394b01d45b4d2783b9a23f81e0c7e",
+      "bytes": 43295
     },
     {
       "caminho": "tipos-de-brocas/index.html",
