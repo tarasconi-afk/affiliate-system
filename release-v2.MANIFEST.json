@@ -1,6 +1,6 @@
 {
-  "commit": "76efe2dd97068f9365a3485bdeeb9d72e38559bd",
-  "gerado_em": "2026-12-12T10:36:35.558Z",
+  "commit": "97c6f1fa51f9243731cb0035f221144ab8c2e167",
+  "gerado_em": "2026-12-12T15:32:48.492Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 51.0 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 50.9 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 76efe2d + npm ci"
+      "msg": "checkout limpo de 97c6f1f + npm ci"
     },
     {
       "estado": "PASS",
@@ -278,9 +278,9 @@
   ],
   "sitemap_urls": 53,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-76efe2d.zip",
-    "sha256": "535b11614684852aaff696d90f16c6527d8a7fdef24f7f4b51fa1c0dd04024f6",
-    "arquivos": 456
+    "arquivo": "ferramenta-clara-v2-97c6f1f.zip",
+    "sha256": "db7ea30e40b5eea7ca846d44cbaf93be704fd0e3f508e15c233743542ace4930",
+    "arquivos": 457
   },
   "arquivos": [
     {
@@ -1644,6 +1644,11 @@
       "bytes": 101880
     },
     {
+      "caminho": "_astro/pagina-tipos-de-broca-para-madeira-como-escolher.iXp17wUl.webp",
+      "sha256": "be72989c590926bd31d5effd2de81fd7d8a75f8467568c05019931755b51d9a1",
+      "bytes": 101286
+    },
+    {
       "caminho": "_astro/pagina-tipos-de-brocas.DVJBTtVe_1HB6m6.webp",
       "sha256": "4de2a13fe9b2f4be5667069f5d7cf3756c867286ae1be8f276c02e07d0e644c4",
       "bytes": 211780
@@ -2160,8 +2165,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "fc24f83c9e9d15ac13f643bc6259bc4677ece3c5b7cd4c6f311c2cc1a19aa932",
-      "bytes": 86691
+      "sha256": "737bf2d6740a46629e6a98a98cd4ff8bd1d2809fe0f3e62c89ce42a29eeda1ef",
+      "bytes": 86692
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2410,8 +2415,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "838245d4cf88c5ada70ece949c75f4c46b885f53b2319b613c864d5ec96cdec8",
-      "bytes": 105863
+      "sha256": "407c3330c57d9859e6823007fd08cdc9038bd2e83b7bf03da87016262f593ae9",
+      "bytes": 105864
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2465,8 +2470,8 @@
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
-      "sha256": "af7761f91f9eaf0f4cd018d1bcaa571778276c92a7408a8ac326f16f96d465cd",
-      "bytes": 40886
+      "sha256": "d4d3782c71cb06c4ededffb13a460b20c805ebf85247882f44f5a68c58988c0b",
+      "bytes": 40870
     },
     {
       "caminho": "parafusadeira-para-montar-moveis-como-escolher/index.html",
@@ -2525,7 +2530,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "874b849b81a4ccc1396a24b45e2f297a09c37f47298a0040856c8941b240cf3f",
+      "sha256": "f53016722b6ccf7cedb20dd662a9e912a0bf3c897bc4ec1004c05cda68d5d78a",
       "bytes": 6174
     },
     {
