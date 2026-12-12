@@ -1,6 +1,6 @@
 {
-  "commit": "cd84cab9f350f958fb1901081d78778c64d983da",
-  "gerado_em": "2026-12-11T12:10:35.599Z",
+  "commit": "76efe2dd97068f9365a3485bdeeb9d72e38559bd",
+  "gerado_em": "2026-12-12T10:36:35.558Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 52.0 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 51.0 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de cd84cab + npm ci"
+      "msg": "checkout limpo de 76efe2d + npm ci"
     },
     {
       "estado": "PASS",
@@ -278,8 +278,8 @@
   ],
   "sitemap_urls": 53,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-cd84cab.zip",
-    "sha256": "fe8931e6c97d38b4f35769ea30a1f258e77c4ea5c257a49286d6925b2de2d020",
+    "arquivo": "ferramenta-clara-v2-76efe2d.zip",
+    "sha256": "535b11614684852aaff696d90f16c6527d8a7fdef24f7f4b51fa1c0dd04024f6",
     "arquivos": 456
   },
   "arquivos": [
@@ -2055,8 +2055,8 @@
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
-      "sha256": "1e213cca8181f6701d61feeaab48d2d3953de0ff01106e670958129bf30bd44b",
-      "bytes": 48144
+      "sha256": "ab620bef989214cdf9e138249ebfcc58d0914398d515ceea8b1ccd0f19d17c95",
+      "bytes": 49110
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
@@ -2065,7 +2065,7 @@
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "fbde8da0cd3793a87920d6040671bff4c62647a2d11755ffcdf91895efe16b47",
+      "sha256": "ed9a102ff81c23b7e3eb3786415cae4c6fab64ed564818c5202a6b1d1835bbf2",
       "bytes": 64863
     },
     {
@@ -2085,7 +2085,7 @@
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "a757b1177bb7c90b7ee7100916efa93be685497516acc969e3506e4264471eef",
+      "sha256": "cff25c23bfcfc6ea62382bea3941cf4385358de5019bb9f76ee2088a2ceff35e",
       "bytes": 50352
     },
     {
@@ -2150,7 +2150,7 @@
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
-      "sha256": "0de145eb22a5baaacfc18fcfc3f07199ce6f8b1ee86548fd9295ee9e5d251f34",
+      "sha256": "48fc935d27b2bb513a710a053f0c4b6c1d55395125516841a01fb7f68531d2d3",
       "bytes": 63706
     },
     {
@@ -2485,7 +2485,7 @@
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
-      "sha256": "84fa1a81b7eebe32ee7f86d8abaa6a6cead8774fa510a25807e4109a79bef72b",
+      "sha256": "c71d8ad023e116f7333a33dcc33b684657e979cc4ea46ac2bf20bb0c270b231a",
       "bytes": 63934
     },
     {
