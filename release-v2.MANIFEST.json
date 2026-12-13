@@ -1,6 +1,6 @@
 {
-  "commit": "a354cdde54d660f5341ca2d7d14c48797cac6705",
-  "gerado_em": "2026-12-13T10:36:19.896Z",
+  "commit": "099c9bbc96cf867fcdaf4cebcd9d0da3c7404ceb",
+  "gerado_em": "2026-12-13T13:34:06.724Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 50.0 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 49.9 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de a354cdd + npm ci"
+      "msg": "checkout limpo de 099c9bb + npm ci"
     },
     {
       "estado": "PASS",
@@ -299,8 +299,8 @@
   ],
   "sitemap_urls": 53,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-a354cdd.zip",
-    "sha256": "b2e95ff9b25dd37f5ab455b1a5781f4691e40c3b4e2581ac2a0e5651ae0fee7f",
+    "arquivo": "ferramenta-clara-v2-099c9bb.zip",
+    "sha256": "b30d9499d2f5cd4f1318412872043cccf6202ce8d1052e8aeb1e014513e5f9f8",
     "arquivos": 460
   },
   "arquivos": [
@@ -2201,7 +2201,7 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "737bf2d6740a46629e6a98a98cd4ff8bd1d2809fe0f3e62c89ce42a29eeda1ef",
+      "sha256": "2b71e079bc070aa2ef4ab4afa3ebd9557e39669a92d234a196391ebcde2bcbca",
       "bytes": 86692
     },
     {
@@ -2451,7 +2451,7 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "407c3330c57d9859e6823007fd08cdc9038bd2e83b7bf03da87016262f593ae9",
+      "sha256": "51c472b2eda900b67d6748f3eb3ecd766d0c822842cf4e5b0c3e9accc1605915",
       "bytes": 105864
     },
     {
@@ -2466,8 +2466,8 @@
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
-      "sha256": "11c922c5ea3f54111ac5c0c1b9976a58c3a8c213ff8289000957aaea581df92f",
-      "bytes": 49613
+      "sha256": "ca8148b8b83317444b4baaefce67da2518eca3ea83725c475ad9ec0e6fcd4355",
+      "bytes": 49456
     },
     {
       "caminho": "martelete-combinado-rompedor-demolidor/index.html",
@@ -2566,7 +2566,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "f53016722b6ccf7cedb20dd662a9e912a0bf3c897bc4ec1004c05cda68d5d78a",
+      "sha256": "1091287cfbf675c83f67df8cf0f02c37611e965c784b430ee6a5b9658250a35d",
       "bytes": 6174
     },
     {
