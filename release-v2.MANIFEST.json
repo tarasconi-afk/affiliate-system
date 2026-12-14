@@ -1,6 +1,6 @@
 {
-  "commit": "ea39af30ead446cad74493cf589d13d7e115f913",
-  "gerado_em": "2026-12-14T12:11:55.698Z",
+  "commit": "fe3a8482e7d439e8df3c30a5558c26e18f3f3e5c",
+  "gerado_em": "2026-12-14T13:51:07.592Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 48.6 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 26.5 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de ea39af3 + npm ci"
+      "msg": "checkout limpo de fe3a848 + npm ci"
     },
     {
       "estado": "PASS",
@@ -307,8 +307,8 @@
   ],
   "sitemap_urls": 54,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-ea39af3.zip",
-    "sha256": "c5fe640465167f7c142d0094d2a5cd5728a23ea764d78f2afa0f12b9f218ad9e",
+    "arquivo": "ferramenta-clara-v2-fe3a848.zip",
+    "sha256": "eee8df3238a19047fcd9028007ad0f4c9b893c61ab4130d838e19dd8c4ec6c57",
     "arquivos": 471
   },
   "arquivos": [
@@ -2129,13 +2129,13 @@
     },
     {
       "caminho": "bateria-2ah-ou-4ah-parafusadeira/index.html",
-      "sha256": "1d3fc84716db8f192e478fafae12d3a078b0973d8f2cb2ce398ba88b29bb72fe",
-      "bytes": 34819
+      "sha256": "1abb5e9590de5580fe07a4928e1600d77197e1b9d6e4ea2ab4faa8f950c86b28",
+      "bytes": 34136
     },
     {
       "caminho": "bateria-parafusadeira-serve-em-outra-marca/index.html",
-      "sha256": "add9a67d2240782fcfaedc50fd445482100acb913d142f241167bd893a8fa58e",
-      "bytes": 55585
+      "sha256": "0930bc8e4018a2ef0b10bbd26601a5d35bce33c02f37be04a06edddf7b4f5587",
+      "bytes": 56496
     },
     {
       "caminho": "black-friday/index.html",
@@ -2144,53 +2144,53 @@
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
-      "sha256": "1c7488a83030341a92dd367256063a5f3b7e28ce2230627a2d590542e9171e89",
-      "bytes": 34573
+      "sha256": "5166162f5ed50edb6f20916ad5e23945cd659708a5f9ee386aa00dd2c268f1ca",
+      "bytes": 31896
     },
     {
       "caminho": "bosch-ou-makita-parafusadeira/index.html",
-      "sha256": "56689a82338f9bb7f91524093412feb4d59ee7f09f3a6545ef6315d217c2dcb6",
-      "bytes": 40360
+      "sha256": "f55fb1daa613c2439331e35b6a896abb285cc958fd2afc0878da38dc15f8308c",
+      "bytes": 40224
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
-      "sha256": "b5954eb8938a36f8f142f942b9a3eb9a7159db8e6d6b2d8660b12a1290841145",
-      "bytes": 51226
+      "sha256": "ac5c72a5dbf87384108555254cb204e089416385471b1c6772e643330dbbebb7",
+      "bytes": 50622
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "37cfb7714989b4f0ba5caabc44fe9fe8326e2842d5968bfdda414ad50fee7881",
-      "bytes": 49844
+      "sha256": "28cfbf5059ddebf56b4cd288b9cfd88a3f8362b7a59afc431a913ee320dff975",
+      "bytes": 49398
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "5618f27af74ba083c94c0d7cc46248cd83a472b8b5c219e52e54cd3f934514f8",
-      "bytes": 64863
+      "sha256": "3892491ec4b417882e968fbc425229de33e93dd298c9039cb37f602450c02965",
+      "bytes": 63567
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
-      "sha256": "e16d4516425c95e462209b8fd272a4170b945f2d3cdf7d4b9869151334e9e1ae",
-      "bytes": 39418
+      "sha256": "351d8a3a312e81de4b766cdc627791e42678723d7873f20c1249a356e15d6551",
+      "bytes": 38972
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "ee224878bc5c22e37a0f3f649ab4ee38dbd1646d323f1a07bcc09f5e48db6a32",
-      "bytes": 68632
+      "sha256": "451bbb95190fd85e70b35d63255a67bf9e9183f6f70ac587f87e63d4a8f6761e",
+      "bytes": 67701
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "771555ba34673b55013ef0fd781366b74ae79c62695bd36dd538df7fa27f14ac",
+      "sha256": "4feb35ca89dcdb1bb9a9004df53cb3c4fe3e5f98c63b25419739aba8c1ac21e1",
       "bytes": 61131
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "86088d2eb9ccf0761fffb7703211d80cb8b9b5117460998a0e9f8cb58c202764",
+      "sha256": "f36eb3211be1904ea5757440f237b522af19116905309d1946759e52f15156d2",
       "bytes": 50352
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "aed19e187f6fdd7c136d4d84fa009dac486346ea9d0769c9a2b3b933ec7510fd",
-      "bytes": 47780
+      "sha256": "54e12c594ed6cb503d2744642fc782c18e6685b6d026becaceaaefd333b62f94",
+      "bytes": 47783
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -2214,28 +2214,28 @@
     },
     {
       "caminho": "disco-de-corte-diferencas-entre-tipos/index.html",
-      "sha256": "621ecb032e8d4e994bc816bccf7fa91087e38c764f8d33606780093ba791507c",
-      "bytes": 55514
+      "sha256": "fc37c6635510bcf12684eb3c91642642d3b7a6697b584d31af40f56d358a5f5a",
+      "bytes": 55766
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "a906812f40b754afbf1d3a9aefb80ab7f570ba35aaa6ad8a019dec534392528f",
-      "bytes": 41673
+      "sha256": "337fa61fae22f73bebb7faddb22295cd59eb8160cb205e1efc558648243d9d98",
+      "bytes": 41948
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "50ed1e8b152310ccba5343ecd28f93b314cbe85fd490017571491c90bffefe64",
-      "bytes": 51184
+      "sha256": "8d19b275ff74d4c847f2b252ed8a834598522bde6cb51bb2f615326d16bb5760",
+      "bytes": 51152
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "90ce72dc4b78ce51aa0c0a5f2bb01619014cea5f73443209411613ffb2b6a6b5",
+      "sha256": "970843c83416acafe39bede3d35827623f44086dbabe384824d52825fea42427",
       "bytes": 51695
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "98e18b377858303f2450c1f9ae58f9e46c1e21bb40f77c25361dad583759c496",
-      "bytes": 52415
+      "sha256": "78ad6c6920d7e37da4653cb9acc6e18750cd692976ecca21964553ce6c197095",
+      "bytes": 51503
     },
     {
       "caminho": "favicon.svg",
@@ -2244,12 +2244,12 @@
     },
     {
       "caminho": "furadeira-com-fio-ou-a-bateria/index.html",
-      "sha256": "a4e321cd66a10406d331935f53978208d655c70b2b3ce58f37bf5a960edada21",
+      "sha256": "c8bc1e737dbdab1e6389fe213f6c70854ae778a0d65fe65fb20a27f5213e0ac6",
       "bytes": 40796
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
-      "sha256": "a13fefb972bca54def78928ffe7cd34d9cd255e8e048a79cd261a0f66602cd69",
+      "sha256": "2dd1e3a6d6d55223dd08cd1c33a0023647c194d23d47e510cbd70317fbe41057",
       "bytes": 63706
     },
     {
@@ -2519,58 +2519,58 @@
     },
     {
       "caminho": "makita-dhp482z-ferramenta-avulsa-bateria-parafusadeira-furadeira-impacto-v/index.html",
-      "sha256": "991c8350835d8dc1241f645ece72df94c37b2edf1e02db48a8ecd86ada80e4c1",
-      "bytes": 33971
+      "sha256": "afa99eef75cb874d3ccc6fd0fb96b3d5dbd31b70cfbe96e4459fae8efe92eaa2",
+      "bytes": 34377
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
-      "sha256": "ca8148b8b83317444b4baaefce67da2518eca3ea83725c475ad9ec0e6fcd4355",
+      "sha256": "705aa1e7a0ff9ce9270b2197e8d3fccce17d67e15e778248767cc5dbeff6cb34",
       "bytes": 49456
     },
     {
       "caminho": "martelete-combinado-rompedor-demolidor/index.html",
-      "sha256": "4455bb5de7cc15f8d97fb2eb9a0efb58bd3a73045eeb90e28737509432948183",
-      "bytes": 45970
+      "sha256": "ba5d716e03f7314fadd0fca4ee61d4eb4c218df101fcbe0c1829b157d97e10ca",
+      "bytes": 46920
     },
     {
       "caminho": "nm-chave-de-impacto/index.html",
-      "sha256": "043895ca1776af46fd2ccf5b570b4fbabb4ccd4b19b0b9f153bbb280641ad12d",
-      "bytes": 49446
+      "sha256": "f7045ab83808919f55df1687e1846212f55ce5e2ff0bc5737ecdf718f1fcaba6",
+      "bytes": 48214
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
-      "sha256": "8ef122ff4c0978aafdb84ab59e13eb10d303f5c3f8a587094c078bdfaa9e0223",
-      "bytes": 40212
+      "sha256": "acdf6edbdbaff7c528608672c724502c6abd9706ff955203cea1325603ffe397",
+      "bytes": 40575
     },
     {
       "caminho": "parafusadeira-12v-ou-18v/index.html",
-      "sha256": "e80d6b1c34e75aa67ea0f514a80d322ee0579dd62a1ac50fc589b2be6a5f0e48",
-      "bytes": 45740
+      "sha256": "967e5eba355c156a2b38912cc3a1751aff47f52d58cdd5860869410454ec025f",
+      "bytes": 47658
     },
     {
       "caminho": "parafusadeira-brushless-ou-com-escovas/index.html",
-      "sha256": "41c0c4f343dd53402dae0c5aa0c97f49a8ef00bdf93e6b5d73ab7436282808de",
-      "bytes": 56258
+      "sha256": "f2f154de2d95470a3f88e85ad9f93f0b65ef8be2408a66defb6e1e1ca4da6e16",
+      "bytes": 55394
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
-      "sha256": "7d70ad52d5cfa46b9a3a1658532d3c80daaa2d5620433a21b1251c1393fdb6fb",
-      "bytes": 62088
+      "sha256": "00beb7e85c5341fc372f7b9c9d96b0d13f1ee2dd82dd4dd3e207a96d05cc8f38",
+      "bytes": 61917
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
-      "sha256": "f5f3f7bcb7f06aef94cf67cec9f8f34c39630c60fbf198fec99dc771dfee421b",
-      "bytes": 32601
+      "sha256": "92736a113b7049036ab4aeefdb79e6e99e2476476f0c918999eee6c42fda48d4",
+      "bytes": 33163
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
-      "sha256": "41918daedf15b8a51ee9e4f24ef4eaade7face989494d71e67ff5147ad494d05",
-      "bytes": 45475
+      "sha256": "cb0000c8ece46002b0dbe4fe55a1d453c43afe1c100b5a8d18455197219e18ea",
+      "bytes": 44294
     },
     {
       "caminho": "parafusadeira-para-montar-moveis-como-escolher/index.html",
-      "sha256": "20101a491ced583eb75bb11f8403c8dc893c7d4325285a1cf349486eff3a88c8",
-      "bytes": 63248
+      "sha256": "0db41e607dcd3ed19c9ff9d63c7bc3e4c177007b415f6f038d23d3c7d16856bb",
+      "bytes": 63226
     },
     {
       "caminho": "privacidade/index.html",
@@ -2579,18 +2579,18 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "e1f5b0b5a06b7bdb04a8b5294b52d56d3086e27ad2bd7bae3fc6a18abf939d29",
-      "bytes": 52269
+      "sha256": "064af4b133a8f7ec6e51b174057fd41a5bb3cb7f84a06bd93bdd335ec7c2ebc2",
+      "bytes": 51969
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
-      "sha256": "710b0cc6b020b0bdbe7a07325f58619e3c9131cca0ed1310225685259315e55d",
-      "bytes": 63934
+      "sha256": "5ccaaa3109ff5e9609366435a36125ce0c065ae0164e835301411e1a8ab0cea8",
+      "bytes": 63945
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "5b3c7304b7b76a1e257e51cfb03159472d84015b0c79275a3bb29317c6f2a000",
-      "bytes": 52119
+      "sha256": "a0f8266a2c8982b0891c0c6c5384fd05dae701ff8a439e32f1a6598200770d95",
+      "bytes": 51928
     },
     {
       "caminho": "robots.txt",
@@ -2599,33 +2599,33 @@
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "ee132b855c3c058f68f8da2dcc72196f968caf55060f345c7f1655c2a267f172",
-      "bytes": 52273
+      "sha256": "e4cd5cbe78408bf37c71b0b06da314fd30b1a9fb42cfa8bfb1bf2f712e0fa355",
+      "bytes": 52382
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "7ac0963e6b8c25efc7fb076b3ed04522712c3e9fff7c3b5d71f10a96bc97e87f",
-      "bytes": 39015
+      "sha256": "204cb162c80c72604b7d7cc15f29bf7b63f9258c0cafaec3e11d00430b94e4ac",
+      "bytes": 39051
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
-      "sha256": "af665a995b7076b726b8d311f5f72415363959cccc7b705d45666c6db8217a78",
-      "bytes": 41100
+      "sha256": "ca51ae51e12d65e004590001de420e08ca6e2ae187ce46dc56d8905722deec6d",
+      "bytes": 42097
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "3045d5696e953a40c96ee36cbd47a81f0cf5e54c520964522da1c4b101e3cbda",
-      "bytes": 52731
+      "sha256": "88c0ccafeb15700f2492d361863c98b58b46a2289e23abcda98a70d882d3d154",
+      "bytes": 52692
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "2aff57d49a462a695bb3b53c0d3cb48a0a1eb91dd74f295a0f5db65e1a747eb2",
-      "bytes": 40962
+      "sha256": "ef9a50c1360710beba0bb90e3df2242c4212c9ac186628958b1fa5784b8f4418",
+      "bytes": 40911
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "4630bbc313e943937329e822a06d105f3eda958c239888124a83973b19f9226d",
-      "bytes": 42526
+      "sha256": "92ce6dcce41ec21e108adbfc071b704472fae48eb23e5dd13760d2513a931ba0",
+      "bytes": 42311
     },
     {
       "caminho": "sitemap.xml",
@@ -2639,33 +2639,33 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "f37d669ac62c838aa31bc26257baf1df0996f2341737e53bbcc242f6e772ea61",
+      "sha256": "cfe858bbdbbcb8b6d96125a9830a921d8064fc3647e2aeeea62287623ca59c2a",
       "bytes": 43295
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "e2d5e4902e9823d21d32e2f006ea199ba366ce0fc8e7e97aad23c625ea94cb95",
+      "sha256": "e48f8d6beb7ac091425f1ba18df8478e406bf7a62b298cca772a73d37e655031",
       "bytes": 63858
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "10f2a5a6f28649cb0461b263185bceb55526c16a171bd6308560a113f24f1417",
-      "bytes": 51514
+      "sha256": "526a995b7fa04a14f628aed066076cda18b87d3215de555e531a7a11afe6ee5c",
+      "bytes": 51369
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
-      "sha256": "f5b4071f914be8634c913876d444ec92b6558cf31add8602d2b78089a1584f50",
-      "bytes": 57807
+      "sha256": "0f7073dc0129645a5f4a825db76280b8d468c4d69a45e69e7536012958aabff1",
+      "bytes": 57855
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
-      "sha256": "d220a554578fb55f7793c2c374d539d4305cb63212db1844355168817879943d",
-      "bytes": 56677
+      "sha256": "b118e85e8bcb3721d1341c1a57cdf6e27f517d782dab6da734613a59f3667ab6",
+      "bytes": 54571
     },
     {
       "caminho": "velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/index.html",
-      "sha256": "1ff0187d6c60b0c76006d823df1dbd53c4e6836ed54bfd299e57d5ccf7f9a626",
-      "bytes": 52008
+      "sha256": "a7a5902b7f754944f38e8c521e6e70f57812f67ecd67aaad7c6fba7330f5afdf",
+      "bytes": 51197
     }
   ],
   "rollback": "republicar o V1 a partir de 642004d (ou o ZIP do V1 gerado por scripts/artefato-v1.sh); ver docs/V2-DEPLOY.md"
