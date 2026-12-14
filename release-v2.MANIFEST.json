@@ -1,6 +1,6 @@
 {
-  "commit": "71d9f1291efda6c53efbfbeb5fd7d0b0f0cb4634",
-  "gerado_em": "2026-12-14T10:36:57.481Z",
+  "commit": "ea39af30ead446cad74493cf589d13d7e115f913",
+  "gerado_em": "2026-12-14T12:11:55.698Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 48.7 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 48.6 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 71d9f12 + npm ci"
+      "msg": "checkout limpo de ea39af3 + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (54 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (55 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 100,
+  "scripts_executaveis_no_html": 102,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -257,6 +257,10 @@
     "/qual-serra-circular-comprar/ B01KT2UGOI",
     "/serra-de-esquadria-para-que-serve/ B0BCXG16GG",
     "/serra-marmore-e-a-mesma-coisa-que-makita/ B0778THVV2",
+    "/serra-marmore-mais-leve-qual-escolher/ B076KXWDWX",
+    "/serra-marmore-mais-leve-qual-escolher/ B076ZR4F36",
+    "/serra-marmore-mais-leve-qual-escolher/ B076ZQZ8F5",
+    "/serra-marmore-mais-leve-qual-escolher/ B0778THVV2",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B01FXEWXGQ",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076KXWDWX",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076ZR4F36",
@@ -301,11 +305,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0777PGDX4",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 53,
+  "sitemap_urls": 54,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-71d9f12.zip",
-    "sha256": "1c9bae09abdea901253e07ee6084d641e87ad119dda8a665f6e270e48e69eb24",
-    "arquivos": 463
+    "arquivo": "ferramenta-clara-v2-ea39af3.zip",
+    "sha256": "c5fe640465167f7c142d0094d2a5cd5728a23ea764d78f2afa0f12b9f218ad9e",
+    "arquivos": 471
   },
   "arquivos": [
     {
@@ -1499,9 +1503,44 @@
       "bytes": 37600
     },
     {
-      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH.webp",
-      "sha256": "c5b706a851b910bfb65c2752b23bc3adf1ef83699cc323240062418ce5121305",
-      "bytes": 92576
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_11WDSE.avif",
+      "sha256": "104f7185edd241a15fe00c1e3914172e54be73dd03c74a4192e03b269d40ed45",
+      "bytes": 15945
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_1WUlRy.webp",
+      "sha256": "b0a9a7570d5f9aafb92c7b6d03f0ac41812ae2a5b3ff7d0597da625b4bc6dbc9",
+      "bytes": 12440
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_Z1Pe0Hp.webp",
+      "sha256": "651dc264f688ca917c9dbfffc8030c2b5edd1383a2d54fe7ec1db280ce876ab7",
+      "bytes": 83620
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_Z24Gcmx.webp",
+      "sha256": "dff7cbf26a7976a7375b35dcf19d39baa1e4084c693ee28959efb935a14b059e",
+      "bytes": 47708
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_Z2k9E60.webp",
+      "sha256": "962057e5b1ea4a83e5db88effc54bde923c36991efca930bd708c339f52607d2",
+      "bytes": 27870
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_ePw3h.avif",
+      "sha256": "5a73ce6512bed6afee38c0ac51047acbf5730daad0c8d74a82a2e9c1377ea46e",
+      "bytes": 7125
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_s2y56.avif",
+      "sha256": "bb705b3e1f288834320f97e726ace0ebe668f315b8f5bce70d5a0537a68bc0b8",
+      "bytes": 28951
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH_vwq3o.avif",
+      "sha256": "eb23be7d99f1c91673a8ae4ba87ed2f92a1d55094d5a8f82022e956ed2a939ae",
+      "bytes": 46660
     },
     {
       "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_1PntOt.webp",
@@ -2100,8 +2139,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "f0b1d030f27791fd4584a7f23632630a2f179fe7fa73606a0ad940e636f3d688",
-      "bytes": 12742
+      "sha256": "ff9e52e9c6179ded1394c2ffc0c83b038d7afc21884cf662be10061a530d0de1",
+      "bytes": 12718
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2120,8 +2159,8 @@
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "af4e7606473e7c16bc300ae9c36648dd01e89e4341e63f77da75bd96ee5b9fc3",
-      "bytes": 49759
+      "sha256": "37cfb7714989b4f0ba5caabc44fe9fe8326e2842d5968bfdda414ad50fee7881",
+      "bytes": 49844
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
@@ -2220,8 +2259,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "2b71e079bc070aa2ef4ab4afa3ebd9557e39669a92d234a196391ebcde2bcbca",
-      "bytes": 86692
+      "sha256": "70e8cff076064b9dc9e27a3a7b671cb1176b20e9569519c8b20482d5c62ef9f3",
+      "bytes": 88647
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2470,8 +2509,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "51c472b2eda900b67d6748f3eb3ecd766d0c822842cf4e5b0c3e9accc1605915",
-      "bytes": 105864
+      "sha256": "7d72f35e6593b20dd2cd248b1f4d78bab8af0cca8f1bdfb1825fad0af9d9336f",
+      "bytes": 108293
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2565,8 +2604,13 @@
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "1e91fd404c3b7e39ab87854190f55cfc68aea39293bba67b9c067c12b5373a45",
-      "bytes": 39204
+      "sha256": "7ac0963e6b8c25efc7fb076b3ed04522712c3e9fff7c3b5d71f10a96bc97e87f",
+      "bytes": 39015
+    },
+    {
+      "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
+      "sha256": "af665a995b7076b726b8d311f5f72415363959cccc7b705d45666c6db8217a78",
+      "bytes": 41100
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
@@ -2585,8 +2629,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "1091287cfbf675c83f67df8cf0f02c37611e965c784b430ee6a5b9658250a35d",
-      "bytes": 6174
+      "sha256": "4877c1ab29d33763b2c38d4c0c06fb4af09dbb9c8138fbfefe16e17751c75cca",
+      "bytes": 6297
     },
     {
       "caminho": "sobre/index.html",
