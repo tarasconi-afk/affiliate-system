@@ -1,6 +1,6 @@
 {
-  "commit": "099c9bbc96cf867fcdaf4cebcd9d0da3c7404ceb",
-  "gerado_em": "2026-12-13T13:34:06.724Z",
+  "commit": "71d9f1291efda6c53efbfbeb5fd7d0b0f0cb4634",
+  "gerado_em": "2026-12-14T10:36:57.481Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 49.9 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 48.7 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 099c9bb + npm ci"
+      "msg": "checkout limpo de 71d9f12 + npm ci"
     },
     {
       "estado": "PASS",
@@ -162,6 +162,7 @@
     "/como-escolher-furadeira-para-concreto/ B09FN9NVHY",
     "/como-escolher-furadeira-para-concreto/ B076B93CHK",
     "/como-escolher-furadeira-para-concreto/ B07JK2YZTY",
+    "/como-escolher-serra-tico-tico/ B005N7ANR0",
     "/como-escolher-serra-tico-tico/ B076KPD1DX",
     "/disco-de-corte-diferencas-entre-tipos/ B01FXEWXGQ",
     "/disco-de-corte-diferencas-entre-tipos/ B08DGZTHV9",
@@ -243,10 +244,10 @@
     "/parafusadeira-para-montar-moveis-como-escolher/ B0F2JMYPQ9",
     "/qual-disco-de-corte-para-ceramica/ B01FXEWXGQ",
     "/qual-disco-de-corte-para-ceramica/ B076KXWDWX",
+    "/qual-disco-de-corte-para-ceramica/ B076ZR4F36",
     "/qual-disco-de-corte-para-ceramica/ B08DGZTHV9",
     "/qual-disco-de-corte-para-ceramica/ B0BRYJ2JW5",
     "/qual-disco-de-corte-para-ceramica/ B0GLFFPG1C",
-    "/qual-disco-de-corte-para-ceramica/ B076ZQZ8F5",
     "/qual-potencia-escolher-para-furadeira/ B07JQ9G1BD",
     "/qual-potencia-escolher-para-furadeira/ B083DMSXSK",
     "/qual-potencia-escolher-para-furadeira/ B084BJWNV6",
@@ -258,16 +259,18 @@
     "/serra-marmore-e-a-mesma-coisa-que-makita/ B0778THVV2",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B01FXEWXGQ",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076KXWDWX",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076ZR4F36",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B08DGZTHV9",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0BRYJ2JW5",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0GLFFPG1C",
-    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076ZQZ8F5",
     "/serra-marmore-tamanhos-e-diferencas/ B076KXWDWX",
+    "/serra-marmore-tamanhos-e-diferencas/ B076ZR4F36",
     "/serra-marmore-tamanhos-e-diferencas/ B076ZQZ8F5",
     "/serra-marmore-tamanhos-e-diferencas/ B0778THVV2",
     "/serra-marmore-tamanhos-e-diferencas/ B093G21YJ8",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B076KPD1DX",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B001IBMO3Q",
+    "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B005N7ANR0",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B0FYJCKZWC",
     "/tamanhos-de-disco-de-corte/ B01FXEWXGQ",
     "/tamanhos-de-disco-de-corte/ B08DGZTHV9",
@@ -281,6 +284,7 @@
     "/tipos-de-brocas/ B09FN9NVHY",
     "/tipos-de-brocas/ B00TX9V56C",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B076KXWDWX",
+    "/tipos-de-disco-para-serra-marmore-como-escolher/ B076ZR4F36",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B076ZQZ8F5",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B0778THVV2",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B093G21YJ8",
@@ -299,9 +303,9 @@
   ],
   "sitemap_urls": 53,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-099c9bb.zip",
-    "sha256": "b30d9499d2f5cd4f1318412872043cccf6202ce8d1052e8aeb1e014513e5f9f8",
-    "arquivos": 460
+    "arquivo": "ferramenta-clara-v2-71d9f12.zip",
+    "sha256": "1c9bae09abdea901253e07ee6084d641e87ad119dda8a665f6e270e48e69eb24",
+    "arquivos": 463
   },
   "arquivos": [
     {
@@ -1495,6 +1499,11 @@
       "bytes": 37600
     },
     {
+      "caminho": "_astro/pagina-serra-marmore-mais-leve-qual-escolher.Blx3GLCH.webp",
+      "sha256": "c5b706a851b910bfb65c2752b23bc3adf1ef83699cc323240062418ce5121305",
+      "bytes": 92576
+    },
+    {
       "caminho": "_astro/pagina-serra-marmore-ou-esmerilhadeira-qual-escolher.C3PNf2fj_1PntOt.webp",
       "sha256": "25e5bb70a870f50c4f9afef0e7220a05f912e4cf0adfb1d5f6a7e9af85c383a6",
       "bytes": 16112
@@ -1845,6 +1854,11 @@
       "bytes": 124562
     },
     {
+      "caminho": "_astro/produto-b005n7anr0.DfqTwQ4k.webp",
+      "sha256": "e5581398b1d5be8993b1686eb394b12b9208cc9f9345fe04256b1b4075b3267a",
+      "bytes": 117150
+    },
+    {
       "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3.webp",
       "sha256": "b443a5be1d586bd1137bb9a449deec500c70f11bfe87598037fe09024974df7e",
       "bytes": 106824
@@ -1898,6 +1912,11 @@
       "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r.webp",
       "sha256": "28b83d0d46fe9c897aa41d5124aad6a43c8747cbf7614f09298ad5c6743d5acb",
       "bytes": 110162
+    },
+    {
+      "caminho": "_astro/produto-b076zr4f36.DK9wU7ZQ.webp",
+      "sha256": "304f4c980c754e386f39e0cc0771b37712fc42ffd642a13775fb6b09b2a9b331",
+      "bytes": 150656
     },
     {
       "caminho": "_astro/produto-b0777lykk6.Vu_c0lts.webp",
@@ -2131,8 +2150,8 @@
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "52c45dfcb26a4cae3c9897bb58dcd5a040bb4c6b451bed408e4be708142804ca",
-      "bytes": 46768
+      "sha256": "aed19e187f6fdd7c136d4d84fa009dac486346ea9d0769c9a2b3b933ec7510fd",
+      "bytes": 47780
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -2156,27 +2175,27 @@
     },
     {
       "caminho": "disco-de-corte-diferencas-entre-tipos/index.html",
-      "sha256": "d86055d269bf51ad4b9daeab8f58e6c1b62d0b99a714044d4e9276ae57e69d78",
+      "sha256": "621ecb032e8d4e994bc816bccf7fa91087e38c764f8d33606780093ba791507c",
       "bytes": 55514
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "ff1ec9fcdf31287e24858faffbff5c25ac3e75440a7d7e6653d5f0bd11dc1a41",
+      "sha256": "a906812f40b754afbf1d3a9aefb80ab7f570ba35aaa6ad8a019dec534392528f",
       "bytes": 41673
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "63342500c127748a9a70b5167452ff696e35b49ca95ad1f4ab3c45beb6c0e07c",
+      "sha256": "50ed1e8b152310ccba5343ecd28f93b314cbe85fd490017571491c90bffefe64",
       "bytes": 51184
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "0274f0f6b1229bca21af300e84e0892f6ce311ed1fa967f21bcd1429134436e3",
+      "sha256": "90ce72dc4b78ce51aa0c0a5f2bb01619014cea5f73443209411613ffb2b6a6b5",
       "bytes": 51695
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "62b962737100d4a8ec5ca9df10950a1e6bd4a32f233677d5446ffa2820c5020d",
+      "sha256": "98e18b377858303f2450c1f9ae58f9e46c1e21bb40f77c25361dad583759c496",
       "bytes": 52415
     },
     {
@@ -2456,7 +2475,7 @@
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
-      "sha256": "3a17626a477c2bfa8fd4cba1600153957e7a71a1f7a54b474f546afb5d288387",
+      "sha256": "44eec1c57f61c6b29a3c202c92ceeb667ce15864639e5c459430ceb9f60359b9",
       "bytes": 47404
     },
     {
@@ -2521,8 +2540,8 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "fcb2899e5f4f92a559da662ca765861fe59b926778c36e498afbb6d0b2bf937f",
-      "bytes": 52289
+      "sha256": "e1f5b0b5a06b7bdb04a8b5294b52d56d3086e27ad2bd7bae3fc6a18abf939d29",
+      "bytes": 52269
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
@@ -2541,7 +2560,7 @@
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "172ece724beb9f8acfebd12b30919a0fe01cdea3becd01310ad2a7cc8bd9f760",
+      "sha256": "ee132b855c3c058f68f8da2dcc72196f968caf55060f345c7f1655c2a267f172",
       "bytes": 52273
     },
     {
@@ -2551,18 +2570,18 @@
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "49ca7c0d6560530f3528f81e3044977983f80aeef55eeaa1e78bd4fa14d0887c",
-      "bytes": 52751
+      "sha256": "3045d5696e953a40c96ee36cbd47a81f0cf5e54c520964522da1c4b101e3cbda",
+      "bytes": 52731
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "307766eb9bfc58c4299428d05767cea0f13d71736af262d3e4024f031cd18362",
-      "bytes": 39920
+      "sha256": "2aff57d49a462a695bb3b53c0d3cb48a0a1eb91dd74f295a0f5db65e1a747eb2",
+      "bytes": 40962
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "d52cfad82af902b93604bc6c3fe2deff76861d32e80850318617fa40e8ba2d5f",
-      "bytes": 41584
+      "sha256": "4630bbc313e943937329e822a06d105f3eda958c239888124a83973b19f9226d",
+      "bytes": 42526
     },
     {
       "caminho": "sitemap.xml",
@@ -2576,7 +2595,7 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "a94d0d83f949ecd410fc2b70042f3177d643b56da5be09e2a5d4399acce8037a",
+      "sha256": "f37d669ac62c838aa31bc26257baf1df0996f2341737e53bbcc242f6e772ea61",
       "bytes": 43295
     },
     {
@@ -2586,8 +2605,8 @@
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "5484fa3c0185a16ed66aa307a902c3c43c48385b22bba45c557c89f99e6566e3",
-      "bytes": 50563
+      "sha256": "10f2a5a6f28649cb0461b263185bceb55526c16a171bd6308560a113f24f1417",
+      "bytes": 51514
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
