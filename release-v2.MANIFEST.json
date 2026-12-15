@@ -1,6 +1,6 @@
 {
-  "commit": "f6ed9e8a0a28e9dab606f8bba17583c8318d4cdd",
-  "gerado_em": "2026-12-14T14:10:19.995Z",
+  "commit": "db51318d4c02b276ef2cdf82b8e54dd12fd593fc",
+  "gerado_em": "2026-12-15T10:37:18.238Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 26.5 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 25.3 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de f6ed9e8 + npm ci"
+      "msg": "checkout limpo de db51318 + npm ci"
     },
     {
       "estado": "PASS",
@@ -163,7 +163,6 @@
     "/como-escolher-furadeira-para-concreto/ B076B93CHK",
     "/como-escolher-furadeira-para-concreto/ B07JK2YZTY",
     "/como-escolher-serra-tico-tico/ B005N7ANR0",
-    "/como-escolher-serra-tico-tico/ B076KPD1DX",
     "/disco-de-corte-diferencas-entre-tipos/ B01FXEWXGQ",
     "/disco-de-corte-diferencas-entre-tipos/ B08DGZTHV9",
     "/disco-de-corte-diferencas-entre-tipos/ B0BRYJ2JW5",
@@ -272,7 +271,6 @@
     "/serra-marmore-tamanhos-e-diferencas/ B076ZQZ8F5",
     "/serra-marmore-tamanhos-e-diferencas/ B0778THVV2",
     "/serra-marmore-tamanhos-e-diferencas/ B093G21YJ8",
-    "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B076KPD1DX",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B001IBMO3Q",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B005N7ANR0",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B0FYJCKZWC",
@@ -307,8 +305,8 @@
   ],
   "sitemap_urls": 54,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-f6ed9e8.zip",
-    "sha256": "787571be610c30b3ac05b524ffa9e61e1c942a14a6033d862643a5be0150021e",
+    "arquivo": "ferramenta-clara-v2-db51318.zip",
+    "sha256": "22e0e95d53afe206a6084c1529b11ed0e63a6ee996da1a8917bf14223f9d83f1",
     "arquivos": 471
   },
   "arquivos": [
@@ -2159,8 +2157,8 @@
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "8b6b84ebfe1b7f7e251129d52a90777be85814c3f7d7d9d543cb901c7e8d9282",
-      "bytes": 49240
+      "sha256": "aff578f47e955aa7eb640b7c1471cc23b5c55c1fe54cb7b687cdca35cf817fa4",
+      "bytes": 49549
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
@@ -2174,7 +2172,7 @@
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "d52fa0964756b73d53e3c30d96d3198f2271d33e2665c5ad4a3a8367d770b2f7",
+      "sha256": "012dfc22f8d10868604dc22eaa3c1e8fe235fe80528577b2d444cb53e5362acc",
       "bytes": 67614
     },
     {
@@ -2189,8 +2187,8 @@
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "7ed10535505ec16bb2bd7f67d1723ec2f8ce218e33d9944c0aa163c7e4646ed7",
-      "bytes": 47797
+      "sha256": "0f033b29bb080a10a41c3391bb1bbf154ed4ab54bed0187731fbc42197cafb29",
+      "bytes": 46771
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -2254,7 +2252,7 @@
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
-      "sha256": "8a5fcac9e0567f0b901f6751b7f1d7206384a5e48166aba4baec89f5c5afb7a7",
+      "sha256": "a57b83c9fccf3419efaa51c75b8852d8162305d13e0ef0252f6103dedcb0094d",
       "bytes": 47579
     },
     {
@@ -2524,7 +2522,7 @@
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
-      "sha256": "05f7517fb0b03f1f1a8a0b6168d90214c788158075480242b4bb3fcb44fad679",
+      "sha256": "2ecac756725606a5a3a178edd89b0a5e2f7eb28e45ec97fb990c171abce1f9e8",
       "bytes": 49824
     },
     {
@@ -2534,12 +2532,12 @@
     },
     {
       "caminho": "nm-chave-de-impacto/index.html",
-      "sha256": "372db32df70085032a831d9f65997149ca7b05cbce88c55d7c6219defad98762",
+      "sha256": "93332fa15b6fab1283d8a1ab8cc130ed6a6bd137c7e11f7611df4aa6e316a563",
       "bytes": 49656
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
-      "sha256": "48f0ea8c57b2ad8756448088309ffd9eceab54a4ac8e4e890cb53557a7fd18ec",
+      "sha256": "5ae2e00188a08dcc9ce43487f0713a5abf86df4ee0d9d28f27fd75442dcf145b",
       "bytes": 40347
     },
     {
@@ -2549,12 +2547,12 @@
     },
     {
       "caminho": "parafusadeira-brushless-ou-com-escovas/index.html",
-      "sha256": "d177195ca4dfd47ff499a2a13cc0a0a67ca159b34515b0ca32c5532c7704b737",
+      "sha256": "fda7888d640e97a0b76ef4fbaea9eb23dcdc920e1d8f479c0aa0884200fe725d",
       "bytes": 53571
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
-      "sha256": "cb9accb8bd1963b7e0115505af15243d2d10f60deab2cf3eddd87f12b837bf23",
+      "sha256": "9367246a571c1e957af2fa9bfc9fa96287dd41d8dd9dc6af0c132e6771c676ca",
       "bytes": 60604
     },
     {
@@ -2564,12 +2562,12 @@
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
-      "sha256": "6942ab7612a5532bbf613f15dd531780f461d77db417872d3bfae90fd50b9ebe",
+      "sha256": "3cab472414bf25300bc3087bf8b6dcf97f661295f8a4ae219834ea2e8249d344",
       "bytes": 42868
     },
     {
       "caminho": "parafusadeira-para-montar-moveis-como-escolher/index.html",
-      "sha256": "92fb91522f3b8aaf09cb6689e9c40d8095eb9fb5ebfcf2fa2395a0f205d884c9",
+      "sha256": "6a6b3ddea6d1d7febbfba737a931e4cfee793f1daa4cb76e4d7b7a48ab1de9b3",
       "bytes": 63172
     },
     {
@@ -2624,8 +2622,8 @@
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "98145db675d70173b2b438a2879a35deace55843fe1fca2d85199a5fd4da554f",
-      "bytes": 42330
+      "sha256": "346b9712f42792be393068b5d74bf7e58f39082364b6842e6edca2c9f4acffa0",
+      "bytes": 41393
     },
     {
       "caminho": "sitemap.xml",
@@ -2659,12 +2657,12 @@
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
-      "sha256": "b118e85e8bcb3721d1341c1a57cdf6e27f517d782dab6da734613a59f3667ab6",
+      "sha256": "de840bfe49c50694c9c7a494598973971fd17f15592bd7f7802adebc17176ca5",
       "bytes": 54571
     },
     {
       "caminho": "velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/index.html",
-      "sha256": "0202f3e72389699cc5759bb0de5f8fa4a4e3a8369495465ac2bf4152fd81dbcf",
+      "sha256": "bcf2af0d1431ddf6260d46d0c15726454adc83c74481e1ba521d1864140c2ecf",
       "bytes": 50947
     }
   ],
