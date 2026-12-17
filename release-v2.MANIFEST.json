@@ -1,6 +1,6 @@
 {
-  "commit": "744adf7cf808cc9276311ead6462a02b088748d5",
-  "gerado_em": "2026-12-17T12:11:16.661Z",
+  "commit": "fa278af8886ab71f6f9897e63dfa9c3d202d8694",
+  "gerado_em": "2026-12-17T12:39:59.844Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 744adf7 + npm ci"
+      "msg": "checkout limpo de fa278af + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (57 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (58 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 106,
+  "scripts_executaveis_no_html": 108,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -244,6 +244,8 @@
     "/parafusadeira-para-montar-moveis-como-escolher/ B076YGD5BZ",
     "/parafusadeira-para-montar-moveis-como-escolher/ B0777PGDX4",
     "/parafusadeira-para-montar-moveis-como-escolher/ B0F2JMYPQ9",
+    "/qual-chave-de-impacto-a-bateria-mais-forte/ B0DY2P9F8Q",
+    "/qual-chave-de-impacto-a-bateria-mais-forte/ B0DRVGCVPD",
     "/qual-disco-de-corte-para-ceramica/ B01FXEWXGQ",
     "/qual-disco-de-corte-para-ceramica/ B076KXWDWX",
     "/qual-disco-de-corte-para-ceramica/ B076ZR4F36",
@@ -306,11 +308,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0777PGDX4",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 56,
+  "sitemap_urls": 57,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-744adf7.zip",
-    "sha256": "d9a070faa814d2a423f13b16a8aeedf658d9908ad647f2b9247b0e86eef4c2c7",
-    "arquivos": 489
+    "arquivo": "ferramenta-clara-v2-fa278af.zip",
+    "sha256": "fa6806cc2ee89b9252126842acfee01af157b0dd375eb0598a2b05152ac9eca2",
+    "arquivos": 498
   },
   "arquivos": [
     {
@@ -1379,6 +1381,46 @@
       "bytes": 35092
     },
     {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_1KWNOJ.webp",
+      "sha256": "8cc572ca7d005ee7782b8f18d0ce5c8b74f9c4adf360cf43eea0a40e92dcda9b",
+      "bytes": 103666
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_1Pyyoj.avif",
+      "sha256": "5b940c56a73b9bc16d2f417f9baf80cf02ee96ddb2c562feda48e71bc9400070",
+      "bytes": 56540
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_1S3cK.avif",
+      "sha256": "b11a5a9fd437cc11bb45d0bf7c0a5cbb4e38d9e8f62d70454d6f1f4b5bbdde6d",
+      "bytes": 34722
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_T6yEf.avif",
+      "sha256": "56a6c7057ae891557009d2087b54de27f0e5fe2bb62d2db79384cf33bcf59bb6",
+      "bytes": 9130
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_Z1HEfyV.avif",
+      "sha256": "56ea1232b7d1c57fda8ff9454b3e741c01748afbbccd518c8fe773b562aa771d",
+      "bytes": 19688
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_Z1VkGYO.webp",
+      "sha256": "797976e34cf57eabeef0f0c7de8f52dcd9ae7928a61f6409a6529d51976ea5ca",
+      "bytes": 60148
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_Z26S3qx.webp",
+      "sha256": "2c9e5dae03d3ac64f1b6a79feca3abdd8b95a9afbdcac7d54e97240bc29a6d6b",
+      "bytes": 15650
+    },
+    {
+      "caminho": "_astro/pagina-qual-chave-de-impacto-a-bateria-mais-forte.8-0DnPHN_lxg9d.webp",
+      "sha256": "32cc0bc4aa723f213b7f6cd998bc207730dd6c9170d94b4567834fe092dbc41d",
+      "bytes": 35172
+    },
+    {
       "caminho": "_astro/pagina-qual-disco-de-corte-para-ceramica.uDhIn5TU_10Fp0f.webp",
       "sha256": "326d32138624b9926e672fde49e4f82e056e7c8701a34e71ef2d5575006b7bfb",
       "bytes": 20044
@@ -2220,8 +2262,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "9e2794573af8325e0669d4465e1cc1d30148f097a5ef83ee17e3560a86feaf89",
-      "bytes": 12931
+      "sha256": "ba312305146f55d5c018e0d690b999bf26b46adcc0a5ac3a8fa726f5284da7db",
+      "bytes": 13053
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2230,28 +2272,28 @@
     },
     {
       "caminho": "bosch-gds-18v-350-vale-a-pena/index.html",
-      "sha256": "4e0c199023ddaaeee3886f1c36878ebe35e38f8e0f1904e3f7114976ea782c88",
-      "bytes": 36752
+      "sha256": "ce54171f4635b70ebd5211331e55ad2b4c7975ae9aafd13167df6cc6819b02ba",
+      "bytes": 36901
     },
     {
       "caminho": "bosch-gsb-550-re-e-boa/index.html",
-      "sha256": "a7ea3a3ccb3de6533bf2dbdfba36bb4a871468b91b3aff40e9738576c9a4b70e",
-      "bytes": 34304
+      "sha256": "9a63d3293c0cf1f8ce2716c6fa85ab1d67d28b00cd6bb3fb4f4f00fe0db96523",
+      "bytes": 34340
     },
     {
       "caminho": "bosch-ou-makita-parafusadeira/index.html",
-      "sha256": "47b5c437a8c8ef51ae82e007d6e774432a7b8af349627a08f36fdf29bc0156ee",
-      "bytes": 40196
+      "sha256": "77579a3487b1ee00dc27bd476fcf92ac417da6f90b36b72be352b2913606473e",
+      "bytes": 40251
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
-      "sha256": "06ba31df7b4ae48df525fed8dbd4264f6c206e38e1d5d95f58497679b799428a",
-      "bytes": 50622
+      "sha256": "f7cfa64cd05b711d0c0851b2d0b416febd3d7d5c5c73d9feb11b5775d4085cc4",
+      "bytes": 51008
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "953204475690bd7a0bce94997de2570797d800b1ac7a3df494ce8abb372c0b23",
-      "bytes": 49707
+      "sha256": "7d9b00d77b6cf979ab6aed52e3270ddcc491d9d90ec935edb2a064f1d92332d9",
+      "bytes": 49549
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
@@ -2260,13 +2302,13 @@
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
-      "sha256": "4ca8c1eaa5ddcae297b633c3ff581c7b6f8b74e553868014f00a9c46cf3b80a8",
-      "bytes": 40353
+      "sha256": "b049da3991ae3a05996bb8e11ff77cf4b3f96f62238181220cb6a83e9e939d93",
+      "bytes": 38949
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "42cb1df35fad34be248ae46c7cc80190482e75bd07ed3532b70fe324858fc5dc",
-      "bytes": 67601
+      "sha256": "4d5b9834221817e3d7f1e4b14de83395d9428a787ae68b577ff52f53f4473fea",
+      "bytes": 67656
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
@@ -2335,8 +2377,8 @@
     },
     {
       "caminho": "furadeira-com-fio-ou-a-bateria/index.html",
-      "sha256": "7c01b0b6cda734639878ba394a7b19d962c3b9e00e62c06b2ce414e77a7772f4",
-      "bytes": 39381
+      "sha256": "ab640278f6ad4570e151c2abe47e69e6a0c7f727e21e4678c91731cf438f0fa8",
+      "bytes": 40336
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
@@ -2350,8 +2392,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "8507bc607f517c9e3e5db194d4bdb6efa70f28bfeef32b6a7f0ee7666ea45638",
-      "bytes": 92254
+      "sha256": "f1bc117b50e60630ea987d433736bc2a2b0c1fe66628c516637e01141bf3131f",
+      "bytes": 94295
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2600,8 +2642,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "9adfc204083d1d5db4f8151e6f696f405aab619ed529b1facffa53ee56726276",
-      "bytes": 112785
+      "sha256": "c43b714bdc439a4dc8510a3efd844f47d69e5388869437b743ff0a3f957cf69b",
+      "bytes": 115350
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2610,13 +2652,13 @@
     },
     {
       "caminho": "makita-dhp482z-ferramenta-avulsa-bateria-parafusadeira-furadeira-impacto-v/index.html",
-      "sha256": "9b6aad0fe9026f254be3589a4971482233d3409cecb2de67f91c5b121357a796",
-      "bytes": 33985
+      "sha256": "026b619ad676e7a6072db4807ddb58978d98dcd03ed078c1b0e68dcc934e0808",
+      "bytes": 33002
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
-      "sha256": "dd5600baa7164a8a247ed26ce7945e8554440662b651f8a1b49b1ec523422881",
-      "bytes": 49824
+      "sha256": "2fb8e5a3f25e72196c3f5b4e4fc794ca5f00da09cc9e9f7489166fcb8a24c00e",
+      "bytes": 49879
     },
     {
       "caminho": "martelete-combinado-rompedor-demolidor/index.html",
@@ -2625,8 +2667,8 @@
     },
     {
       "caminho": "nm-chave-de-impacto/index.html",
-      "sha256": "2b904089833e1f7c5f078339721785ff5f906cc5acc060521071ced94d07a21f",
-      "bytes": 51530
+      "sha256": "864627cd1f6a190b1b4095391dd91e2d9358270a7210727e76269b353ac6208e",
+      "bytes": 51445
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
@@ -2640,8 +2682,8 @@
     },
     {
       "caminho": "parafusadeira-brushless-ou-com-escovas/index.html",
-      "sha256": "a8756c50f484ed016fa0444b7b621f22b1acd93ccc983cdbd1eb122fce1a1163",
-      "bytes": 53571
+      "sha256": "26826d2e18b285d60ed237a496116c024792dd75a9788ed2c9f6539f48c1f6d9",
+      "bytes": 54254
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
@@ -2650,8 +2692,8 @@
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
-      "sha256": "2000cdd9cd3dcc039ef70adbd159f29d1c93ebd731888413048bf9560c4d7389",
-      "bytes": 33061
+      "sha256": "e2921454c66b83a3bcf96040e467103a85f79d028d393b543480afcde7d40c4b",
+      "bytes": 34402
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
@@ -2660,13 +2702,18 @@
     },
     {
       "caminho": "parafusadeira-para-montar-moveis-como-escolher/index.html",
-      "sha256": "a54fae20629a371b832d50583d379f48b30085bdeb1ce5ba3a333c9e9f47802a",
-      "bytes": 63223
+      "sha256": "64ca44e4e9aafc574829e9a3effbb765ce4b95c8b403876aff12871bf8f3880e",
+      "bytes": 63172
     },
     {
       "caminho": "privacidade/index.html",
       "sha256": "a3133ee825d005405afeb59e48fe856fe4c1826d82af131a97ca4ba51340e3ed",
       "bytes": 9147
+    },
+    {
+      "caminho": "qual-chave-de-impacto-a-bateria-mais-forte/index.html",
+      "sha256": "a50558e77252c9a5bd431915bebc85f1dcae09767e16f6f69e2cabc8a2572973",
+      "bytes": 46520
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
@@ -2720,8 +2767,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "b117c09dfe521733778679f93cae8947b773fad4a41ec899729cffe4394c6704",
-      "bytes": 6520
+      "sha256": "4320b792dbe32a71a7cb5e936e8945a34557e0d5677708bcfca402e7dfbda182",
+      "bytes": 6648
     },
     {
       "caminho": "sobre/index.html",
@@ -2750,13 +2797,13 @@
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
-      "sha256": "5e789ed2d40f1377f2caf0f273bd66ab0f74d8d9b7b487e122c9b9bb613cf577",
-      "bytes": 54571
+      "sha256": "987dfbd531b7217229e18bdd158055046a2905f79d983922f66eeab50e0a571c",
+      "bytes": 56430
     },
     {
       "caminho": "velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/index.html",
-      "sha256": "9e1174a74f0f855933406db60f6729cd93d257793a7bee0ddedfcf300cae8645",
-      "bytes": 50947
+      "sha256": "19a39f46c7c55d9bd95e6c63d0f772f745a87c26bb1966e38bf6b0f84daa42ae",
+      "bytes": 50062
     }
   ],
   "rollback": "republicar o V1 a partir de 642004d (ou o ZIP do V1 gerado por scripts/artefato-v1.sh); ver docs/V2-DEPLOY.md"
