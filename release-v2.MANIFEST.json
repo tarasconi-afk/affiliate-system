@@ -1,6 +1,6 @@
 {
-  "commit": "b72260031e72de078593b10df814cbd280bf75c4",
-  "gerado_em": "2026-12-18T12:26:07.368Z",
+  "commit": "03a2509e08eaaa7e05f9fafc115dd7c3ce90db95",
+  "gerado_em": "2026-12-19T10:36:49.409Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 21.7 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 20.5 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de b722600 + npm ci"
+      "msg": "checkout limpo de 03a2509 + npm ci"
     },
     {
       "estado": "PASS",
@@ -126,6 +126,7 @@
     "/bateria-parafusadeira-serve-em-outra-marca/ B07MMBKG7C",
     "/bateria-parafusadeira-serve-em-outra-marca/ B099NNF16T",
     "/bosch-gbh-2-24-d-e-bom/ B076KPXF6P",
+    "/bosch-gbh-2-24-d-e-bom/ B076KRB8LP",
     "/bosch-gds-18v-350-vale-a-pena/ B08PTBP5VY",
     "/bosch-gds-18v-350-vale-a-pena/ B0BZFM42M7",
     "/bosch-gds-18v-350-vale-a-pena/ B0DY2P9F8Q",
@@ -141,12 +142,12 @@
     "/broca-ideal-para-furar-ferro/ B00TX9V56C",
     "/broca-ideal-para-furar-ferro/ B07FXGJ8NT",
     "/broca-ideal-para-furar-ferro/ B07V3WLFCZ",
+    "/broca-ideal-para-furar-parede/ B076KRB8LP",
     "/broca-ideal-para-furar-parede/ B07JQ9G1BD",
     "/broca-ideal-para-furar-parede/ B083DMSXSK",
     "/broca-ideal-para-furar-parede/ B084BJWNV6",
     "/broca-ideal-para-furar-parede/ B09FN9NVHY",
     "/broca-ideal-para-furar-parede/ B07JK2YZTY",
-    "/broca-ideal-para-furar-parede/ B076B93CHK",
     "/broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/ B083DMSXSK",
     "/broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/ B07FXGJ8NT",
     "/broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/ B07V3WLFCZ",
@@ -157,17 +158,17 @@
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0DY2P9F8Q",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0DRVGCVPD",
     "/como-escolher-furadeira/ B076KPXF6P",
+    "/como-escolher-furadeira/ B076KRB8LP",
     "/como-escolher-furadeira/ B07JQ9G1BD",
     "/como-escolher-furadeira/ B07MMBKG7C",
     "/como-escolher-furadeira/ B084BJWNV6",
     "/como-escolher-furadeira/ B099NNF16T",
-    "/como-escolher-furadeira/ B09FN9NVHY",
     "/como-escolher-furadeira-para-concreto/ B076KPXF6P",
+    "/como-escolher-furadeira-para-concreto/ B076KRB8LP",
     "/como-escolher-furadeira-para-concreto/ B07JQ9G1BD",
     "/como-escolher-furadeira-para-concreto/ B084BJWNV6",
     "/como-escolher-furadeira-para-concreto/ B09FN9NVHY",
     "/como-escolher-furadeira-para-concreto/ B076B93CHK",
-    "/como-escolher-furadeira-para-concreto/ B07JK2YZTY",
     "/como-escolher-serra-tico-tico/ B005N7ANR0",
     "/disco-de-corte-diferencas-entre-tipos/ B01FXEWXGQ",
     "/disco-de-corte-diferencas-entre-tipos/ B08DGZTHV9",
@@ -199,11 +200,11 @@
     "/furadeira-110v-ou-220v-qual-escolher/ B07QHXQKC9",
     "/furadeira-com-fio-ou-a-bateria/ B099NNF16T",
     "/furadeira-de-impacto-ou-martelete/ B076KPXF6P",
+    "/furadeira-de-impacto-ou-martelete/ B076KRB8LP",
     "/furadeira-de-impacto-ou-martelete/ B07JQ9G1BD",
     "/furadeira-de-impacto-ou-martelete/ B084BJWNV6",
     "/furadeira-de-impacto-ou-martelete/ B09FN9NVHY",
     "/furadeira-de-impacto-ou-martelete/ B07JK2YZTY",
-    "/furadeira-de-impacto-ou-martelete/ B076B93CHK",
     "/furadeira-ou-parafusadeira/ B07MMBKG7C",
     "/furadeira-ou-parafusadeira/ B099NNF16T",
     "/furadeira-ou-parafusadeira/ B00I3PODXE",
@@ -221,6 +222,7 @@
     "/mandril-10mm-ou-13mm/ B0777PGDX4",
     "/martelete-combinado-rompedor-demolidor/ B076B93CHK",
     "/martelete-combinado-rompedor-demolidor/ B076KPXF6P",
+    "/martelete-combinado-rompedor-demolidor/ B076KRB8LP",
     "/nm-chave-de-impacto/ B08PTBP5VY",
     "/nm-chave-de-impacto/ B0BZFM42M7",
     "/nm-chave-de-impacto/ B0DY2P9F8Q",
@@ -294,11 +296,11 @@
     "/tamanhos-de-disco-de-corte/ B0GLFFPG1C",
     "/tamanhos-de-disco-de-corte/ B093G21YJ8",
     "/tipos-de-brocas/ B076KPXF6P",
+    "/tipos-de-brocas/ B076KRB8LP",
     "/tipos-de-brocas/ B07JQ9G1BD",
     "/tipos-de-brocas/ B083DMSXSK",
     "/tipos-de-brocas/ B084BJWNV6",
     "/tipos-de-brocas/ B09FN9NVHY",
-    "/tipos-de-brocas/ B00TX9V56C",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B076KXWDWX",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B076ZR4F36",
     "/tipos-de-disco-para-serra-marmore-como-escolher/ B076ZQZ8F5",
@@ -321,9 +323,9 @@
   ],
   "sitemap_urls": 59,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-b722600.zip",
-    "sha256": "99d6540e80761149705e7b21889c998713294882144d5550e72480515d4c79e9",
-    "arquivos": 520
+    "arquivo": "ferramenta-clara-v2-03a2509.zip",
+    "sha256": "9b2dc8b214ab2b1f0f53401eabce354de57c7c3e987388c8f59eded21ad0874f",
+    "arquivos": 521
   },
   "arquivos": [
     {
@@ -2157,6 +2159,11 @@
       "bytes": 147240
     },
     {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf.webp",
+      "sha256": "da81d80de1048de2fa75e6680cd59c62bd14fb97032aa5dde50907ca74f9313e",
+      "bytes": 107212
+    },
+    {
       "caminho": "_astro/produto-b076kxwdwx.DHpK-wTg.webp",
       "sha256": "1584c591fbaf3c8828f2e00ec599b2867b108494e2038337badeafc1c8782033",
       "bytes": 129710
@@ -2383,8 +2390,8 @@
     },
     {
       "caminho": "bosch-gbh-2-24-d-e-bom/index.html",
-      "sha256": "c2785c8b168af7038679852b16fecf06a8564e87307d6d04e0a1ee30fe9beb0f",
-      "bytes": 29710
+      "sha256": "c1c49e1d0971e1fdc11d7522d6f16e6cea5806641036c6abc8f4b787d6b6b8fb",
+      "bytes": 31743
     },
     {
       "caminho": "bosch-gds-18v-350-vale-a-pena/index.html",
@@ -2393,7 +2400,7 @@
     },
     {
       "caminho": "bosch-gsb-550-re-e-boa/index.html",
-      "sha256": "de0e44449c5537dfde3ddac6cd0aefe266a696899ca08a6cbccccfe7cd98d9fa",
+      "sha256": "10d1d25f59e4a80bf3211ed242ace8a04e36fd8a80920c98be967f0e2b66efa8",
       "bytes": 35500
     },
     {
@@ -2413,8 +2420,8 @@
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "4daa00ae010b9cf25fa926f06519e456feda974298c9af2c136459469bcd1708",
-      "bytes": 65652
+      "sha256": "b2b5b2532a17098bb12e29784903f2973ec0b6e0c1518df6fbad343c7208abee",
+      "bytes": 65635
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
@@ -2428,13 +2435,13 @@
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "dd040a1013486b78fa0a5e30da4203efbfd810f2e8079831391111f2cddeee05",
-      "bytes": 59963
+      "sha256": "f856df653019783bfecc4934070ed6dedca1c6c1ed4a8c4303dea1699381fd38",
+      "bytes": 58484
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "c24a798a3acbe7e2a48ff1751acfaa11192426e420e99e0d30543cf7d3e11323",
-      "bytes": 51346
+      "sha256": "30565827416089843964deab1dfbb5dc3b2e22230d35ffb0241e3916b1f85847",
+      "bytes": 49842
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
@@ -2493,8 +2500,8 @@
     },
     {
       "caminho": "furadeira-110v-ou-220v-qual-escolher/index.html",
-      "sha256": "d58a52d5c2f48f393fd1c50488c6a04aa0666e0770cc2b9988992a3d0d86b4d3",
-      "bytes": 38127
+      "sha256": "5ac4de73aaa7e56a58a937262521d3db1d0b111c5f8810e0f44f58bc8d4cb525",
+      "bytes": 39015
     },
     {
       "caminho": "furadeira-com-fio-ou-a-bateria/index.html",
@@ -2503,8 +2510,8 @@
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
-      "sha256": "cf77acbdb665933daff5c69e231e7603f2574cab221ee5759e29beb8cda82d4b",
-      "bytes": 63849
+      "sha256": "1b3bea002a34b0fe67635a1cb84491eaab25a3fcb503ae7b0c05833fbe433e9f",
+      "bytes": 63912
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
@@ -2783,8 +2790,8 @@
     },
     {
       "caminho": "martelete-combinado-rompedor-demolidor/index.html",
-      "sha256": "2780a1ac813efa9372a5eeb964d1615e7212979c40f6af96cba9509d45cd0fa1",
-      "bytes": 45574
+      "sha256": "4e8ad24ea8ab5dd4e0416df18f401d4111a40face46faf72a737124e340d139d",
+      "bytes": 46455
     },
     {
       "caminho": "nm-chave-de-impacto/index.html",
@@ -2903,8 +2910,8 @@
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "6cd8ab096779cb2d3f62ae1f1691c2e6016831168118292589696530a35e5e3f",
-      "bytes": 62598
+      "sha256": "3a7a94e1bfbb84a7a2be66204331d9acebb513046261e66c7b1ca7771ad9f16f",
+      "bytes": 61300
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
