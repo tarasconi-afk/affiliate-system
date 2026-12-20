@@ -1,6 +1,6 @@
 {
-  "commit": "552068ba9f337aafc01403402b687321df391ade",
-  "gerado_em": "2026-12-20T10:36:53.051Z",
+  "commit": "7b118495ce6fe8a47271ab06a010b696cb77b238",
+  "gerado_em": "2026-12-20T16:01:33.607Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 19.3 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 19.2 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 552068b + npm ci"
+      "msg": "checkout limpo de 7b11849 + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (60 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (62 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 112,
+  "scripts_executaveis_no_html": 116,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -180,6 +180,8 @@
     "/disco-de-corte-para-ferro-qual-escolher/ B0BRYJ2JW5",
     "/disco-de-corte-para-ferro-qual-escolher/ B0GLFFPG1C",
     "/disco-de-corte-para-ferro-qual-escolher/ B093G21YJ8",
+    "/esmerilhadeira-bosch-gws-850-e-boa/ B08DGZTHV9",
+    "/esmerilhadeira-bosch-gws-850-e-boa/ B0BRYJ2JW5",
     "/esmerilhadeira-ou-lixadeira/ B01FXEWXGQ",
     "/esmerilhadeira-ou-lixadeira/ B08DGZTHV9",
     "/esmerilhadeira-ou-lixadeira/ B0BRYJ2JW5",
@@ -270,6 +272,7 @@
     "/qual-potencia-escolher-para-furadeira/ B00TX9V56C",
     "/qual-potencia-escolher-para-furadeira/ B076CSTKPX",
     "/qual-serra-circular-comprar/ B01KT2UGOI",
+    "/serra-circular-makita-hs7010-e-boa/ B01KT2UGOI",
     "/serra-de-esquadria-para-que-serve/ B0BCXG16GG",
     "/serra-marmore-e-a-mesma-coisa-que-makita/ B0778THVV2",
     "/serra-marmore-mais-leve-qual-escolher/ B076KXWDWX",
@@ -321,11 +324,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0777PGDX4",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 59,
+  "sitemap_urls": 61,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-552068b.zip",
-    "sha256": "523490b3a2490e3b3c303dca192975e301c1ae58b40db5b5f62fc300145b41b2",
-    "arquivos": 521
+    "arquivo": "ferramenta-clara-v2-7b11849.zip",
+    "sha256": "7a6aad64e9902f5453db4b5c350f7442aa179b76fb0cc073629e176d3df547e6",
+    "arquivos": 539
   },
   "arquivos": [
     {
@@ -1074,6 +1077,46 @@
       "bytes": 264906
     },
     {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_1W2YdI.webp",
+      "sha256": "3198ac9d2798ebc4a99c72d7f9010b5dbacb40f7e8ddb28ec6d67e6dd6e5304f",
+      "bytes": 83340
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_1yFcl9.avif",
+      "sha256": "886cdfa1c482938c43a1844c4bcb2887bcc8212f5604f3a515d076b055f1450c",
+      "bytes": 26002
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_25EPji.avif",
+      "sha256": "2ff9d9a910fc44b2c0b363aadf78828dcd2bb243875e5496fb175722e7ca7b12",
+      "bytes": 82427
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_YntUk.webp",
+      "sha256": "9a938381d031515fc7be750d1a719300dcc6694de4dc35e170d7355e8bf32a99",
+      "bytes": 19340
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_Z1SnTHi.avif",
+      "sha256": "5c47e44335b2f0ad5c9f08e03d964728b02a655e07ac635277313daf63091a05",
+      "bytes": 10579
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_Z91Rlj.webp",
+      "sha256": "23fd11d7f1e0bf8f1d792b57341d89917ae9fa9b2b5bf8c4820b34e96ef0b253",
+      "bytes": 146590
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_ZCJwPa.webp",
+      "sha256": "a9ae47a3781b3671458a27a8af4666c400c0ee261f663ceb78a0bc11ffe5743e",
+      "bytes": 45030
+    },
+    {
+      "caminho": "_astro/pagina-esmerilhadeira-bosch-gws-850-e-boa.CtYVeqFO_ZUE4tH.avif",
+      "sha256": "65bda4c7e37b51151eb6236d27a5b4dd14f64d1c257feb6dd25c9a6fadbe47d5",
+      "bytes": 48930
+    },
+    {
       "caminho": "_astro/pagina-esmerilhadeira-ou-lixadeira.C46tWfmf_231G0S.avif",
       "sha256": "18c31358f84c77794dff09c29115d732ad73015798c9475e87b85e552b227573",
       "bytes": 10195
@@ -1632,6 +1675,46 @@
       "caminho": "_astro/pagina-qual-serra-circular-comprar.12lH7feY_Z3fNkX.avif",
       "sha256": "d1f0c194785cee35fe1a8fb2a888b00a97f6f0e805bea06acc7c378c4c79b0ae",
       "bytes": 51252
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_11be73.avif",
+      "sha256": "c0cf204681fc2d3c4ea3158b1c7d93f4cfced956b71cb424cb6e1fbb20fd902b",
+      "bytes": 38147
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_1MNqfr.webp",
+      "sha256": "76a876a735c4384c0e9183dcea898ed8804ab74248a851053bb960fe85f22b88",
+      "bytes": 137954
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_1Sbbnn.webp",
+      "sha256": "29403d13b738f3c59b57933f3521a35611a13a83019d78439af938aa9fd27595",
+      "bytes": 40362
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_CwNvf.avif",
+      "sha256": "6c14f428e2708ee50753b94cce52ea2318cd4bdcb9b3426f945bf863c3f62b49",
+      "bytes": 8531
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_Z12FYSS.avif",
+      "sha256": "00c0ddffc796e0fc7bd905d6dd7733d9022166b935c776252d7b709ad5ad94ca",
+      "bytes": 66730
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_Z1biPYs.webp",
+      "sha256": "dc93c29f84b4ccaf91a846803c966508c7ac5f8895668682540abb073a218052",
+      "bytes": 75424
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_Z1yRUF4.webp",
+      "sha256": "b309dcc401cb431c66a278a84cf5a818dbfaf5e5d3544c7bd29d62b2e153bf38",
+      "bytes": 17588
+    },
+    {
+      "caminho": "_astro/pagina-serra-circular-makita-hs7010-e-boa.7nC3pMH8_ZYAdff.avif",
+      "sha256": "862f6f9f0f4146ef1e85166b5f00092fb4800687acb2cfa8dca5154d662a8770",
+      "bytes": 19640
     },
     {
       "caminho": "_astro/pagina-serra-de-esquadria-ou-serra-de-bancada-qual-escolher.CUzzRIcp.webp",
@@ -2380,8 +2463,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "71917fe4cd69bf91d5c2d4d65913d3245c47fb2d6f1cf7ee2e2b388f4a5c1404",
-      "bytes": 13187
+      "sha256": "87d9b084af0eb919d4eed16aec4f41636b10a2e624ed267f6212031689bbf3f7",
+      "bytes": 13325
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2435,8 +2518,8 @@
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "03166e5782bee35adcbd59df426d4d0a771b0a3c98089ddba0b441fcbb5d03fe",
-      "bytes": 58484
+      "sha256": "89d969c4898641e192db9da9f81ebe92711abb7e1a9b9055a36545516a2e9d39",
+      "bytes": 58470
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
@@ -2470,23 +2553,28 @@
     },
     {
       "caminho": "disco-de-corte-diferencas-entre-tipos/index.html",
-      "sha256": "73b68b44a50e174241ca68063c81230ed6d55268ffd1e2de8fa8317ab2c7a903",
-      "bytes": 55785
+      "sha256": "e413e838378d04b45e0ff47d7bb0b7cead9c148b8f2b1a3782df971ddda7163e",
+      "bytes": 55854
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "11520e242fcdfb1f5968456c5076d22871b731040391a908daf48939d9e261c5",
-      "bytes": 42090
+      "sha256": "433c68c3b9a33c2ca5890f384a17a0e2ae8d857f4ed09a5308e458de75c14256",
+      "bytes": 42013
+    },
+    {
+      "caminho": "esmerilhadeira-bosch-gws-850-e-boa/index.html",
+      "sha256": "1ae6002c0c3fe2f46055b67e7b863836e5b912332f300b579dfe58efbd669624",
+      "bytes": 33505
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "7013ebc0c8306da0bc85ac0882464cad5da8fda77360253c9c2c15c344dcae50",
-      "bytes": 51586
+      "sha256": "0704a5a6aa476830ba9b58c3f4e72308319b9112e98d7bf39558a0f1283276cd",
+      "bytes": 51678
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "3d4ed4c8eeed065677d3b5d2f0988290033e9a226eea46308f4da7e41870b480",
-      "bytes": 51644
+      "sha256": "8acee28b0fb29ab76682e9deafa80ef9d2d50026d8509f2e2649b63c1a0d9362",
+      "bytes": 51687
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
@@ -2510,8 +2598,8 @@
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
-      "sha256": "7206f533f2961ace033b27cabc52a60ba78b96841afc0962f0656991bbb7e549",
-      "bytes": 63912
+      "sha256": "ad97e26bb61a373bca4b9d25cf2f4c884b805e6f4dc559530e2a45f754b3d5e8",
+      "bytes": 62730
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
@@ -2520,8 +2608,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "7c45cb455ea8f00e591b9abb7773803b1c2883681b6dd4ed715b92dee518684b",
-      "bytes": 98029
+      "sha256": "368a3756ab6e26773462144b3e0e13e2477f5e4174452094df445355618e8386",
+      "bytes": 101907
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2770,8 +2858,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "d796cd6680a958d7f9f552e74ac9f6852f36a7bbf9a3be527c846f9b6b321251",
-      "bytes": 119957
+      "sha256": "806ef8e196850a58176fea9510eb776cb9c871d9059aaebeda1357468d472a68",
+      "bytes": 124805
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2800,8 +2888,8 @@
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
-      "sha256": "d82dfc25a5d4dd0c30a7a5221ba7508f4632dd32981955fb819af536ef813a71",
-      "bytes": 40347
+      "sha256": "8408f8f7b111c3bf3ddf789f0fad2d88dd4f39807edb47e17d37b1e9bd6190e7",
+      "bytes": 40422
     },
     {
       "caminho": "parafusadeira-12v-ou-18v/index.html",
@@ -2845,8 +2933,8 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "67b9ebf46cd0182a77b89f88b66a55869cc97e781afed6995de1c41b4ecd6841",
-      "bytes": 51969
+      "sha256": "b728a4ee335c609907e18a590040f481d89adc90a753d0c9da2b7dfbe01070cf",
+      "bytes": 52080
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
@@ -2855,8 +2943,8 @@
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "96cf4f634f73ce9b5cc140ba93788c21a6df76f3617c7327d0c740327ccdf627",
-      "bytes": 52027
+      "sha256": "32548d41e1e9683668acd1e4bcb1fce8705e2c44a375ec814c342e6d4858514d",
+      "bytes": 51906
     },
     {
       "caminho": "robots.txt",
@@ -2864,9 +2952,14 @@
       "bytes": 75
     },
     {
+      "caminho": "serra-circular-makita-hs7010-e-boa/index.html",
+      "sha256": "bdced84366e90b473356f99c1203ea3b1d5e69a25c63bf76456d6ad6c858dac5",
+      "bytes": 29278
+    },
+    {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "9ffd017de4687a5223708bb4d1d0153903c3de061762dbee654dff55dc556445",
-      "bytes": 52603
+      "sha256": "2041e740e934c531f73d67e7a0f96f23d7d9f93039c2732aead7ec8e6fabacdb",
+      "bytes": 52540
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
@@ -2875,28 +2968,28 @@
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
-      "sha256": "cb721256eaa195167211c54a603052952c2b999a5c017967550ddf183effdd66",
-      "bytes": 41987
+      "sha256": "3eb9a3abf2f9b563550d95b2ba368d4007022ccafae98b733402f1f1090bf551",
+      "bytes": 42039
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "7d9c8bf35ad49e38c390aa4d621de5d871f0f16f72d15e60de5d386e7b0804fc",
-      "bytes": 52724
+      "sha256": "4ff0d7e5f6d9109e127b1b90d3349722c23b0482eab95622fc83b2f119e7a5d1",
+      "bytes": 52692
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "83715e62dfb9e389a56f1bf35a138e162ea0eb0a27ec206e362e2614930b7383",
-      "bytes": 40969
+      "sha256": "a20b7093e067bbfc18e2604377ba0098b354803110c133ef89b3b3f26899f326",
+      "bytes": 40817
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "346b9712f42792be393068b5d74bf7e58f39082364b6842e6edca2c9f4acffa0",
-      "bytes": 41393
+      "sha256": "3dfe7b246947ff59e010308053badbff2d214b6915c16df2ad1c9b6f1bc1420e",
+      "bytes": 41500
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "528b8c66301e1f325227f3bb23b97b0a7ac52f553b9d3a0165c42e3eb3a851fd",
-      "bytes": 6878
+      "sha256": "ee38e3ed27dab8f1104ec7c50402029ef73e6439ece0063f80ebc8c2fcb89350",
+      "bytes": 7118
     },
     {
       "caminho": "sobre/index.html",
@@ -2905,8 +2998,8 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "30faf11e4a283acae9999224019a62cf64b036291fbcf57884e5af8d28d0da3e",
-      "bytes": 43292
+      "sha256": "3c8dda6fde7dbb4da4acce62ad041e346fffe8e082daa18190ba423795227fc5",
+      "bytes": 43369
     },
     {
       "caminho": "tipos-de-brocas/index.html",
@@ -2915,13 +3008,13 @@
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "5e957b7559b7a489292637ae1c6f3ec126524ac1ed44d48bef6370e726063279",
-      "bytes": 51422
+      "sha256": "52f3d2879f464bdc0a428063d4faedfc9cb530f769c524cbf7fe4b5fce7baa22",
+      "bytes": 51521
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
-      "sha256": "0f7073dc0129645a5f4a825db76280b8d468c4d69a45e69e7536012958aabff1",
-      "bytes": 57855
+      "sha256": "fdb9224bc46230923df4da71120bb5b85af99b31bb549fda0ad460589ed2dbfc",
+      "bytes": 57737
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
