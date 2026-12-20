@@ -1,6 +1,6 @@
 {
-  "commit": "f549ff8adb7b9cda72f3cf2fce04b5507dd850ed",
-  "gerado_em": "2026-12-20T16:59:20.187Z",
+  "commit": "0e86e572fe3e63ac91a0890004860b20417df881",
+  "gerado_em": "2026-12-20T19:30:01.331Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 19.2 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 41.0 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de f549ff8 + npm ci"
+      "msg": "checkout limpo de 0e86e57 + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (62 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (63 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 116,
+  "scripts_executaveis_no_html": 118,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -207,6 +207,7 @@
     "/furadeira-de-impacto-ou-martelete/ B084BJWNV6",
     "/furadeira-de-impacto-ou-martelete/ B09FN9NVHY",
     "/furadeira-de-impacto-ou-martelete/ B07JK2YZTY",
+    "/furadeira-makita-hp0300-e-boa/ B084BJWNV6",
     "/furadeira-ou-parafusadeira/ B07MMBKG7C",
     "/furadeira-ou-parafusadeira/ B099NNF16T",
     "/furadeira-ou-parafusadeira/ B00I3PODXE",
@@ -324,11 +325,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0777PGDX4",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 61,
+  "sitemap_urls": 62,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-f549ff8.zip",
-    "sha256": "5f6c6abe77f90e1ec02c9427717e6b3fd114af0e819e932081e444a518056770",
-    "arquivos": 539
+    "arquivo": "ferramenta-clara-v2-0e86e57.zip",
+    "sha256": "7a2c0278c702b179e574b4e626cb96e1df405ac7d0d7e72ab4a733a598789607",
+    "arquivos": 548
   },
   "arquivos": [
     {
@@ -1315,6 +1316,46 @@
       "caminho": "_astro/pagina-furadeira-com-fio-ou-a-bateria.BUAqhLtl_hWJgf.avif",
       "sha256": "ea07be7a45f0c305cf519d760f54cc96b1abff426b0cba6947f54fd5131a3f71",
       "bytes": 41542
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_Z10Gdyg.avif",
+      "sha256": "2b2ef8fee0ed4b75403395b5be51ff953c81864efbba9c222c37011f4a7d78c1",
+      "bytes": 9650
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_Z1YKBwF.avif",
+      "sha256": "596107e659117ff9796f757616a1181a0cfec8be6902729c32f9f10927f659dc",
+      "bytes": 80218
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_Z1kN8cx.webp",
+      "sha256": "02f777c5708265d910cef8e397505d01bd50e5cc7ad2ea6a00f3ef38600d4dc2",
+      "bytes": 148736
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_Z27JyDp.webp",
+      "sha256": "70567adf66002ccda1cb0382d477aae43142a4a0ca4f124c1d8550e0b4017596",
+      "bytes": 81286
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_Z2egJNG.webp",
+      "sha256": "65f7ae521697c7c2f0f5b94df8dce68368d8af2df7b247de4190bbdfd717daa8",
+      "bytes": 43512
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_Z2oxapK.webp",
+      "sha256": "3543f0d3cbb9cb1ad7ed9b468c1290428f6c2318b9af4b313ef6fdc804e99cff",
+      "bytes": 17620
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_ZPpMWc.avif",
+      "sha256": "573a3e063ad6812ae8fc364cd07d7e37aa1608d8046755d2eb25882988cf6228",
+      "bytes": 24178
+    },
+    {
+      "caminho": "_astro/pagina-furadeira-makita-hp0300-e-boa.DXDeXlaK_j3Ftm.avif",
+      "sha256": "9370c4d2161cca3ec2098d8361a9b3f11dac7d51faf109701a6c280472ae67be",
+      "bytes": 47198
     },
     {
       "caminho": "_astro/pagina-furadeira-ou-parafusadeira.whaN1tOk_1Si8TJ.webp",
@@ -2453,18 +2494,18 @@
     },
     {
       "caminho": "bateria-2ah-ou-4ah-parafusadeira/index.html",
-      "sha256": "102852af16467033155fee06fcbf2842ccb1f2313e927ca85edf04d539cbce8f",
-      "bytes": 34743
+      "sha256": "ff9e921f0bdb1b4690bf011595ee6f0a92bd385abb5e736db2e5aecb1393e35a",
+      "bytes": 34395
     },
     {
       "caminho": "bateria-parafusadeira-serve-em-outra-marca/index.html",
-      "sha256": "75b9f445bfaec5b5a7a1cc088a9d119a80ea53b2bc15061453e1e4b54b252ce9",
-      "bytes": 56455
+      "sha256": "9c0b175c51eab5b375622294ceda9cff9b76b1dae5252c710452643beb72f42b",
+      "bytes": 58015
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "87d9b084af0eb919d4eed16aec4f41636b10a2e624ed267f6212031689bbf3f7",
-      "bytes": 13325
+      "sha256": "5404845ccd98a27ae0ff073c95d1b20cfb2c91ddb1d3600dc2bc2a1b86a02101",
+      "bytes": 13445
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2478,28 +2519,28 @@
     },
     {
       "caminho": "bosch-gds-18v-350-vale-a-pena/index.html",
-      "sha256": "c0da4bf2838860b64e87162d4ad05404068f5972dd2452db867f3f5f5f617962",
-      "bytes": 40047
+      "sha256": "26df07a62b601a366143b7cbfad6c048cd66fe4852790bcd6ff00413e66ee8f8",
+      "bytes": 38645
     },
     {
       "caminho": "bosch-gsb-550-re-e-boa/index.html",
-      "sha256": "10d1d25f59e4a80bf3211ed242ace8a04e36fd8a80920c98be967f0e2b66efa8",
-      "bytes": 35500
+      "sha256": "1d7c53c2e8df4df0b172b4e11df21ac5ddbedcf376e782c9af56259cdd97c39a",
+      "bytes": 35728
     },
     {
       "caminho": "bosch-ou-makita-parafusadeira/index.html",
-      "sha256": "c7375248b8028be71c4e3c7cc2dbe4107a916025201d040c8d192250d55b8d22",
-      "bytes": 41236
+      "sha256": "d248a76fddd624ec218791193dbd6b384b696e3f8cb11cc499b7a75086f6fcfb",
+      "bytes": 40251
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
-      "sha256": "858ef503ee0ceb93e063aa1898ee38f59fb7dc797283dce83cb58b2fd2c2cd35",
-      "bytes": 51010
+      "sha256": "dd18d6e7c2e85013983a46ebbe732b519bea2a96939fef4aa8f8264423bdbf75",
+      "bytes": 50624
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "4b6cf3f5200e5cb6850403d04b8d1d8f269fad05824e1aad333771749618391f",
-      "bytes": 49551
+      "sha256": "ead0f1aff3c9d7c65323f76dfaaf1e600bd5b037994e48296976ef3989e29f8a",
+      "bytes": 49709
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
@@ -2508,13 +2549,13 @@
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
-      "sha256": "0fed97497d283795dd1ed4a3c2ff59a0e446fce842346ac572148cf844946326",
-      "bytes": 38951
+      "sha256": "e3fc27f42e462debe92f765d52ccc3ff51a1e0a3107e8b400eed501e2a75661f",
+      "bytes": 40355
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "3fa8e7c57cd780480c35df050cef7f472935562493984f64cac96e7a0d2f8484",
-      "bytes": 64597
+      "sha256": "8a328abafc9765517f4f561058eca47fe798344cbb3d3a27599f5fb21095f8c5",
+      "bytes": 64584
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
@@ -2563,8 +2604,8 @@
     },
     {
       "caminho": "esmerilhadeira-bosch-gws-850-e-boa/index.html",
-      "sha256": "1ae6002c0c3fe2f46055b67e7b863836e5b912332f300b579dfe58efbd669624",
-      "bytes": 33505
+      "sha256": "ee78fff097c81299f3370487357d1b0e7da3280dbc2b40a73d4289a99ee9c944",
+      "bytes": 34636
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
@@ -2578,8 +2619,8 @@
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "ba7a6433955368529889d0943516bceda1297b77b6e6c6259f838a495f4228e1",
-      "bytes": 51306
+      "sha256": "2d16710f717dfaa7af2024171bb855b18254a174197c2173c58ba35161eeac70",
+      "bytes": 52518
     },
     {
       "caminho": "favicon.svg",
@@ -2602,14 +2643,19 @@
       "bytes": 62730
     },
     {
+      "caminho": "furadeira-makita-hp0300-e-boa/index.html",
+      "sha256": "89733b1200a2fc7d11eb7473f8ae977e66c00460df36ba69beec76a7ef649fb4",
+      "bytes": 31715
+    },
+    {
       "caminho": "furadeira-ou-parafusadeira/index.html",
       "sha256": "c4bd9b8cea20457eb7777b4b77b5febeec737dba8e29f7a323d244d389b4502e",
       "bytes": 46480
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "44b788a8f60d918b1b836d68ad1884b45aa37e6bca7eacd98bcde9ddb01f1f37",
-      "bytes": 101900
+      "sha256": "c65935f991485280a23ef2941e50a1544fffed9679175132b41beece16e69437",
+      "bytes": 103793
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2858,8 +2904,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "f36d89e04291704caf06b8de4aaecb64b2ce84be81e2cae0bd490e9ea7600f1f",
-      "bytes": 124845
+      "sha256": "3abbab1d1980998c533ab2c16b9f9bffff51a2d43c16a8fd1bda2583935e55b8",
+      "bytes": 127211
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2908,8 +2954,8 @@
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
-      "sha256": "e2921454c66b83a3bcf96040e467103a85f79d028d393b543480afcde7d40c4b",
-      "bytes": 34402
+      "sha256": "2000cdd9cd3dcc039ef70adbd159f29d1c93ebd731888413048bf9560c4d7389",
+      "bytes": 33061
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
@@ -2943,8 +2989,8 @@
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "19d35c425bf2d2049c6873d592df45084c26d6b6265b34e54ee975cde1da267a",
-      "bytes": 51946
+      "sha256": "40cfb7a18b692646a8fd9d5b6aa5d4bf9b5c89a949b4fda742b69cd707960af5",
+      "bytes": 52041
     },
     {
       "caminho": "robots.txt",
@@ -2953,8 +2999,8 @@
     },
     {
       "caminho": "serra-circular-makita-hs7010-e-boa/index.html",
-      "sha256": "560547b7365741ec6812d904e9f9ccdcd1ef91d9c78d4f61f464233994ad66ea",
-      "bytes": 29318
+      "sha256": "16e4bf5a9fcace15df85c4676d190e45e6baa018a379a55c51b0161989888125",
+      "bytes": 30160
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
@@ -2988,8 +3034,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "f7b2d959b51a981df8c03669ba073e3e8fe8a7f9a23f5e2de9ff258b1de18d57",
-      "bytes": 7118
+      "sha256": "b3cb1da706a7489c73a57b547a3971defa3269e58d24d28e285a9029421f9d29",
+      "bytes": 7233
     },
     {
       "caminho": "sobre/index.html",
@@ -3018,13 +3064,13 @@
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
-      "sha256": "a4868ff8412988eade94a29e8d0af3b8f789f3cc0f399c94649b7bab657e4a55",
-      "bytes": 58430
+      "sha256": "18c7d94fadc9ceea972615742ec53912bb0d8a247dda2c883e72210140c93595",
+      "bytes": 58595
     },
     {
       "caminho": "velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/index.html",
-      "sha256": "5f40b0c168ffc3040658c223bfc7bd4f6cf20644a68406fa6cce97c91c25d625",
-      "bytes": 50062
+      "sha256": "fc072b45c9f883214aa6545093237721f84ca2b8c1b99e02ad9d341772cb0b1c",
+      "bytes": 51200
     }
   ],
   "rollback": "republicar o V1 a partir de 642004d (ou o ZIP do V1 gerado por scripts/artefato-v1.sh); ver docs/V2-DEPLOY.md"
