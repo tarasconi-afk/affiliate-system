@@ -1,6 +1,6 @@
 {
-  "commit": "7b118495ce6fe8a47271ab06a010b696cb77b238",
-  "gerado_em": "2026-12-20T16:01:33.607Z",
+  "commit": "f549ff8adb7b9cda72f3cf2fce04b5507dd850ed",
+  "gerado_em": "2026-12-20T16:59:20.187Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 7b11849 + npm ci"
+      "msg": "checkout limpo de f549ff8 + npm ci"
     },
     {
       "estado": "PASS",
@@ -326,8 +326,8 @@
   ],
   "sitemap_urls": 61,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-7b11849.zip",
-    "sha256": "7a6aad64e9902f5453db4b5c350f7442aa179b76fb0cc073629e176d3df547e6",
+    "arquivo": "ferramenta-clara-v2-f549ff8.zip",
+    "sha256": "5f6c6abe77f90e1ec02c9427717e6b3fd114af0e819e932081e444a518056770",
     "arquivos": 539
   },
   "arquivos": [
@@ -2528,8 +2528,8 @@
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "0f033b29bb080a10a41c3391bb1bbf154ed4ab54bed0187731fbc42197cafb29",
-      "bytes": 46771
+      "sha256": "e5c47bc3b52391452af13aa94b52600148af81ed69a3ffe035fa896cd29615f4",
+      "bytes": 46840
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -2608,8 +2608,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "368a3756ab6e26773462144b3e0e13e2477f5e4174452094df445355618e8386",
-      "bytes": 101907
+      "sha256": "44b788a8f60d918b1b836d68ad1884b45aa37e6bca7eacd98bcde9ddb01f1f37",
+      "bytes": 101900
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2858,8 +2858,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "806ef8e196850a58176fea9510eb776cb9c871d9059aaebeda1357468d472a68",
-      "bytes": 124805
+      "sha256": "f36d89e04291704caf06b8de4aaecb64b2ce84be81e2cae0bd490e9ea7600f1f",
+      "bytes": 124845
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2943,8 +2943,8 @@
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "32548d41e1e9683668acd1e4bcb1fce8705e2c44a375ec814c342e6d4858514d",
-      "bytes": 51906
+      "sha256": "19d35c425bf2d2049c6873d592df45084c26d6b6265b34e54ee975cde1da267a",
+      "bytes": 51946
     },
     {
       "caminho": "robots.txt",
@@ -2953,8 +2953,8 @@
     },
     {
       "caminho": "serra-circular-makita-hs7010-e-boa/index.html",
-      "sha256": "bdced84366e90b473356f99c1203ea3b1d5e69a25c63bf76456d6ad6c858dac5",
-      "bytes": 29278
+      "sha256": "560547b7365741ec6812d904e9f9ccdcd1ef91d9c78d4f61f464233994ad66ea",
+      "bytes": 29318
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
@@ -2983,12 +2983,12 @@
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "3dfe7b246947ff59e010308053badbff2d214b6915c16df2ad1c9b6f1bc1420e",
-      "bytes": 41500
+      "sha256": "14753e5f3f4d0965d2d130cea4db268c9fb9f9769d24065c1fdb65e6ba1570bf",
+      "bytes": 41540
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "ee38e3ed27dab8f1104ec7c50402029ef73e6439ece0063f80ebc8c2fcb89350",
+      "sha256": "f7b2d959b51a981df8c03669ba073e3e8fe8a7f9a23f5e2de9ff258b1de18d57",
       "bytes": 7118
     },
     {
