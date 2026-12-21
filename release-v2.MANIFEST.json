@@ -1,6 +1,6 @@
 {
-  "commit": "6269786af41705a14dd6689274997a9c83264fe2",
-  "gerado_em": "2026-12-21T10:37:28.880Z",
+  "commit": "c2a2ae6e5063d74169f23776e20bea098ea05c9b",
+  "gerado_em": "2026-12-21T12:12:35.357Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 6269786 + npm ci"
+      "msg": "checkout limpo de c2a2ae6 + npm ci"
     },
     {
       "estado": "PASS",
@@ -67,7 +67,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "qa:previa no artefato (63 páginas · 0 erro(s))"
+      "msg": "qa:previa no artefato (64 páginas · 0 erro(s))"
     },
     {
       "estado": "PASS",
@@ -102,7 +102,7 @@
       "msg": "nenhum arquivo sensível no artefato"
     }
   ],
-  "scripts_executaveis_no_html": 118,
+  "scripts_executaveis_no_html": 120,
   "donos_das_urls": {
     "bateria-2ah-ou-4ah-parafusadeira": "nativa (approve)",
     "bateria-parafusadeira-serve-em-outra-marca": "nativa (approve)",
@@ -275,6 +275,9 @@
     "/qual-serra-circular-comprar/ B01KT2UGOI",
     "/serra-circular-makita-hs7010-e-boa/ B01KT2UGOI",
     "/serra-de-esquadria-para-que-serve/ B0BCXG16GG",
+    "/serra-marmore-bosch-gdc-150-titan-e-boa/ B076KXWDWX",
+    "/serra-marmore-bosch-gdc-150-titan-e-boa/ B076ZR4F36",
+    "/serra-marmore-bosch-gdc-150-titan-e-boa/ B076ZQZ8F5",
     "/serra-marmore-e-a-mesma-coisa-que-makita/ B0778THVV2",
     "/serra-marmore-mais-leve-qual-escolher/ B076KXWDWX",
     "/serra-marmore-mais-leve-qual-escolher/ B076ZR4F36",
@@ -325,11 +328,11 @@
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0777PGDX4",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
-  "sitemap_urls": 62,
+  "sitemap_urls": 63,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-6269786.zip",
-    "sha256": "c299604d12ef8db83e53c9e8ffeaec4a9ed0bf686b3d1ad9cd6de1e7c8afbe34",
-    "arquivos": 548
+    "arquivo": "ferramenta-clara-v2-c2a2ae6.zip",
+    "sha256": "06d3a0ce418420283181fd30df0ee57f6db449b3bfd36b60acdb37af9fbf5cda",
+    "arquivos": 557
   },
   "arquivos": [
     {
@@ -1803,6 +1806,46 @@
       "bytes": 82026
     },
     {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_1Flisl.webp",
+      "sha256": "1d307c9babb1782b32c4809c20b16e988a071c3a8cd246a58fd0e5aeb65a63b1",
+      "bytes": 32956
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_1zEC1k.webp",
+      "sha256": "f8076f8db488c5ec18d9d6169d0c88a2beb5eb41d2d2e7f1326f2e545b7e56b3",
+      "bytes": 111368
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_2aMNeF.avif",
+      "sha256": "e94910473746daffeaa12527a6adfb69526273e14a7b3cf3d931a0e6a882d173",
+      "bytes": 36849
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_7suKN.avif",
+      "sha256": "0ab3943567e92bd596a39d505259cad7e98fa9c37b5edf9ae28201aa0b499edb",
+      "bytes": 7673
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_Z135ozM.avif",
+      "sha256": "13c02967dd30e2f2fc612a062c740b61489166770d56bcb3c8bbb9b9f6b04e84",
+      "bytes": 19124
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_Z1Aw9It.avif",
+      "sha256": "0ad3b77d70d1c83eba5d4f989059d71499cd4049a179f859569239a89fd8369f",
+      "bytes": 63153
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_Z2ehV00.webp",
+      "sha256": "63114986489065dc24caf765abb3cc3048e708560e8937b7820a4d85e0363d86",
+      "bytes": 13286
+    },
+    {
+      "caminho": "_astro/pagina-serra-marmore-bosch-gdc-150-titan-e-boa.D0Ydd9Aw_iYdTQ.webp",
+      "sha256": "9fafd0aa30262f329c6c0c3a195c436e34af1d39799b2383e8dcfd385fad0f3f",
+      "bytes": 61230
+    },
+    {
       "caminho": "_astro/pagina-serra-marmore-e-a-mesma-coisa-que-makita.DeHXF1FX_1a7nn9.webp",
       "sha256": "0fc02e7883d0fbb0d2ef9c5f19dbf74b5d1a13257e1ff8eefb8e890a4879f50d",
       "bytes": 116694
@@ -2504,8 +2547,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "5404845ccd98a27ae0ff073c95d1b20cfb2c91ddb1d3600dc2bc2a1b86a02101",
-      "bytes": 13445
+      "sha256": "424416be0bed398a69b44f4eca9a8a8860b5f81ad2ca4ffa6dc4a463c5fba2ed",
+      "bytes": 13454
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2599,8 +2642,8 @@
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "cb745db4461448f4109efa58cc59fe5793359e87e57a4e7ffe6c6cde9991dc18",
-      "bytes": 42013
+      "sha256": "a57c0c2a65aac7f8ea25f5341f353014a6c9d1e6561cae9c9fc19c0eb4acea05",
+      "bytes": 42107
     },
     {
       "caminho": "esmerilhadeira-bosch-gws-850-e-boa/index.html",
@@ -2654,8 +2697,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "c65935f991485280a23ef2941e50a1544fffed9679175132b41beece16e69437",
-      "bytes": 103793
+      "sha256": "4ce30dfec998b6030907227945361a0ea4c517861b22e64226d8efaf59c9f152",
+      "bytes": 105790
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2904,13 +2947,13 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "3abbab1d1980998c533ab2c16b9f9bffff51a2d43c16a8fd1bda2583935e55b8",
-      "bytes": 127211
+      "sha256": "da4dc6e6a80ed75e4edce213355a161bf7abc65cb598b46ed8f63d4e160a311d",
+      "bytes": 129690
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
-      "sha256": "172c72a9387def51deb5e8cb5b19e50b42db4532b2145968a4c85dc01f6774c0",
-      "bytes": 47404
+      "sha256": "36664bc28ef093bdf8c993911602169769bbdbeea6bf1411e08f23184917c223",
+      "bytes": 46082
     },
     {
       "caminho": "makita-dhp482z-ferramenta-avulsa-bateria-parafusadeira-furadeira-impacto-v/index.html",
@@ -2934,8 +2977,8 @@
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
-      "sha256": "8408f8f7b111c3bf3ddf789f0fad2d88dd4f39807edb47e17d37b1e9bd6190e7",
-      "bytes": 40422
+      "sha256": "c444b5d4b9f59d3a79dfcb5627ac483e4fc6fce23048c1247b73f229bbde0083",
+      "bytes": 40328
     },
     {
       "caminho": "parafusadeira-12v-ou-18v/index.html",
@@ -2979,8 +3022,8 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "0aa410079b1c933f312d34802a1c7c8369e1d861f490fddc3cd37cac167d1fb0",
-      "bytes": 52080
+      "sha256": "115bae539815667302db894ee0bd48435a9fadc09facd02ca04612a75927a17e",
+      "bytes": 52155
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
@@ -3004,18 +3047,23 @@
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "60429bfda1833114cf0da3e529e25d830c4ea245a8380377490e2508066e90bc",
-      "bytes": 52540
+      "sha256": "9f3f4a0424090e9e1b6b8d05350c7cd5dfb4d7644c10d9e87363bc1060b5fb83",
+      "bytes": 52433
+    },
+    {
+      "caminho": "serra-marmore-bosch-gdc-150-titan-e-boa/index.html",
+      "sha256": "67e5380496b85530898ec4cb173d68def49c4d503fa02067e483c958502b12a6",
+      "bytes": 34060
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "f6d466dba81de390c768340b84d0be1d4a4ab87968ca29551bb8b9ab87a19004",
-      "bytes": 38770
+      "sha256": "19739b69c78ccc21c57008cfb49b348d8c77560d7b847aaa2d49b242df9d9475",
+      "bytes": 38820
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
-      "sha256": "3eb9a3abf2f9b563550d95b2ba368d4007022ccafae98b733402f1f1090bf551",
-      "bytes": 42039
+      "sha256": "0a3e98b25cb52d5ae4c9868546d271446f434fa2c4b83c47e7f310b4947d9fe9",
+      "bytes": 42188
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
@@ -3034,8 +3082,8 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "b3cb1da706a7489c73a57b547a3971defa3269e58d24d28e285a9029421f9d29",
-      "bytes": 7233
+      "sha256": "11b6b4433ae45667f0fd65f47592d19a72eb5df400c149a20c4480c8c1a1a55c",
+      "bytes": 7358
     },
     {
       "caminho": "sobre/index.html",
@@ -3059,8 +3107,8 @@
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
-      "sha256": "fdb9224bc46230923df4da71120bb5b85af99b31bb549fda0ad460589ed2dbfc",
-      "bytes": 57737
+      "sha256": "6714278d4d6fff2fc21898cc0156c2228881021f62e6a677980ad576a8425e84",
+      "bytes": 57862
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
