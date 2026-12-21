@@ -1,6 +1,6 @@
 {
-  "commit": "0e86e572fe3e63ac91a0890004860b20417df881",
-  "gerado_em": "2026-12-20T19:30:01.331Z",
+  "commit": "6269786af41705a14dd6689274997a9c83264fe2",
+  "gerado_em": "2026-12-21T10:37:28.880Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 41.0 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 39.9 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 0e86e57 + npm ci"
+      "msg": "checkout limpo de 6269786 + npm ci"
     },
     {
       "estado": "PASS",
@@ -327,8 +327,8 @@
   ],
   "sitemap_urls": 62,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-0e86e57.zip",
-    "sha256": "7a2c0278c702b179e574b4e626cb96e1df405ac7d0d7e72ab4a733a598789607",
+    "arquivo": "ferramenta-clara-v2-6269786.zip",
+    "sha256": "c299604d12ef8db83e53c9e8ffeaec4a9ed0bf686b3d1ad9cd6de1e7c8afbe34",
     "arquivos": 548
   },
   "arquivos": [
@@ -2559,8 +2559,8 @@
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "89d969c4898641e192db9da9f81ebe92711abb7e1a9b9055a36545516a2e9d39",
-      "bytes": 58470
+      "sha256": "3cc6f287b67ff80db263234e09bf401ba0ef4cd12dd41fc3b46e66d65165a341",
+      "bytes": 59097
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
@@ -2569,7 +2569,7 @@
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "e5c47bc3b52391452af13aa94b52600148af81ed69a3ffe035fa896cd29615f4",
+      "sha256": "9f600fa03fc74967a6e1f936995f0f7c6fe484ca3c71a20dfad3081c79b99fa8",
       "bytes": 46840
     },
     {
@@ -2594,12 +2594,12 @@
     },
     {
       "caminho": "disco-de-corte-diferencas-entre-tipos/index.html",
-      "sha256": "e413e838378d04b45e0ff47d7bb0b7cead9c148b8f2b1a3782df971ddda7163e",
+      "sha256": "903906008548e1df4e7d34e185b6c9dc6b37390fd983e35adf8f7ed467760c32",
       "bytes": 55854
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "433c68c3b9a33c2ca5890f384a17a0e2ae8d857f4ed09a5308e458de75c14256",
+      "sha256": "cb745db4461448f4109efa58cc59fe5793359e87e57a4e7ffe6c6cde9991dc18",
       "bytes": 42013
     },
     {
@@ -2609,17 +2609,17 @@
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "0704a5a6aa476830ba9b58c3f4e72308319b9112e98d7bf39558a0f1283276cd",
+      "sha256": "5e38b41b10b595671f0dc011726a8f375936c1fc5355ea9fad5d84bf0ad4893a",
       "bytes": 51678
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "8acee28b0fb29ab76682e9deafa80ef9d2d50026d8509f2e2649b63c1a0d9362",
+      "sha256": "1092c4dd69326ac6b4d6032630cc0e3432edc5ff5a172266b8a19334d95ac2c0",
       "bytes": 51687
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "2d16710f717dfaa7af2024171bb855b18254a174197c2173c58ba35161eeac70",
+      "sha256": "2da1a8e4f468888ee3432b5769989067cbeee161fc36567750f6e6c4242f4d16",
       "bytes": 52518
     },
     {
@@ -2644,8 +2644,8 @@
     },
     {
       "caminho": "furadeira-makita-hp0300-e-boa/index.html",
-      "sha256": "89733b1200a2fc7d11eb7473f8ae977e66c00460df36ba69beec76a7ef649fb4",
-      "bytes": 31715
+      "sha256": "49388226b0ad36716ccd8348684bcb73f7cfc589015367db41dbfe1870216620",
+      "bytes": 32914
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
@@ -2909,7 +2909,7 @@
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
-      "sha256": "87d1b5ad2366a40268cd6a8d63830e2d1211ed658af21194e0a3c0c2581949e1",
+      "sha256": "172c72a9387def51deb5e8cb5b19e50b42db4532b2145968a4c85dc01f6774c0",
       "bytes": 47404
     },
     {
@@ -2979,7 +2979,7 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "b728a4ee335c609907e18a590040f481d89adc90a753d0c9da2b7dfbe01070cf",
+      "sha256": "0aa410079b1c933f312d34802a1c7c8369e1d861f490fddc3cd37cac167d1fb0",
       "bytes": 52080
     },
     {
@@ -3004,7 +3004,7 @@
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "2041e740e934c531f73d67e7a0f96f23d7d9f93039c2732aead7ec8e6fabacdb",
+      "sha256": "60429bfda1833114cf0da3e529e25d830c4ea245a8380377490e2508066e90bc",
       "bytes": 52540
     },
     {
@@ -3019,7 +3019,7 @@
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "4ff0d7e5f6d9109e127b1b90d3349722c23b0482eab95622fc83b2f119e7a5d1",
+      "sha256": "7f36a0c0049d9ed4501a1fe6a67b3b2dfde6e625749fb566ed6df1b722472d12",
       "bytes": 52692
     },
     {
@@ -3029,7 +3029,7 @@
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "14753e5f3f4d0965d2d130cea4db268c9fb9f9769d24065c1fdb65e6ba1570bf",
+      "sha256": "9eac7b66a6958f02e9d1b3754fee39b405ac230079441be0768a047364d2675c",
       "bytes": 41540
     },
     {
@@ -3044,7 +3044,7 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "3c8dda6fde7dbb4da4acce62ad041e346fffe8e082daa18190ba423795227fc5",
+      "sha256": "770a5151bc2be5e7f095ccd30cec0ba18635c9fccc761c012f52e5165b63913d",
       "bytes": 43369
     },
     {
