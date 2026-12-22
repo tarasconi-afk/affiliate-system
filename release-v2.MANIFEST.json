@@ -1,6 +1,6 @@
 {
-  "commit": "895f22b2b048438ea90010073ad27b7005cfedc7",
-  "gerado_em": "2026-12-22T12:30:57.256Z",
+  "commit": "8a1518e7221c07e131ba0d18b0a9acc5a95b2fa1",
+  "gerado_em": "2026-12-22T22:28:19.503Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 38.7 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 38.6 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 895f22b + npm ci"
+      "msg": "checkout limpo de 8a1518e + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-895f22b.zip",
-    "sha256": "d02ea54d307a17be5448e7e76bb77055302a1209ed642cf58f533d03c1141082",
+    "arquivo": "ferramenta-clara-v2-8a1518e.zip",
+    "sha256": "c98137828cb9fc28f31670cd959503e4d75247419dacbfcef62feed118e3c10a",
     "arquivos": 567
   },
   "arquivos": [
@@ -2744,8 +2744,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "1135a666eb962346cd6be22a48e3e1543a3d6a74598406f7f89e387f9850d6e3",
-      "bytes": 107683
+      "sha256": "26e289d7d5ae37a437d613b5108c65d00c2f590c664a761832da5b1a6d61864e",
+      "bytes": 107684
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2994,8 +2994,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "184041e45f36a2f6b9c70fad8b4def7c684a8d81f4c4c9cf0add4c763d2ea5e0",
-      "bytes": 132061
+      "sha256": "326da0a7fb306cd616e2ebe52b13200e2eedca7a24fb15a0328165f70f666292",
+      "bytes": 132062
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -3019,8 +3019,8 @@
     },
     {
       "caminho": "nm-chave-de-impacto/index.html",
-      "sha256": "5c2fe86a9d35b366a1dd5234e756f21af4cd0dfd64323e1183f7f217bbd89802",
-      "bytes": 53445
+      "sha256": "97bc0ba3cea1e773ef66a6b2b5fcc995955a901aec1392ad63a20784896c4765",
+      "bytes": 53376
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
@@ -3119,13 +3119,13 @@
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "548738c2fc4f7a48273605a0883ff96309f1fc3d79af1ef0c04988757a9fd690",
-      "bytes": 40817
+      "sha256": "f23885ae7eabc69db2f2f56654ee0e0d7983c0ab5db8257a430381979794a1ed",
+      "bytes": 40848
     },
     {
       "caminho": "serra-sabre-makita-m4501kb-e-boa/index.html",
-      "sha256": "761d9bd6eb36c9c82cc807d4ec9f0c2699bf4f2590815fbfd128a230731206f3",
-      "bytes": 32368
+      "sha256": "49895742543c3d4cb06e4846911c0989b59f6c85ce57589d02df470ef719e086",
+      "bytes": 33568
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
@@ -3134,7 +3134,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "963e23a5c9fef512d3d18de0c556ecd1b0db2065fa0ce3b4b9278c8016733e99",
+      "sha256": "9ef0ef866b2c425257ead248aa940dcfe9f5ced704c9d8ff9d61b2372574b205",
       "bytes": 7476
     },
     {
