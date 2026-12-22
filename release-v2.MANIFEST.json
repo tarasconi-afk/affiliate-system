@@ -1,6 +1,6 @@
 {
-  "commit": "c2a2ae6e5063d74169f23776e20bea098ea05c9b",
-  "gerado_em": "2026-12-21T12:12:35.357Z",
+  "commit": "4d4313dc36902768aa237737ca25e67aaca7d4de",
+  "gerado_em": "2026-12-22T10:38:01.129Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 39.9 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 38.7 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de c2a2ae6 + npm ci"
+      "msg": "checkout limpo de 4d4313d + npm ci"
     },
     {
       "estado": "PASS",
@@ -274,6 +274,7 @@
     "/qual-potencia-escolher-para-furadeira/ B076CSTKPX",
     "/qual-serra-circular-comprar/ B01KT2UGOI",
     "/serra-circular-makita-hs7010-e-boa/ B01KT2UGOI",
+    "/serra-de-esquadria-para-que-serve/ B07P6GW996",
     "/serra-de-esquadria-para-que-serve/ B0BCXG16GG",
     "/serra-marmore-bosch-gdc-150-titan-e-boa/ B076KXWDWX",
     "/serra-marmore-bosch-gdc-150-titan-e-boa/ B076ZR4F36",
@@ -330,9 +331,9 @@
   ],
   "sitemap_urls": 63,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-c2a2ae6.zip",
-    "sha256": "06d3a0ce418420283181fd30df0ee57f6db449b3bfd36b60acdb37af9fbf5cda",
-    "arquivos": 557
+    "arquivo": "ferramenta-clara-v2-4d4313d.zip",
+    "sha256": "a1384fab4c1f7a31bd951b52ba6fc57e381d8eade512505aa996706b88471e65",
+    "arquivos": 559
   },
   "arquivos": [
     {
@@ -2011,6 +2012,11 @@
       "bytes": 22917
     },
     {
+      "caminho": "_astro/pagina-serra-sabre-makita-m4501kb-e-boa.BeMLX_sZ.webp",
+      "sha256": "68b32ab299d906fc0e174f9d57bd173183c3d291eaf0373e0df0b30adb0e2ad2",
+      "bytes": 170514
+    },
+    {
       "caminho": "_astro/pagina-serra-tico-tico-ou-serra-sabre-qual-escolher.BAuzenvx_20CX6p.webp",
       "sha256": "7c527d787f889b9344a84c7d26bb9084312b00293c9bcae69b4adce5a432d02f",
       "bytes": 62526
@@ -2391,6 +2397,11 @@
       "bytes": 133710
     },
     {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9.webp",
+      "sha256": "dc491bc7b1e902af22513db1c254ac7580d5371bc82eaa36c479421f38e0306a",
+      "bytes": 138348
+    },
+    {
       "caminho": "_astro/produto-b07qhxqkc9.B1rfN2P-.webp",
       "sha256": "f7e96336a1365e36f5f9ac71c304c06e17dc135f5c63d650013f9122c174738d",
       "bytes": 112850
@@ -2612,8 +2623,8 @@
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "9f600fa03fc74967a6e1f936995f0f7c6fe484ca3c71a20dfad3081c79b99fa8",
-      "bytes": 46840
+      "sha256": "a5c7bf2d359bec4235d6bd2b6565fb409e072ebb45bf2fbbc8bf7141757a9a0c",
+      "bytes": 47767
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -2657,8 +2668,8 @@
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "1092c4dd69326ac6b4d6032630cc0e3432edc5ff5a172266b8a19334d95ac2c0",
-      "bytes": 51687
+      "sha256": "c0c2ae511d282fab5a369f90723ff147b291e1790513af08ca5185ee70043877",
+      "bytes": 51787
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
@@ -3022,7 +3033,7 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "115bae539815667302db894ee0bd48435a9fadc09facd02ca04612a75927a17e",
+      "sha256": "8fdd3a0c41f37c3e3733977a039c48e70da9940db2796f4115f449dfc2e19b1c",
       "bytes": 52155
     },
     {
@@ -3047,13 +3058,13 @@
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "9f3f4a0424090e9e1b6b8d05350c7cd5dfb4d7644c10d9e87363bc1060b5fb83",
-      "bytes": 52433
+      "sha256": "892be0f70ef6e0f4596d5a3b7e9bfcf1121270f08d36416555fe56dbf70c2871",
+      "bytes": 53373
     },
     {
       "caminho": "serra-marmore-bosch-gdc-150-titan-e-boa/index.html",
-      "sha256": "67e5380496b85530898ec4cb173d68def49c4d503fa02067e483c958502b12a6",
-      "bytes": 34060
+      "sha256": "1b774a35c6efc63d7983210bbe4f5b47944d86dc76f1414f9104380d8aba28fe",
+      "bytes": 35237
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
@@ -3062,22 +3073,22 @@
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
-      "sha256": "0a3e98b25cb52d5ae4c9868546d271446f434fa2c4b83c47e7f310b4947d9fe9",
+      "sha256": "2b183163efc113a3ed27e266a0e3b3649a8bfc54cae99a88ef76f9bfd8746290",
       "bytes": 42188
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "7f36a0c0049d9ed4501a1fe6a67b3b2dfde6e625749fb566ed6df1b722472d12",
+      "sha256": "6801b375748a31b08546af0df4390708404921c36fe5f81dbf4d46f381229080",
       "bytes": 52692
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "a20b7093e067bbfc18e2604377ba0098b354803110c133ef89b3b3f26899f326",
+      "sha256": "548738c2fc4f7a48273605a0883ff96309f1fc3d79af1ef0c04988757a9fd690",
       "bytes": 40817
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "9eac7b66a6958f02e9d1b3754fee39b405ac230079441be0768a047364d2675c",
+      "sha256": "5b2acfc28ebe6b4f4615c95b85b8c2e8e33147f9076c99deac261ce706038fab",
       "bytes": 41540
     },
     {
@@ -3102,12 +3113,12 @@
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "52f3d2879f464bdc0a428063d4faedfc9cb530f769c524cbf7fe4b5fce7baa22",
+      "sha256": "f73631111d0ce9961a8e0a6315fb9ff36a7745e6a9753f9f1b538918044b5b0c",
       "bytes": 51521
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
-      "sha256": "6714278d4d6fff2fc21898cc0156c2228881021f62e6a677980ad576a8425e84",
+      "sha256": "1b3e2091da8dec93bf362218d043b92ed33fc3e49c3f413460bd21d3e1bb473f",
       "bytes": 57862
     },
     {
