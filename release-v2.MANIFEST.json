@@ -1,6 +1,6 @@
 {
-  "commit": "4d4313dc36902768aa237737ca25e67aaca7d4de",
-  "gerado_em": "2026-12-22T10:38:01.129Z",
+  "commit": "0168c955d046960e59f1d4db846fb4f31396b284",
+  "gerado_em": "2026-12-22T12:13:28.207Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 4d4313d + npm ci"
+      "msg": "checkout limpo de 0168c95 + npm ci"
     },
     {
       "estado": "PASS",
@@ -331,8 +331,8 @@
   ],
   "sitemap_urls": 63,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-4d4313d.zip",
-    "sha256": "a1384fab4c1f7a31bd951b52ba6fc57e381d8eade512505aa996706b88471e65",
+    "arquivo": "ferramenta-clara-v2-0168c95.zip",
+    "sha256": "b2fc65410e267d33f52342b45c2c91e9c429cfed3e18f10026ecf2121051adfa",
     "arquivos": 559
   },
   "arquivos": [
@@ -2548,8 +2548,8 @@
     },
     {
       "caminho": "bateria-2ah-ou-4ah-parafusadeira/index.html",
-      "sha256": "ff9e921f0bdb1b4690bf011595ee6f0a92bd385abb5e736db2e5aecb1393e35a",
-      "bytes": 34395
+      "sha256": "dc4573395d07b2ef380e7a8cdffb4f2ead32f021dadd557dbf6db341083f1513",
+      "bytes": 34521
     },
     {
       "caminho": "bateria-parafusadeira-serve-em-outra-marca/index.html",
@@ -2558,13 +2558,13 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "424416be0bed398a69b44f4eca9a8a8860b5f81ad2ca4ffa6dc4a463c5fba2ed",
-      "bytes": 13454
+      "sha256": "50453ec021d336e6ee4ca7976487ed4fe8a92ece8ac822279b3afc7551ff7c44",
+      "bytes": 13482
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
-      "sha256": "429618e16209252fcaf8cd07823e212f7eb7eede82e7b8cb8fe6951f1e905c41",
-      "bytes": 33079
+      "sha256": "9c108e08f39daa8c1290f00b656bf413f2c7aef6bb88969737d75da4d169195e",
+      "bytes": 33090
     },
     {
       "caminho": "bosch-gbh-2-24-d-e-bom/index.html",
@@ -2573,8 +2573,8 @@
     },
     {
       "caminho": "bosch-gds-18v-350-vale-a-pena/index.html",
-      "sha256": "26df07a62b601a366143b7cbfad6c048cd66fe4852790bcd6ff00413e66ee8f8",
-      "bytes": 38645
+      "sha256": "7b5a231e00051e235f4a7b97d8f3c95ce67cdc635323e41d4891ff359d2257bf",
+      "bytes": 38673
     },
     {
       "caminho": "bosch-gsb-550-re-e-boa/index.html",
@@ -2673,8 +2673,8 @@
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "2da1a8e4f468888ee3432b5769989067cbeee161fc36567750f6e6c4242f4d16",
-      "bytes": 52518
+      "sha256": "111a6b81bcda52493443a08e35e6a56d5f2d81d8d2dc5914e5a19ee2139aab94",
+      "bytes": 52546
     },
     {
       "caminho": "favicon.svg",
@@ -2703,13 +2703,13 @@
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
-      "sha256": "c4bd9b8cea20457eb7777b4b77b5febeec737dba8e29f7a323d244d389b4502e",
-      "bytes": 46480
+      "sha256": "35175fada9c7190be6c94b64db5137740fa14532361c6cd87255293c80622cc3",
+      "bytes": 46463
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "4ce30dfec998b6030907227945361a0ea4c517861b22e64226d8efaf59c9f152",
-      "bytes": 105790
+      "sha256": "8d928cc130f93aa500725d6c9d7adcb4b1c82153145a1e07225de7c1f56cc0ce",
+      "bytes": 105798
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2958,8 +2958,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "da4dc6e6a80ed75e4edce213355a161bf7abc65cb598b46ed8f63d4e160a311d",
-      "bytes": 129690
+      "sha256": "1b774e950a7bb4c48ce61b25d4a802d04109e58d2a02fce4cc127ad19c218a7f",
+      "bytes": 129691
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -2998,8 +2998,8 @@
     },
     {
       "caminho": "parafusadeira-brushless-ou-com-escovas/index.html",
-      "sha256": "d3a37004ccfe068d359503dc39965cf791195fa6aae6427e83f7e9ad6ce3ddeb",
-      "bytes": 53571
+      "sha256": "ff11aa1528d03060691b7bd0736b10bca2e94ff81639af1a1db882291d9eb2c4",
+      "bytes": 53496
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
@@ -3008,8 +3008,8 @@
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
-      "sha256": "2000cdd9cd3dcc039ef70adbd159f29d1c93ebd731888413048bf9560c4d7389",
-      "bytes": 33061
+      "sha256": "7ac095581e5e5694d0e7016cac27d05cb7aa5a97604ed06a46abe546eb34211c",
+      "bytes": 33089
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
@@ -3068,8 +3068,8 @@
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "19739b69c78ccc21c57008cfb49b348d8c77560d7b847aaa2d49b242df9d9475",
-      "bytes": 38820
+      "sha256": "ac106fd237bd30d63f5aaf967e0d1f341dba5fefad7e3059cd3c83fc26c23d51",
+      "bytes": 39164
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
@@ -3093,7 +3093,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "11b6b4433ae45667f0fd65f47592d19a72eb5df400c149a20c4480c8c1a1a55c",
+      "sha256": "daee8024341690c864a6d120d9b5ba00233629ca8a915c0aad81ec086cf008da",
       "bytes": 7358
     },
     {
