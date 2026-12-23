@@ -1,6 +1,6 @@
 {
-  "commit": "8a1518e7221c07e131ba0d18b0a9acc5a95b2fa1",
-  "gerado_em": "2026-12-22T22:28:19.503Z",
+  "commit": "85f780d78604d104b796344af364b15340ee238c",
+  "gerado_em": "2026-12-23T12:14:16.721Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 38.6 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 37.5 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 8a1518e + npm ci"
+      "msg": "checkout limpo de 85f780d + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-8a1518e.zip",
-    "sha256": "c98137828cb9fc28f31670cd959503e4d75247419dacbfcef62feed118e3c10a",
+    "arquivo": "ferramenta-clara-v2-85f780d.zip",
+    "sha256": "6ee0fea2e64a07b22850a476cf9ff76afb5ffdaf4cc8db739039a13d531d2347",
     "arquivos": 567
   },
   "arquivos": [
@@ -2744,7 +2744,7 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "26e289d7d5ae37a437d613b5108c65d00c2f590c664a761832da5b1a6d61864e",
+      "sha256": "5cf8074741a19f290163c00d09658fc16ac55767d8fa4fba173887f59c684cba",
       "bytes": 107684
     },
     {
@@ -2994,7 +2994,7 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "326da0a7fb306cd616e2ebe52b13200e2eedca7a24fb15a0328165f70f666292",
+      "sha256": "52ad49687915b03b328be60c54eaffd886040560e6d1f9f56fb96bd0016a15f8",
       "bytes": 132062
     },
     {
@@ -3079,8 +3079,8 @@
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "b30ababe4793f75af3113ef6d0699a10505ef465d6113c1e89354255d7f5af64",
-      "bytes": 52000
+      "sha256": "f4c9dc3037fa52586a972a062d25d83ca9ef51db1fe7e5594e5afca62b9d30e3",
+      "bytes": 48935
     },
     {
       "caminho": "robots.txt",
@@ -3114,8 +3114,8 @@
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "6801b375748a31b08546af0df4390708404921c36fe5f81dbf4d46f381229080",
-      "bytes": 52692
+      "sha256": "458c2dd9cecf039d52b4c864d909f6c8e8f5e26bd3fcf4f07fee6113997c12f9",
+      "bytes": 52539
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
@@ -3134,7 +3134,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "9ef0ef866b2c425257ead248aa940dcfe9f5ced704c9d8ff9d61b2372574b205",
+      "sha256": "4b23c23484ca55a88cbc4a67dddea7cee46e339d712b7a702e1f765db845c427",
       "bytes": 7476
     },
     {
