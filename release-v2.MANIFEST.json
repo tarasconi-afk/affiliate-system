@@ -1,6 +1,6 @@
 {
-  "commit": "85f780d78604d104b796344af364b15340ee238c",
-  "gerado_em": "2026-12-23T12:14:16.721Z",
+  "commit": "99d56c06ec0468eb2f4cc9ffd8a8ba14f405f4d8",
+  "gerado_em": "2026-12-24T10:37:53.939Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 37.5 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 36.3 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 85f780d + npm ci"
+      "msg": "checkout limpo de 99d56c0 + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-85f780d.zip",
-    "sha256": "6ee0fea2e64a07b22850a476cf9ff76afb5ffdaf4cc8db739039a13d531d2347",
+    "arquivo": "ferramenta-clara-v2-99d56c0.zip",
+    "sha256": "17e93af98ed23c88f6d7ca43ada3de31dbf7dcdb9e5e90090de36e9a399500ea",
     "arquivos": 567
   },
   "arquivos": [
@@ -2699,8 +2699,8 @@
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "5e38b41b10b595671f0dc011726a8f375936c1fc5355ea9fad5d84bf0ad4893a",
-      "bytes": 51678
+      "sha256": "53e580934d6dc390e3ab22d7383bbfb9e2076bf91b623b5165322e37d08781bf",
+      "bytes": 52305
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
