@@ -1,6 +1,6 @@
 {
-  "commit": "e9d41cdd453f6466ff2dd3aaf674796ebb7599e4",
-  "gerado_em": "2026-12-26T10:38:20.961Z",
+  "commit": "604ab27fbc9e0bf852ad019c44241d31a58e3cb2",
+  "gerado_em": "2026-12-26T16:59:46.660Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 34.0 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 33.9 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de e9d41cd + npm ci"
+      "msg": "checkout limpo de 604ab27 + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-e9d41cd.zip",
-    "sha256": "e2013bb6c8fa17f667298960a4678fa9f0cf6ecfda07c460ec310c97aed6b807",
+    "arquivo": "ferramenta-clara-v2-604ab27.zip",
+    "sha256": "a90a655032bd707368dff7861aed87351591783f0ee86cb19e146838935be08b",
     "arquivos": 567
   },
   "arquivos": [
@@ -2694,8 +2694,8 @@
     },
     {
       "caminho": "esmerilhadeira-bosch-gws-850-e-boa/index.html",
-      "sha256": "ee78fff097c81299f3370487357d1b0e7da3280dbc2b40a73d4289a99ee9c944",
-      "bytes": 34636
+      "sha256": "dcb97526ee3f253c5a74e97fe8d4338d25295db72e3f74be2dc842dddfa742ba",
+      "bytes": 34686
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
@@ -2704,8 +2704,8 @@
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "4ba6bbfa9c691084c01741c4e3da899014b2bf2ce2fd77932bf6069859a1d2f0",
-      "bytes": 52111
+      "sha256": "ddc1f1e4620067e8130bf34239b78fa9b994bacb4733edde213ce93bdac01bf4",
+      "bytes": 53248
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
@@ -2744,8 +2744,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "5cf8074741a19f290163c00d09658fc16ac55767d8fa4fba173887f59c684cba",
-      "bytes": 107684
+      "sha256": "efea38eb77c196fdc0b3ce7084f0c11e37a3ffe6d1adf2acb405b95b96f4716e",
+      "bytes": 107724
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2994,8 +2994,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "52ad49687915b03b328be60c54eaffd886040560e6d1f9f56fb96bd0016a15f8",
-      "bytes": 132062
+      "sha256": "890e95677d43386a9a4eea5704d210eb0a68ea4d9deade95191bb8fae01c86ef",
+      "bytes": 132112
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -3069,8 +3069,8 @@
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "8fdd3a0c41f37c3e3733977a039c48e70da9940db2796f4115f449dfc2e19b1c",
-      "bytes": 52155
+      "sha256": "2e7e398ff75435a470380cc63397cf70fac02508448513e16a45b0decfb87478",
+      "bytes": 52475
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
@@ -3099,13 +3099,13 @@
     },
     {
       "caminho": "serra-marmore-bosch-gdc-150-titan-e-boa/index.html",
-      "sha256": "1b774a35c6efc63d7983210bbe4f5b47944d86dc76f1414f9104380d8aba28fe",
-      "bytes": 35237
+      "sha256": "458ebbe5d3c0f52e52b03e6345b2bbb89d3b13b8938c67953a37c4dcc571a91d",
+      "bytes": 35287
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "5ffcd020d9349fd5e1b849977b04b8db92163533822a20cd10f6e01a73b40fa8",
-      "bytes": 39451
+      "sha256": "e48eb4722f713ca76e7db703c174be643facc3b96f25b02247de51b605e40eec",
+      "bytes": 39501
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
@@ -3114,13 +3114,13 @@
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "458c2dd9cecf039d52b4c864d909f6c8e8f5e26bd3fcf4f07fee6113997c12f9",
-      "bytes": 52539
+      "sha256": "9912ec3b6ff4875eb4109051188aa4e29ea4886b624e70f7eb349031da4a1bb0",
+      "bytes": 52589
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "f23885ae7eabc69db2f2f56654ee0e0d7983c0ab5db8257a430381979794a1ed",
-      "bytes": 40848
+      "sha256": "94785f3314fe7c4197405d6635d81d08ef805f3341c1f57084296d9fe042c2da",
+      "bytes": 40898
     },
     {
       "caminho": "serra-sabre-makita-m4501kb-e-boa/index.html",
@@ -3134,7 +3134,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "4b23c23484ca55a88cbc4a67dddea7cee46e339d712b7a702e1f765db845c427",
+      "sha256": "d20806e7f8add9fead0df051095057d8aef2d81838fef82192fd0a196510e107",
       "bytes": 7476
     },
     {
@@ -3154,8 +3154,8 @@
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "f73631111d0ce9961a8e0a6315fb9ff36a7745e6a9753f9f1b538918044b5b0c",
-      "bytes": 51521
+      "sha256": "7cbd96603fe72fc4f32cca5ac48a10d5137ee8f4572faffac65403cab05bb5d5",
+      "bytes": 51571
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
