@@ -1,6 +1,6 @@
 {
-  "commit": "604ab27fbc9e0bf852ad019c44241d31a58e3cb2",
-  "gerado_em": "2026-12-26T16:59:46.660Z",
+  "commit": "92fb1e0ea108ddc76e00b575b4dc5403427c7295",
+  "gerado_em": "2026-12-27T10:38:12.858Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 33.9 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 32.8 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 604ab27 + npm ci"
+      "msg": "checkout limpo de 92fb1e0 + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-604ab27.zip",
-    "sha256": "a90a655032bd707368dff7861aed87351591783f0ee86cb19e146838935be08b",
+    "arquivo": "ferramenta-clara-v2-92fb1e0.zip",
+    "sha256": "ca772ecd1196d391a9dee19adfe6198b8ebaa954f48ce486f0bea73488808a9a",
     "arquivos": 567
   },
   "arquivos": [
@@ -2709,8 +2709,8 @@
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "111a6b81bcda52493443a08e35e6a56d5f2d81d8d2dc5914e5a19ee2139aab94",
-      "bytes": 52546
+      "sha256": "9f5929145dc34f85b0235ac76e8b42cd78bf1866e95c9c4e24ba585f15fcab59",
+      "bytes": 53486
     },
     {
       "caminho": "favicon.svg",
