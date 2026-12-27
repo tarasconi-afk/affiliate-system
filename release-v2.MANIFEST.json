@@ -1,6 +1,6 @@
 {
-  "commit": "92fb1e0ea108ddc76e00b575b4dc5403427c7295",
-  "gerado_em": "2026-12-27T10:38:12.858Z",
+  "commit": "42bd66e2c249bba42e86d21f4ecbb2570bc5d036",
+  "gerado_em": "2026-12-27T15:38:20.020Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 92fb1e0 + npm ci"
+      "msg": "checkout limpo de 42bd66e + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-92fb1e0.zip",
-    "sha256": "ca772ecd1196d391a9dee19adfe6198b8ebaa954f48ce486f0bea73488808a9a",
+    "arquivo": "ferramenta-clara-v2-42bd66e.zip",
+    "sha256": "569f4d16d8c1af57403f378a499497dfd19ec342b5ef93f359716290e27acb4a",
     "arquivos": 567
   },
   "arquivos": [
@@ -2594,8 +2594,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "50453ec021d336e6ee4ca7976487ed4fe8a92ece8ac822279b3afc7551ff7c44",
-      "bytes": 13482
+      "sha256": "87823e16d5c1b8577ca3c0f2e3e2fd76c756176feae84decf03d9b02eaf4054a",
+      "bytes": 13486
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2619,8 +2619,8 @@
     },
     {
       "caminho": "bosch-ou-makita-parafusadeira/index.html",
-      "sha256": "d248a76fddd624ec218791193dbd6b384b696e3f8cb11cc499b7a75086f6fcfb",
-      "bytes": 40251
+      "sha256": "731d5d9d4a005d30e08c7312f83b8a1944ff838b3d4f8acdaed84dcfb241f8fe",
+      "bytes": 40187
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
@@ -2719,8 +2719,8 @@
     },
     {
       "caminho": "furadeira-110v-ou-220v-qual-escolher/index.html",
-      "sha256": "5ac4de73aaa7e56a58a937262521d3db1d0b111c5f8810e0f44f58bc8d4cb525",
-      "bytes": 39015
+      "sha256": "8df81f5757fd29af6ac22b3c3bdf5805147abcb86b1a13cfa08bd03136042a95",
+      "bytes": 39012
     },
     {
       "caminho": "furadeira-com-fio-ou-a-bateria/index.html",
@@ -2744,8 +2744,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "efea38eb77c196fdc0b3ce7084f0c11e37a3ffe6d1adf2acb405b95b96f4716e",
-      "bytes": 107724
+      "sha256": "b0ac6895d8522d3e5e401d4c656146ede3d0d72461e1f407af03efd510404bf4",
+      "bytes": 107728
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2994,8 +2994,8 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "890e95677d43386a9a4eea5704d210eb0a68ea4d9deade95191bb8fae01c86ef",
-      "bytes": 132112
+      "sha256": "8d9192be9003afc89cf2011d5dced36a3f02dd9f58829c9550f15de4996212e1",
+      "bytes": 132105
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
@@ -3004,8 +3004,8 @@
     },
     {
       "caminho": "makita-dhp482z-ferramenta-avulsa-bateria-parafusadeira-furadeira-impacto-v/index.html",
-      "sha256": "9b6aad0fe9026f254be3589a4971482233d3409cecb2de67f91c5b121357a796",
-      "bytes": 33985
+      "sha256": "63ba2f08dfdd3372e7f7fbfe48deb5537a5d6d33921f9effa3714e8f6fd41231",
+      "bytes": 33982
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
@@ -3044,8 +3044,8 @@
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
-      "sha256": "7ac095581e5e5694d0e7016cac27d05cb7aa5a97604ed06a46abe546eb34211c",
-      "bytes": 33089
+      "sha256": "9a612430c776d88c2be6006f4994470baf51fbccc5f40d6d6e885f410d485196",
+      "bytes": 33086
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
@@ -3134,7 +3134,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "d20806e7f8add9fead0df051095057d8aef2d81838fef82192fd0a196510e107",
+      "sha256": "4e14b2868185b351aac67361a53f5b0e9311851a1f19dbc57b02332604ae5eba",
       "bytes": 7476
     },
     {
@@ -3149,8 +3149,8 @@
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "3c9847591f2e47ee338673f6a9b25a872a16328f9d0f04142c455808e27f159d",
-      "bytes": 61300
+      "sha256": "0b44a4b767deafce172ef7f989a97041824c7301e078b52aeaa7508f79d25071",
+      "bytes": 61020
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
