@@ -1,6 +1,6 @@
 {
-  "commit": "98dc98e102b2d3ff3343b4fce4f5a47fd7d9509a",
-  "gerado_em": "2026-12-28T16:23:24.335Z",
+  "commit": "1c3c207a7bbd4ea6e168f18ff080a15e83f857be",
+  "gerado_em": "2026-12-28T16:58:35.221Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 31.5 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 31.4 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 98dc98e + npm ci"
+      "msg": "checkout limpo de 1c3c207 + npm ci"
     },
     {
       "estado": "PASS",
@@ -122,9 +122,6 @@
     "torque-nm-parafusadeira": "nativa (approve)"
   },
   "ofertas_publicadas": [
-    "/bateria-2ah-ou-4ah-parafusadeira/ B099NNF16T",
-    "/bateria-parafusadeira-serve-em-outra-marca/ B07MMBKG7C",
-    "/bateria-parafusadeira-serve-em-outra-marca/ B099NNF16T",
     "/bosch-gbh-2-24-d-e-bom/ B076KPXF6P",
     "/bosch-gbh-2-24-d-e-bom/ B076KRB8LP",
     "/bosch-gds-18v-350-vale-a-pena/ B08PTBP5VY",
@@ -133,145 +130,98 @@
     "/bosch-gsb-550-re-e-boa/ B07JQ9G1BD",
     "/bosch-gsb-550-re-e-boa/ B07JK2YZTY",
     "/bosch-ou-makita-parafusadeira/ B07MMBKG7C",
-    "/bosch-ou-makita-parafusadeira/ B099NNF16T",
-    "/broca-escalonada-para-que-serve-e-quando-usar/ B083DMSXSK",
-    "/broca-escalonada-para-que-serve-e-quando-usar/ B00TX9V56C",
-    "/broca-escalonada-para-que-serve-e-quando-usar/ B07FXGJ8NT",
     "/broca-escalonada-para-que-serve-e-quando-usar/ B07V3WLFCZ",
-    "/broca-ideal-para-furar-ferro/ B083DMSXSK",
     "/broca-ideal-para-furar-ferro/ B00TX9V56C",
-    "/broca-ideal-para-furar-ferro/ B07FXGJ8NT",
     "/broca-ideal-para-furar-ferro/ B07V3WLFCZ",
-    "/broca-ideal-para-furar-parede/ B076KRB8LP",
-    "/broca-ideal-para-furar-parede/ B07JQ9G1BD",
-    "/broca-ideal-para-furar-parede/ B083DMSXSK",
-    "/broca-ideal-para-furar-parede/ B084BJWNV6",
-    "/broca-ideal-para-furar-parede/ B09FN9NVHY",
-    "/broca-ideal-para-furar-parede/ B07JK2YZTY",
-    "/broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/ B083DMSXSK",
-    "/broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/ B07FXGJ8NT",
-    "/broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/ B07V3WLFCZ",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B07MMBKG7C",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B08PTBP5VY",
-    "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B099NNF16T",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0BZFM42M7",
     "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0DY2P9F8Q",
-    "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0DRVGCVPD",
-    "/como-escolher-furadeira/ B076KPXF6P",
-    "/como-escolher-furadeira/ B076KRB8LP",
+    "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B00I3PODXE",
+    "/chave-de-impacto-ou-parafusadeira-qual-escolher/ B0F2JMYPQ9",
     "/como-escolher-furadeira/ B07JQ9G1BD",
     "/como-escolher-furadeira/ B07MMBKG7C",
     "/como-escolher-furadeira/ B084BJWNV6",
-    "/como-escolher-furadeira/ B099NNF16T",
+    "/como-escolher-furadeira/ B076CSTKPX",
+    "/como-escolher-furadeira/ B07JK2YZTY",
     "/como-escolher-furadeira-para-concreto/ B076KPXF6P",
     "/como-escolher-furadeira-para-concreto/ B076KRB8LP",
     "/como-escolher-furadeira-para-concreto/ B07JQ9G1BD",
     "/como-escolher-furadeira-para-concreto/ B084BJWNV6",
-    "/como-escolher-furadeira-para-concreto/ B09FN9NVHY",
     "/como-escolher-furadeira-para-concreto/ B076B93CHK",
+    "/como-escolher-furadeira-para-concreto/ B07JK2YZTY",
     "/como-escolher-serra-tico-tico/ B005N7ANR0",
-    "/disco-de-corte-diferencas-entre-tipos/ B01FXEWXGQ",
-    "/disco-de-corte-diferencas-entre-tipos/ B08DGZTHV9",
-    "/disco-de-corte-diferencas-entre-tipos/ B0BRYJ2JW5",
-    "/disco-de-corte-diferencas-entre-tipos/ B0GLFFPG1C",
     "/disco-de-corte-diferencas-entre-tipos/ B093G21YJ8",
-    "/disco-de-corte-para-ferro-qual-escolher/ B01FXEWXGQ",
-    "/disco-de-corte-para-ferro-qual-escolher/ B08DGZTHV9",
-    "/disco-de-corte-para-ferro-qual-escolher/ B0BRYJ2JW5",
-    "/disco-de-corte-para-ferro-qual-escolher/ B0GLFFPG1C",
     "/disco-de-corte-para-ferro-qual-escolher/ B093G21YJ8",
     "/esmerilhadeira-bosch-gws-850-e-boa/ B08DGZTHV9",
     "/esmerilhadeira-bosch-gws-850-e-boa/ B0BRYJ2JW5",
     "/esmerilhadeira-ou-lixadeira/ B01FXEWXGQ",
     "/esmerilhadeira-ou-lixadeira/ B08DGZTHV9",
     "/esmerilhadeira-ou-lixadeira/ B0BRYJ2JW5",
-    "/esmerilhadeira-ou-lixadeira/ B0GLFFPG1C",
-    "/esmerilhadeira-ou-lixadeira/ B08K41BLXM",
     "/esmerilhadeira-ou-lixadeira/ B0777LYKK6",
+    "/esmerilhadeira-ou-lixadeira/ B0BFFZ7XRR",
+    "/esmerilhadeira-ou-lixadeira/ B0GLFFPG1C",
     "/esmerilhadeira-para-que-serve/ B01FXEWXGQ",
     "/esmerilhadeira-para-que-serve/ B08DGZTHV9",
     "/esmerilhadeira-para-que-serve/ B0BRYJ2JW5",
     "/esmerilhadeira-para-que-serve/ B0GLFFPG1C",
-    "/esmerilhadeira-para-que-serve/ B093G21YJ8",
     "/esmerilhadeira-qual-a-melhor/ B01FXEWXGQ",
     "/esmerilhadeira-qual-a-melhor/ B08DGZTHV9",
     "/esmerilhadeira-qual-a-melhor/ B0BRYJ2JW5",
     "/esmerilhadeira-qual-a-melhor/ B0GLFFPG1C",
-    "/esmerilhadeira-qual-a-melhor/ B093G21YJ8",
     "/furadeira-110v-ou-220v-qual-escolher/ B076CSTKPX",
-    "/furadeira-com-fio-ou-a-bateria/ B099NNF16T",
+    "/furadeira-110v-ou-220v-qual-escolher/ B07JQ9G1BD",
+    "/furadeira-110v-ou-220v-qual-escolher/ B084BJWNV6",
+    "/furadeira-110v-ou-220v-qual-escolher/ B07JK2YZTY",
+    "/furadeira-com-fio-ou-a-bateria/ B07JQ9G1BD",
+    "/furadeira-com-fio-ou-a-bateria/ B07JK2YZTY",
     "/furadeira-de-impacto-ou-martelete/ B076KPXF6P",
     "/furadeira-de-impacto-ou-martelete/ B076KRB8LP",
     "/furadeira-de-impacto-ou-martelete/ B07JQ9G1BD",
     "/furadeira-de-impacto-ou-martelete/ B084BJWNV6",
-    "/furadeira-de-impacto-ou-martelete/ B09FN9NVHY",
     "/furadeira-de-impacto-ou-martelete/ B07JK2YZTY",
+    "/furadeira-de-impacto-ou-martelete/ B09FN9NVHY",
     "/furadeira-makita-hp0300-e-boa/ B084BJWNV6",
     "/furadeira-ou-parafusadeira/ B07MMBKG7C",
-    "/furadeira-ou-parafusadeira/ B099NNF16T",
     "/furadeira-ou-parafusadeira/ B00I3PODXE",
     "/furadeira-ou-parafusadeira/ B076CSTKPX",
-    "/furadeira-ou-parafusadeira/ B076YGD5BZ",
-    "/furadeira-ou-parafusadeira/ B0777PGDX4",
-    "/lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/ B08K41BLXM",
+    "/furadeira-ou-parafusadeira/ B0F2JMYPQ9",
     "/lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/ B0777LYKK6",
     "/lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/ B0BFFZ7XRR",
+    "/mandril-10mm-ou-13mm/ B07JQ9G1BD",
     "/mandril-10mm-ou-13mm/ B07MMBKG7C",
-    "/mandril-10mm-ou-13mm/ B099NNF16T",
-    "/mandril-10mm-ou-13mm/ B00I3PODXE",
+    "/mandril-10mm-ou-13mm/ B084BJWNV6",
     "/mandril-10mm-ou-13mm/ B076CSTKPX",
-    "/mandril-10mm-ou-13mm/ B076YGD5BZ",
-    "/mandril-10mm-ou-13mm/ B0777PGDX4",
+    "/mandril-10mm-ou-13mm/ B07JK2YZTY",
     "/martelete-combinado-rompedor-demolidor/ B076B93CHK",
     "/martelete-combinado-rompedor-demolidor/ B076KPXF6P",
     "/martelete-combinado-rompedor-demolidor/ B076KRB8LP",
+    "/martelete-combinado-rompedor-demolidor/ B09FN9NVHY",
     "/nm-chave-de-impacto/ B08PTBP5VY",
     "/nm-chave-de-impacto/ B0BZFM42M7",
     "/nm-chave-de-impacto/ B0DY2P9F8Q",
-    "/nm-chave-de-impacto/ B0DRVGCVPD",
     "/o-que-e-serra-policorte-e-para-que-serve/ B0D1RJXL4S",
-    "/o-que-e-serra-policorte-e-para-que-serve/ B093G21YJ8",
     "/parafusadeira-12v-ou-18v/ B07MMBKG7C",
-    "/parafusadeira-12v-ou-18v/ B099NNF16T",
     "/parafusadeira-brushless-ou-com-escovas/ B07MMBKG7C",
-    "/parafusadeira-brushless-ou-com-escovas/ B099NNF16T",
     "/parafusadeira-brushless-ou-com-escovas/ B00I3PODXE",
-    "/parafusadeira-brushless-ou-com-escovas/ B076YGD5BZ",
-    "/parafusadeira-brushless-ou-com-escovas/ B0777PGDX4",
     "/parafusadeira-brushless-ou-com-escovas/ B0F2JMYPQ9",
     "/parafusadeira-com-ou-sem-impacto/ B07MMBKG7C",
-    "/parafusadeira-com-ou-sem-impacto/ B08PTBP5VY",
-    "/parafusadeira-com-ou-sem-impacto/ B099NNF16T",
-    "/parafusadeira-com-ou-sem-impacto/ B0BZFM42M7",
-    "/parafusadeira-com-ou-sem-impacto/ B0DY2P9F8Q",
     "/parafusadeira-com-ou-sem-impacto/ B00I3PODXE",
+    "/parafusadeira-com-ou-sem-impacto/ B0F2JMYPQ9",
     "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B099NNF16T",
     "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B00FAM1V7E",
-    "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B07MMBKG7C",
     "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B076YGD5BZ",
-    "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B0F2JMYPQ9",
-    "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B00I3PODXE",
+    "/parafusadeira-para-drywall-precisa-de-uma-especifica/ B0777PGDX4",
     "/parafusadeira-para-montar-moveis-como-escolher/ B07MMBKG7C",
-    "/parafusadeira-para-montar-moveis-como-escolher/ B099NNF16T",
-    "/parafusadeira-para-montar-moveis-como-escolher/ B076CSTKPX",
     "/parafusadeira-para-montar-moveis-como-escolher/ B00I3PODXE",
-    "/parafusadeira-para-montar-moveis-como-escolher/ B076YGD5BZ",
+    "/parafusadeira-para-montar-moveis-como-escolher/ B0F2JMYPQ9",
     "/qual-chave-de-impacto-a-bateria-mais-forte/ B08PTBP5VY",
     "/qual-chave-de-impacto-a-bateria-mais-forte/ B0BZFM42M7",
     "/qual-chave-de-impacto-a-bateria-mais-forte/ B0DY2P9F8Q",
-    "/qual-chave-de-impacto-a-bateria-mais-forte/ B0DRVGCVPD",
-    "/qual-disco-de-corte-para-ceramica/ B01FXEWXGQ",
-    "/qual-disco-de-corte-para-ceramica/ B076KXWDWX",
-    "/qual-disco-de-corte-para-ceramica/ B076ZR4F36",
-    "/qual-disco-de-corte-para-ceramica/ B08DGZTHV9",
-    "/qual-disco-de-corte-para-ceramica/ B0BRYJ2JW5",
-    "/qual-disco-de-corte-para-ceramica/ B0GLFFPG1C",
     "/qual-potencia-escolher-para-furadeira/ B07JQ9G1BD",
-    "/qual-potencia-escolher-para-furadeira/ B083DMSXSK",
     "/qual-potencia-escolher-para-furadeira/ B084BJWNV6",
-    "/qual-potencia-escolher-para-furadeira/ B09FN9NVHY",
-    "/qual-potencia-escolher-para-furadeira/ B00TX9V56C",
     "/qual-potencia-escolher-para-furadeira/ B076CSTKPX",
+    "/qual-potencia-escolher-para-furadeira/ B07JK2YZTY",
     "/qual-serra-circular-comprar/ B01KT2UGOI",
     "/serra-circular-makita-hs7010-e-boa/ B01KT2UGOI",
     "/serra-de-esquadria-para-que-serve/ B07P6GW996",
@@ -286,12 +236,10 @@
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076KXWDWX",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B076ZR4F36",
     "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B08DGZTHV9",
-    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0BRYJ2JW5",
-    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0GLFFPG1C",
+    "/serra-marmore-ou-esmerilhadeira-qual-escolher/ B0778THVV2",
     "/serra-marmore-tamanhos-e-diferencas/ B076KXWDWX",
     "/serra-marmore-tamanhos-e-diferencas/ B076ZR4F36",
     "/serra-marmore-tamanhos-e-diferencas/ B0778THVV2",
-    "/serra-marmore-tamanhos-e-diferencas/ B093G21YJ8",
     "/serra-sabre-makita-m4501kb-e-boa/ B0FYJCKZWC",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B001IBMO3Q",
     "/serra-tico-tico-ou-serra-sabre-qual-escolher/ B005N7ANR0",
@@ -301,36 +249,23 @@
     "/tamanhos-de-disco-de-corte/ B0BRYJ2JW5",
     "/tamanhos-de-disco-de-corte/ B0GLFFPG1C",
     "/tamanhos-de-disco-de-corte/ B093G21YJ8",
-    "/tipos-de-brocas/ B076KPXF6P",
-    "/tipos-de-brocas/ B076KRB8LP",
-    "/tipos-de-brocas/ B07JQ9G1BD",
-    "/tipos-de-brocas/ B083DMSXSK",
-    "/tipos-de-brocas/ B084BJWNV6",
-    "/tipos-de-brocas/ B09FN9NVHY",
-    "/tipos-de-disco-para-serra-marmore-como-escolher/ B076KXWDWX",
-    "/tipos-de-disco-para-serra-marmore-como-escolher/ B076ZR4F36",
-    "/tipos-de-disco-para-serra-marmore-como-escolher/ B0778THVV2",
-    "/tipos-de-disco-para-serra-marmore-como-escolher/ B093G21YJ8",
+    "/tipos-de-brocas/ B00TX9V56C",
+    "/tipos-de-brocas/ B07FXGJ8NT",
+    "/tipos-de-brocas/ B07V3WLFCZ",
     "/tipos-de-serra-sabre/ B0FYJCKZWC",
     "/tipos-de-serra-sabre/ B001IBMO3Q",
     "/torque-nm-parafusadeira/ B07MMBKG7C",
-    "/torque-nm-parafusadeira/ B08PTBP5VY",
-    "/torque-nm-parafusadeira/ B099NNF16T",
-    "/torque-nm-parafusadeira/ B0BZFM42M7",
-    "/torque-nm-parafusadeira/ B0DY2P9F8Q",
-    "/torque-nm-parafusadeira/ B0DRVGCVPD",
+    "/torque-nm-parafusadeira/ B00I3PODXE",
+    "/torque-nm-parafusadeira/ B0F2JMYPQ9",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B07MMBKG7C",
-    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B099NNF16T",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B00I3PODXE",
-    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B076YGD5BZ",
-    "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0777PGDX4",
     "/velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/ B0F2JMYPQ9"
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-98dc98e.zip",
-    "sha256": "12952bc347ba4e671bad06f544782c64b2a0caf645632b3e193f27835b7e5bd3",
-    "arquivos": 567
+    "arquivo": "ferramenta-clara-v2-1c3c207.zip",
+    "sha256": "e5624ddba4a3dee4f5956605e1f6b04a5dec674aa0b042be2c8d8727222b0091",
+    "arquivos": 768
   },
   "arquivos": [
     {
@@ -359,44 +294,9 @@
       "bytes": 220936
     },
     {
-      "caminho": "_astro/broca.CnRQRLqF_2tYgwJ.avif",
-      "sha256": "9ec50024377f981e3f0d1e9a595dd65c7698b5e6b010f90057b87aaf6960f46d",
-      "bytes": 13983
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_Z10Dkya.webp",
-      "sha256": "8b837126a921c19daa8ffa1318583c0b9c516df057249b22234d3a9b2c9826de",
-      "bytes": 5850
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_Z1gNRFi.webp",
-      "sha256": "8d3b932f715e33ef38b6e7dae3ece03dbb8b348ddbb0a7769055d3e0b9a31d95",
-      "bytes": 23556
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_ZHFHLy.webp",
-      "sha256": "a607dde166ce157910510ba12eeaf57f9b4b09a64fc70009bd6462dc00109346",
-      "bytes": 13148
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_ZgfIRK.avif",
-      "sha256": "65108fd8b951661e38b195f5d16f2f4b6858d9727bf711449eb0ca82928b3f08",
-      "bytes": 7897
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_ZhWi28.webp",
-      "sha256": "81dc586c44e5022ec13f6b830b4515ebd36ad7a5b0c8b54c5dc1ec2a16542b96",
-      "bytes": 39598
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_ZsxVeB.avif",
-      "sha256": "121ba539672aaf6908c780811f0adc2e14bfc69adbd2617745a5836173aed756",
-      "bytes": 23043
-    },
-    {
-      "caminho": "_astro/broca.CnRQRLqF_ZydlEm.avif",
-      "sha256": "6bd3f3ce267f9c46e114a796c578f989fe7bdb7edaaa64f6ecf3212745f27f0e",
-      "bytes": 3454
+      "caminho": "_astro/broca.CnRQRLqF.webp",
+      "sha256": "417cc91f2dd439b6748686d66696ce860688b4f08503ca5b1c523d5268a16edf",
+      "bytes": 43338
     },
     {
       "caminho": "_astro/chave_de_impacto.D6eHT0tb.webp",
@@ -404,9 +304,44 @@
       "bytes": 116366
     },
     {
-      "caminho": "_astro/disco_de_corte.BzbRkGJq.webp",
-      "sha256": "64261c81d8460d579f147c0c96996c3520af3a7e7fe36cb4e1c774280ed0fbe1",
-      "bytes": 146034
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_1lvDn4.avif",
+      "sha256": "5a15f67d3f4dde1fb034a74811410a268e2dbbb742557bb33f82ca996a10043d",
+      "bytes": 10092
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_2clN7O.webp",
+      "sha256": "e0a54c5547c86da97c6f2c142139feedb8e69b2c22bd2f0c80a05ef07fead23d",
+      "bytes": 46392
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_2quDXn.webp",
+      "sha256": "08574b37584b077c5d9ab39ff3d5c0ef33603d6ab2d5bf58c3d0b812d65d3753",
+      "bytes": 83690
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_Abo6U.avif",
+      "sha256": "ae88b3acedb7d9206a7d5107dbc7cf18f762b8ebffac85fdfa2f93a3b3703ee9",
+      "bytes": 43600
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_Z1O12Dd.avif",
+      "sha256": "fc74259dc43b6527666f503f85afa008e2d9b58227f41e7a4a177c04643efdc7",
+      "bytes": 69054
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_Z21YyWg.webp",
+      "sha256": "e58ddc4b7347a4dddc2e2d358022ac1512a0dd9041d56132432d4546fbfe3edb",
+      "bytes": 19518
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_ZFpyYg.webp",
+      "sha256": "b4ce41a7e695812cdddeab25b740ba8b292865f01a65b64e74838665e8cde35b",
+      "bytes": 137246
+    },
+    {
+      "caminho": "_astro/disco_de_corte.BzbRkGJq_uERDd.avif",
+      "sha256": "2dd7c557cda4befe373a2a37f8496ec5a8cd849422bb06254b12809503c9ff17",
+      "bytes": 23462
     },
     {
       "caminho": "_astro/esmerilhadeira.Dgh9ePpx.webp",
@@ -954,46 +889,6 @@
       "bytes": 154076
     },
     {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_2cfVgW.webp",
-      "sha256": "1044b749129b6c358b65ef7d848ca919b277e7e67f50158fee1694b8412c1099",
-      "bytes": 44512
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_2k9idi.webp",
-      "sha256": "6e558e8e59f47462a0f98d4eb13bd7d3052b2b6ccb92fb9ecfeb7258e922e5ea",
-      "bytes": 11794
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_2keSnG.avif",
-      "sha256": "086fe2a0724744dedc67693b8f899a3ceeb692ea5863ad3d242bf18657d0fcd0",
-      "bytes": 43427
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_2upHOm.webp",
-      "sha256": "422afcaa5031ab51a22c0e71a404d1a80a64f22c4627e3209dbb23123671dbb8",
-      "bytes": 25406
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_Z1bUt85.avif",
-      "sha256": "dce06ff2d7e76159c5d07c033863279531f11f09e62a0978e41f21bd0282b439",
-      "bytes": 14096
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_Z1mbSJ9.avif",
-      "sha256": "2d2c4f7d6c9e4588adfc5ea9596e5434c16bee335a8ce62c7100ceafd0336730",
-      "bytes": 6429
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_Z25YL67.webp",
-      "sha256": "0bafeaf856e553fecdb5f240f781d1afc50454126c07acbda91d7baf1f6db55b",
-      "bytes": 75840
-    },
-    {
-      "caminho": "_astro/pagina-como-escolher-serra-tico-tico.uhCaOoaG_Zr7Wpd.avif",
-      "sha256": "901c8173621a67d6eb4362a784f6fc3d7e9b78911ce7b104dee1ae1bb20dd462",
-      "bytes": 25445
-    },
-    {
       "caminho": "_astro/pagina-disco-de-corte-diferencas-entre-tipos.CNxJgFV5_1HKQs6.webp",
       "sha256": "c83d449defd1b189e0dedc928a40643b0def409230737b2a59a444d7a0925426",
       "bytes": 66802
@@ -1032,46 +927,6 @@
       "caminho": "_astro/pagina-disco-de-corte-diferencas-entre-tipos.CNxJgFV5_rjSz9.webp",
       "sha256": "57ae067194443dddcbbf10b97520e47d1c0974b79a474b9a9ced3a0d06cbd4e8",
       "bytes": 12500
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_1DnAMH.avif",
-      "sha256": "ee25a8003013fcdf514578df33e30c6fec1805313f587fd7141844026e0f3b05",
-      "bytes": 67345
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_1hHyQ6.webp",
-      "sha256": "71bc712fb93a832d997bdc586b6fd215fcc5dea60faf49b1b104bae3a9d302b4",
-      "bytes": 37114
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_2sgtcG.webp",
-      "sha256": "8b7b852e45b51e1466fe7342e53ee2534775b0f59d9fb287aa885db38af4a798",
-      "bytes": 14784
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_Z1qI8c2.avif",
-      "sha256": "ac765659e05976fae8d8bcd30812dc794fb3ff057c3bc4b7ef6aeb6f4b9773a0",
-      "bytes": 20190
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_Z1wi9mT.webp",
-      "sha256": "657d62cf68a318f436c6c17df390febf41284e3df5e9142ec1e9635efd591f68",
-      "bytes": 70098
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_ZfBKgq.webp",
-      "sha256": "c061e973ef95e1fe787e8838edfbba63de2a32393fcbb797d4470a104d075176",
-      "bytes": 123488
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_ZgadPr.avif",
-      "sha256": "cbabda5e758aa0c16819e2abd2666b5ef113c47efe8ee2776fe5a9fde0f40f02",
-      "bytes": 8484
-    },
-    {
-      "caminho": "_astro/pagina-disco-de-corte-para-ferro-qual-escolher.uZT8Kvxt_kvpVU.avif",
-      "sha256": "e28c66ffadf9d4b70f7eea743ecdd720cf175f625a8f1dd5bd9c6057d2037062",
-      "bytes": 39105
     },
     {
       "caminho": "_astro/pagina-esmerilhadeira-a-bateria-vale-a-pena.D914_kwW.webp",
@@ -1439,44 +1294,44 @@
       "bytes": 65988
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_15WYX5.avif",
-      "sha256": "7d897645567c26c70de7178dff658af353db63c79b5754eaba18a6e0abb005ab",
-      "bytes": 35806
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_1kCp6.webp",
+      "sha256": "c061e973ef95e1fe787e8838edfbba63de2a32393fcbb797d4470a104d075176",
+      "bytes": 123488
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_1Rnn7u.webp",
-      "sha256": "b52f22e2e6c75c6a875e3c6121b990de7f9ae88eb97bef747c31a219b9bf1397",
-      "bytes": 110146
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_2oLLWR.webp",
+      "sha256": "8b7b852e45b51e1466fe7342e53ee2534775b0f59d9fb287aa885db38af4a798",
+      "bytes": 14784
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_2wausU.avif",
-      "sha256": "57a42b762eeb9efc332616e070eab415525653e928f0a214fff4f41b7affa341",
-      "bytes": 8016
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_2q720u.webp",
+      "sha256": "657d62cf68a318f436c6c17df390febf41284e3df5e9142ec1e9635efd591f68",
+      "bytes": 70098
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_ElU96.webp",
-      "sha256": "288540c8a18992c321e0d45f75afbd30cef161cbb2363f54272fa4280f9a8d4d",
-      "bytes": 15712
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_2uHAqo.avif",
+      "sha256": "ac765659e05976fae8d8bcd30812dc794fb3ff057c3bc4b7ef6aeb6f4b9773a0",
+      "bytes": 20190
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_KhIBC.avif",
-      "sha256": "d0390bc0109e6cd91d3b6799b448dcf72ccbb2b4803768823593c16a3fe8f813",
-      "bytes": 19049
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_CT16z.webp",
+      "sha256": "71bc712fb93a832d997bdc586b6fd215fcc5dea60faf49b1b104bae3a9d302b4",
+      "bytes": 37114
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_Z16vPHc.webp",
-      "sha256": "1c23edf1d9bf3f737502e8d08e11bf54f2ad09d3a5028f26d3af0596a390991c",
-      "bytes": 35610
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_Z22QSj3.avif",
+      "sha256": "ee25a8003013fcdf514578df33e30c6fec1805313f587fd7141844026e0f3b05",
+      "bytes": 67345
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_ZN2m63.webp",
-      "sha256": "ec3e5a9a05a9470f084f4be790e29a13d199f802de5dc7d3fdcae5b2df0cc91f",
-      "bytes": 62378
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_ZK4JJj.avif",
+      "sha256": "e28c66ffadf9d4b70f7eea743ecdd720cf175f625a8f1dd5bd9c6057d2037062",
+      "bytes": 39105
     },
     {
-      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.DtsPgnRe_ZbO8AE.avif",
-      "sha256": "81ab035bf333a7581a1f353122543a89600eb1f1dabbf7a14ab6c85bc4da99cb",
-      "bytes": 60165
+      "caminho": "_astro/pagina-o-que-e-serra-policorte-e-para-que-serve.uZT8Kvxt_ZNALwf.avif",
+      "sha256": "cbabda5e758aa0c16819e2abd2666b5ef113c47efe8ee2776fe5a9fde0f40f02",
+      "bytes": 8484
     },
     {
       "caminho": "_astro/pagina-parafusadeira-com-ou-sem-impacto.CHCf4p2w_1vFqIx.webp",
@@ -2304,9 +2159,44 @@
       "bytes": 102716
     },
     {
-      "caminho": "_astro/produto-b00004udju.DOqn5Wmv.webp",
-      "sha256": "8163ec7e0880ac7aa0e0a524801fe769b29baedc776fe95b86839beaef0d4eac",
-      "bytes": 152122
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_1DkdYc.webp",
+      "sha256": "3f454e6b21be52151b3bd6351d267495298fc61a9d8faa551589666a6f7392e3",
+      "bytes": 81218
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_1k46q2.avif",
+      "sha256": "035d3d3402b0b859765bad3f33f9bb7b6cb1ad664284995211be1d9a84239aae",
+      "bytes": 45019
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_9OXQb.avif",
+      "sha256": "e1f8d1d6a37771b4e51306c8b29c0c391733ca98ab51f39b76f73a533b37a18b",
+      "bytes": 23934
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_9xoj5.webp",
+      "sha256": "d4d689c3f4b73ef1dfb1dcba05a9f57ff50f8d809a30c5a407935593ca736a2f",
+      "bytes": 141146
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_Z1FyAd4.webp",
+      "sha256": "d2f965b591138fa302293f35a0804fbdfca922164441181f4af45e232f694972",
+      "bytes": 19984
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_Z1MBNyU.webp",
+      "sha256": "f9d61e98c5287f15fbadc4b1fe969b830fd255e405e7de57b1d2333e0d2ca5de",
+      "bytes": 46000
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_gScd2.avif",
+      "sha256": "67bfc26e27a15dcc778226b6c403ff9bdc70ec0deedab479e3857d0f2df2013c",
+      "bytes": 10195
+    },
+    {
+      "caminho": "_astro/produto-b00004udju.DOqn5Wmv_wJPzR.avif",
+      "sha256": "8e2c0893676b36502387164b7cdedcc75e3f38fbbb6413041630d7c970b2a8a1",
+      "bytes": 74161
     },
     {
       "caminho": "_astro/produto-b001ibmo3q.B5O3rMFy.webp",
@@ -2319,34 +2209,244 @@
       "bytes": 117150
     },
     {
-      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3.webp",
-      "sha256": "b443a5be1d586bd1137bb9a449deec500c70f11bfe87598037fe09024974df7e",
-      "bytes": 106824
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_2p0Mx2.webp",
+      "sha256": "bd9840d167e95f6a92ee7acde0553c10ccead8d19dcfe129b1e0f12787ffa201",
+      "bytes": 38922
     },
     {
-      "caminho": "_astro/produto-b00i3podxe.sdRP4ami.webp",
-      "sha256": "fc831e3d716fe3f91a4b5b97c8fb29c3fafacb46747dc39740591ee84559a9de",
-      "bytes": 125662
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_2w40SS.webp",
+      "sha256": "10a70947a4710bcc4fa5b5ff792bbfadcd2c312e73a5e565ca3cf7f9cf8302a3",
+      "bytes": 19322
     },
     {
-      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO.webp",
-      "sha256": "1e99fec85728b0d67c8f6f353194284f149e0156516553396c68e16913242267",
-      "bytes": 124092
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_Z1D0uqJ.webp",
+      "sha256": "21563af3d976c48770dbf14751328312c179b66a618d806962a2dd4a141fe97f",
+      "bytes": 97206
     },
     {
-      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47.webp",
-      "sha256": "443b2984d3ca27202504a59f5baea4fb9675384abd701854ddcfb94e9ad45a30",
-      "bytes": 158370
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_Z1fN39W.avif",
+      "sha256": "045465afbb22c2d1bf8f318fd108a1c881a3d272960d85d7fc0f5c5cee8937d0",
+      "bytes": 54416
     },
     {
-      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi.webp",
-      "sha256": "cfd0ea770c3e1ff8765e082347107f7ca277ec929991926a925b553779ba8974",
-      "bytes": 126604
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_Z9dEKC.webp",
+      "sha256": "90c8b28820cb8e553be6f6061a8f39dad0727c4d7c62281f5f0fb236125507ce",
+      "bytes": 62990
     },
     {
-      "caminho": "_astro/produto-b076b93chk.C-MIcCA9.webp",
-      "sha256": "0def52965fab84d2da88468772b884450977ec140e8a434b26830b9aeed4fa03",
-      "bytes": 187486
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_ZAFktW.avif",
+      "sha256": "bc03d6202d6594c07f329c2076be2fa01b12236f9ab80020b4b23eeb99b7c3bc",
+      "bytes": 10102
+    },
+    {
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_ZHIxPN.avif",
+      "sha256": "7e3ee40944ea8d82706c9d9461b1630c5f51fe36cf3900e9cfd261f087cef29c",
+      "bytes": 20777
+    },
+    {
+      "caminho": "_astro/produto-b00fam1v7e.aMrg6zA3_ZstMjM.avif",
+      "sha256": "c30f835f865efff929c3a809e79d552903a97e2b791e2bc20be46f165fd2733a",
+      "bytes": 35343
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_11Czv0.avif",
+      "sha256": "6ede028df739589eac77e22ed9bb354cf9d19a3e913d96be290afe6857f199ad",
+      "bytes": 11348
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_Tzm99.avif",
+      "sha256": "45084c4eeed08a5464f5dd16c36d81ca00e2401cc7c32bda7f1a8e5ea797b5bf",
+      "bytes": 23837
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_Z12RqgW.webp",
+      "sha256": "1eb7795c73e0f9fea37e4c7bd10efba0e01ea37f5e628cc46402efac43792907",
+      "bytes": 44036
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_Z1Db2mO.avif",
+      "sha256": "45b6fc183861cbc47269ac000eec7d01356d8cc1b68094c07a806e1c63e18e49",
+      "bytes": 63693
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_Z21ntDB.webp",
+      "sha256": "efd0fef0badbb254b6c4bb72cbccf4aacbd5a48adb20b9a22dd7c7c6be92b4f8",
+      "bytes": 116430
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_ZPQLwE.avif",
+      "sha256": "a1b0f372f5e7a6cc114a4b25999b188c8cdc784fbabaec87275725982c2a101d",
+      "bytes": 41063
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_ZUOcU6.webp",
+      "sha256": "27aaf9b6d1464320ff01d0920ae8fbdf9fd9391ad355fa77425a54a94d13c5d6",
+      "bytes": 21532
+    },
+    {
+      "caminho": "_astro/produto-b00i3podxe.sdRP4ami_ZwADXu.webp",
+      "sha256": "715ed6189b5c360a022663301b75e84eeabc1f7481a31b82bd3cca888ef85f7c",
+      "bytes": 73708
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_1Aiyky.webp",
+      "sha256": "78fdd4a3d2ef5667a7f0a243d3e7f8d567835872547d3d1db0592aabcc3bc41a",
+      "bytes": 38994
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_1HlLGp.webp",
+      "sha256": "f78311f7ec395b92ad5cc608a80a5f3574a9c29e2182b757fe0d6bd863bb4a28",
+      "bytes": 17896
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_MOYj.webp",
+      "sha256": "4281be833660fcf78db6d08ac1d6f447bb4e09f001e1b8d595c33bb580b39d6f",
+      "bytes": 69798
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_Z15Lxp1.avif",
+      "sha256": "ffbc7dce6e6cfe0edffc6e4ffab404c601c1da0871285bf53f073e7f5fbed862",
+      "bytes": 60019
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_Z1pnyGq.avif",
+      "sha256": "4c9565a50224cea125b622eb41313c57b953d07f95f71cc89959e8e2e4126b51",
+      "bytes": 9396
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_Z1sXYFN.webp",
+      "sha256": "e107e029780b943d0163311cb638d1153f7914b8a8bead0a8cfe93241de5ad74",
+      "bytes": 115348
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_Z1wqM3h.avif",
+      "sha256": "33714d561adcceacb2e566f1a91b685be9a3d5c9878dc728ccb2e16f42ebbd9f",
+      "bytes": 21589
+    },
+    {
+      "caminho": "_astro/produto-b00tx9v56c.Dl1_IVpO_ZishyQ.avif",
+      "sha256": "7a43d69810384673c0f73b8e49f396a8b9364678772cd1715697be7e2aea6946",
+      "bytes": 37707
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_1i5SNg.webp",
+      "sha256": "0cbaa97ad21ce675e9f3bf6754888e4aff3739e904d58529f368d82a97db315a",
+      "bytes": 44814
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_1p97a7.webp",
+      "sha256": "f0ea46193699ae706b685fbe247bf3d99a91cbb483ef8b03798b4a243e742de0",
+      "bytes": 18316
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_BuoDR.avif",
+      "sha256": "0547e66c1c00cd8567dc27fa5fbb333f492eb476510689c796ff9bf5a9b4eb01",
+      "bytes": 45799
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_UKwd2.webp",
+      "sha256": "b718da807ba8c7d8fbfc5320826441156b51da6b35e7f86900f518d5b9c05f64",
+      "bytes": 81108
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_Z1HAedI.avif",
+      "sha256": "fa3761f42f7a2ce6e97644a70684eee2f7d33fc72814bf3c1ed6e02359b06d04",
+      "bytes": 9285
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_Z1ODrzz.avif",
+      "sha256": "ef52d979408e3512fc15ce001e84f0783fe96ed8cb0b6f21b394c169a994490f",
+      "bytes": 23195
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_ZaNQbi.avif",
+      "sha256": "4ccd9ca6f55155d9081d28be972a40981f3386f78ecb5b64589ef9e272ffe1f1",
+      "bytes": 78702
+    },
+    {
+      "caminho": "_astro/produto-b01fxewxgq.BNAhUE47_Zy1is5.webp",
+      "sha256": "73705bada81b061129cb03dce37aa6bb92cc7eb63b94b4b9ae88471525240b59",
+      "bytes": 147320
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_708UN.avif",
+      "sha256": "1dfeea05fae0a8a010103971ea41faedb0cbeea5d7ddcd34b4643e693b10d25b",
+      "bytes": 22490
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_Z1Ioq8r.webp",
+      "sha256": "47a012155d2787e282cc730c822fb22e2abbeefda539b3071b63937bb1cc52d1",
+      "bytes": 18370
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_Z1PrDui.webp",
+      "sha256": "961e9674e5a1369f71a2a53b02d41ca8a738396c7f4beeff6cda1b33bfa4dbd1",
+      "bytes": 38818
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_Z1hhtkB.webp",
+      "sha256": "a131a8865b0431eb95a2fccd2e9f0b2c040b17b01aa9fce7c63fc40b5e91be13",
+      "bytes": 116920
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_Z6KLdE.avif",
+      "sha256": "9a8c350294a27d0acc9448341e8d820a33478f580563f1d644bffa9bdf2f8146",
+      "bytes": 40014
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_ZT523O.avif",
+      "sha256": "3d79c4d2ef56b1c3908b23bf1d01e07493ed1f16a647af1395c853abe6eb2b24",
+      "bytes": 64183
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_culkv.webp",
+      "sha256": "608227285dfce76eede749c72fea53ab682bf5bac87c0c27162ba1cb51d6a3ba",
+      "bytes": 67912
+    },
+    {
+      "caminho": "_astro/produto-b01kt2ugoi.HXQErDYi_e3mhE.avif",
+      "sha256": "4ef93c631d2a307692202a53f18e7c66265a02de03024ea7afc8d37de6dd1b20",
+      "bytes": 10208
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_15R9R2.webp",
+      "sha256": "70c1c907d6d7ddeeaa86bd001955e38bc874ffbcedc46843a11b9beeaccea32b",
+      "bytes": 53784
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_1cUndS.webp",
+      "sha256": "0e58f3b9a0d264c5486cd002656eb9b7347cd61715f9244fcb31951d166cea09",
+      "bytes": 22906
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_Z1FMYIg.webp",
+      "sha256": "f86b0ae6600526029d965d109f2ceacf70a39338ed5b6ff6abd50fef79aea113",
+      "bytes": 174968
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_Z1TNX9W.avif",
+      "sha256": "a8884e744f874c0c2979d1c161cabcdfb1b9319f27aaed13544ea3258daadd59",
+      "bytes": 12124
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_Z1iAxrt.avif",
+      "sha256": "23e9d2ba68f2682485306bfdd98857d9c47a3981d1f50d1fc05aea29b25bb7f6",
+      "bytes": 85809
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_Z21RbvN.avif",
+      "sha256": "adc6bafee916dc53c0b6a593cb2733c0e060d503c1e5708c29e03b83d992112f",
+      "bytes": 28318
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_Zc1a39.webp",
+      "sha256": "9adce1f27124840f45dbcb66f86c8db37fa90d778551975d0f8fedfc1aede3b4",
+      "bytes": 97982
+    },
+    {
+      "caminho": "_astro/produto-b076b93chk.C-MIcCA9_ZvhhBj.avif",
+      "sha256": "f99e72a8922a9d21a21214e743e67e4def4964b81d263f440b5f41b5fff1effc",
+      "bytes": 52463
     },
     {
       "caminho": "_astro/produto-b076cstkpx.DTcXcCLN.webp",
@@ -2354,19 +2454,124 @@
       "bytes": 126518
     },
     {
-      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6.webp",
-      "sha256": "efd7ba2e0e6d62dac7b774d1b26d3ff94c66ca08a5ea68e60aa67b5119144f9c",
-      "bytes": 116642
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_2cQs4k.webp",
+      "sha256": "a3af9bc5a0160eab8340857af545a4286cf3f3c608006370ad3e9c1d646c901d",
+      "bytes": 42414
     },
     {
-      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo.webp",
-      "sha256": "9f411771db92ada4c8dfdbcdd5565af07e0cfd7abfe0701919c1f13152b63d34",
-      "bytes": 147240
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_2jTFqb.webp",
+      "sha256": "e9672475b23a9258478c383d9828f3dde8fbbc018759d731e56f00b46db1fe55",
+      "bytes": 20556
     },
     {
-      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf.webp",
-      "sha256": "da81d80de1048de2fa75e6680cd59c62bd14fb97032aa5dde50907ca74f9313e",
-      "bytes": 107212
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_2lDnBh.webp",
+      "sha256": "ffb6b4d77810c34ab73bbca76b2b13cdde85d627ffb6a01d17f6fd765d9fbdab",
+      "bytes": 106700
+    },
+    {
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_Z1eKUwx.webp",
+      "sha256": "521c5292af0c61d2471b1fab44046dc7a9fdad69b683ecb21aed39819788163d",
+      "bytes": 68116
+    },
+    {
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_Z1y235H.avif",
+      "sha256": "100157c3aaec3de882d83cec8dde995483e567af8b35bb336e7c1f0c587b8d10",
+      "bytes": 38896
+    },
+    {
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_Z2lliUR.avif",
+      "sha256": "e02f1317539071f299d3b45f192b451df9e95388b83a73a7f78cd2819f58e4ed",
+      "bytes": 60155
+    },
+    {
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_ZMOEWE.avif",
+      "sha256": "4a19a8f10c06d18a0346eea79e10fee38cb15b535821baf79abe5e32934e3203",
+      "bytes": 10602
+    },
+    {
+      "caminho": "_astro/produto-b076kpd1dx.DJdyE3T6_ZTRSjv.avif",
+      "sha256": "ee9c559ee0eb42dec61d540b0fc10a665a4b819830054d6711066c3e3929224b",
+      "bytes": 22586
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_1JgnEv.avif",
+      "sha256": "3ad55433badaa4d723f4c791fef5b869a11d4188da2e70b396dcceb32650e1d3",
+      "bytes": 26509
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_1QjB1m.avif",
+      "sha256": "82a4dca47bf42212cd785d9fdbb80ca061fa932cd8feae18f1e81dc30afe091a",
+      "bytes": 12137
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_Z1G1qN6.webp",
+      "sha256": "821e669b2fd99ca72e36273f0c72debb86068b483a59bfa940183c6029b1191c",
+      "bytes": 137520
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_Z1iNYwj.avif",
+      "sha256": "8e80695c21dba1c76ba7938864d1dd1913896ee353915ed31d44f465c353ea81",
+      "bytes": 74136
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_Z68boJ.webp",
+      "sha256": "472302e06846ccced4c390b208a7dc997401db5e49a5b849fa4ecaa46df62b46",
+      "bytes": 23018
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_ZceB7Y.webp",
+      "sha256": "7243104cd2b067d240418e4fc3dfa3cb5b7eb215cdec66699522ac1a7c7fde95",
+      "bytes": 83940
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_ZdboKA.webp",
+      "sha256": "a1b5ec5c64b618ac853efacd0055aec8bcd947d9a0b387ed014c0526b9647de3",
+      "bytes": 49608
+    },
+    {
+      "caminho": "_astro/produto-b076kpxf6p.CpDtyCPo_ZvuIG9.avif",
+      "sha256": "6a5b3b2aaae8e83991550bc9359e996fb4d3e5effd107642509bf91f704468f9",
+      "bytes": 46817
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_16xpRt.avif",
+      "sha256": "281a62af9539c87b3bfb69847d1cfdd8910f62b45a3f7c575787e974c3b55751",
+      "bytes": 37082
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_18qIth.avif",
+      "sha256": "0649191c096e6a58fe09ad77c029e37c887effe197fadd6d14c922b2fc2416c9",
+      "bytes": 21208
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_1ftVP8.avif",
+      "sha256": "bccd6a363651f0d9c26152e2d14896a1e664b4bcdc228bb7759ee0179e9d3f1b",
+      "bytes": 9492
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_1pNxqD.webp",
+      "sha256": "0f2c4ca918d8da2038f6319c988837f6a4b147373a742a10cbb024826a39c0a2",
+      "bytes": 59914
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_Z3Xhet.webp",
+      "sha256": "865de3f4b4cff4a9eb87e35943ba3346a861683b759d2b1888a4665ef8ca87a4",
+      "bytes": 96812
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_ZGWPzX.webp",
+      "sha256": "5d88e36b60719164316024bfd0541aed390bcb059d09c5d4852f86c5647adfa3",
+      "bytes": 16634
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_ZO13VO.webp",
+      "sha256": "30008df956232622d8ba772b36aa9360b30d61c9c7e3eebe294b4546fd11a7f1",
+      "bytes": 35730
+    },
+    {
+      "caminho": "_astro/produto-b076krb8lp.BrrlH0Kf_jea2j.avif",
+      "sha256": "d4ab522effaa0f326eb86fd5c166301f09c92cc1fc3670d2796bbfbd4a7a3a6d",
+      "bytes": 57744
     },
     {
       "caminho": "_astro/produto-b076kxwdwx.DHpK-wTg.webp",
@@ -2379,9 +2584,44 @@
       "bytes": 123674
     },
     {
-      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r.webp",
-      "sha256": "28b83d0d46fe9c897aa41d5124aad6a43c8747cbf7614f09298ad5c6743d5acb",
-      "bytes": 110162
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_1cFG3d.webp",
+      "sha256": "e52b692b011d6b279c79f8f8490de2d8e796791ce79e03dfea293fc3a5140908",
+      "bytes": 65700
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_66iDS.avif",
+      "sha256": "43bc15f03a6d070b197233d0db42731ba2a7e4833ba94f034ae3e3b878a3d1e5",
+      "bytes": 56526
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_Spyu3.avif",
+      "sha256": "515bc670fd576b4f050e1ec5545fb4e6eb9ba3953bc4c9e134fb87326645a7ed",
+      "bytes": 37070
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_Z21qNDL.webp",
+      "sha256": "9657ce36b37e02aa6dad5a051c5535f3806a99317444c7c10eeac6666238f9b2",
+      "bytes": 19486
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_Z28u20C.webp",
+      "sha256": "0282ed6e741ff5956b6b4b33c6ba32117c69a29251dede467bffcafeb0aca712",
+      "bytes": 39794
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_Z3Y1dF.avif",
+      "sha256": "78cca56de6e494be258bef98b0c10d8da5873540680709207f96068eb00fae3f",
+      "bytes": 10220
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_Zb2ezw.avif",
+      "sha256": "4739e49128ea3594795b154f9e5e888a3c43d81401fac4591facf96c3e802c1e",
+      "bytes": 21577
+    },
+    {
+      "caminho": "_astro/produto-b076zqz8f5.DdRBsj2r_Zh68BT.webp",
+      "sha256": "8b15fdc1f5e43c1b9fa3ade3cc88c10d9dfe3f55f1cc2fcad3358bd6b1f082ce",
+      "bytes": 102110
     },
     {
       "caminho": "_astro/produto-b076zr4f36.DK9wU7ZQ.webp",
@@ -2389,9 +2629,44 @@
       "bytes": 150656
     },
     {
-      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts.webp",
-      "sha256": "8699ba471626c7bdf8936ad6d4528e5cc44b72cd8dcf6efd7979eb876b9f12d8",
-      "bytes": 158058
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_14jpVM.avif",
+      "sha256": "0cb630b7bf8f79c93f3dec753e6965cfd1d71c33e8de6469dca33f8d9dcddd1f",
+      "bytes": 48157
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_1imIKL.avif",
+      "sha256": "ebef12fb0d0a8a563939853f657cf2464032e27b1dbaea28d3098129f5eb21c2",
+      "bytes": 26992
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_1nzxuW.webp",
+      "sha256": "760b652f3f3e883a69d1102428f25f27a3d99ed2c1f7f7ccaed9da017a890224",
+      "bytes": 88276
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_1ppW7C.avif",
+      "sha256": "cd60f7f01b4518ea63c6bfe445cd5a589a04205357bbeb4ff9a5a8a48b17bdd7",
+      "bytes": 11919
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_Z6chaa.webp",
+      "sha256": "1688db4d09df081dc81ed3e6d7d7d118f22fdc17d3e5f53e69e94bf1348aadea",
+      "bytes": 147132
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_ZE53Ek.webp",
+      "sha256": "bfd8a6b6e52bfaa722ab306b684fbcd06e956bfb7194ac4de3ed38c963e14784",
+      "bytes": 52552
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_Zx1Pit.webp",
+      "sha256": "c03d27f02da450c6503206d1d8e2561607e7f706fdeda9d9b8281d7ea20d4cc5",
+      "bytes": 24008
+    },
+    {
+      "caminho": "_astro/produto-b0777lykk6.Vu_c0lts_h0a6C.avif",
+      "sha256": "a432763745c78a3edabab7feb7dc2b01a20be71db17ee5044aa855438c95482d",
+      "bytes": 76393
     },
     {
       "caminho": "_astro/produto-b0777pgdx4.DOdv1RQU.webp",
@@ -2404,9 +2679,44 @@
       "bytes": 129348
     },
     {
-      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON.webp",
-      "sha256": "2a80b8826d99e44fa0bb7b1e63f713a8203354bb10dac99c04a09d8bbb8b6bbb",
-      "bytes": 76182
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_1FAyDy.webp",
+      "sha256": "bec188285dc89a93d7088328a326825a6419a561bbf3089b52efdd2571df612c",
+      "bytes": 67650
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_23N0Ul.avif",
+      "sha256": "d436d965236b37d720efd251dc5868c2f32b23ca58b01bf1d727caa3a6466361",
+      "bytes": 38467
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_Z1TNJug.webp",
+      "sha256": "ea3650bb3b7bab50fb23dcf5727265e7270370be981da8d29dae40564a991703",
+      "bytes": 39716
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_Z2e4R3q.avif",
+      "sha256": "a788430b162c28780047eed4aaf83d940f223b4be6d0fc65b2f8a352c0f60710",
+      "bytes": 23886
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_Z2hA3yA.webp",
+      "sha256": "692e9c5aac1a31acc564b07b7b60eea3b66534da048554881494ee574c5caa1e",
+      "bytes": 10286
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_Z2oDgUr.webp",
+      "sha256": "fb43c7d252a81bc3d6323695360bca426f485e389aac4cae5a2c9d94d3be9b9d",
+      "bytes": 23324
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_Zk8g8u.avif",
+      "sha256": "b1253e40d8ee83c6dea887b946eab4c35282842fd76fd8addd6891386b60e239",
+      "bytes": 5966
+    },
+    {
+      "caminho": "_astro/produto-b07fxgj8nt.DX2SpzON_Zrbtul.avif",
+      "sha256": "87a182446f7e3ff8db1ed6f59eb97aa9d6b16c9e54b796c2c4fdb06840e9f793",
+      "bytes": 12971
     },
     {
       "caminho": "_astro/produto-b07hfz21pt.Xu0v5mg6.webp",
@@ -2424,14 +2734,84 @@
       "bytes": 119152
     },
     {
-      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK.webp",
-      "sha256": "3c4964493c53196e9ae302705d01d9cc6bf1b615de86d1eedef4ab59fd9065f6",
-      "bytes": 133710
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_1Miyf7.webp",
+      "sha256": "941e900f2d51d756fa98a24d050f7972b7b9f2f1b49f9d1c32cfb69d364c0b24",
+      "bytes": 74298
     },
     {
-      "caminho": "_astro/produto-b07p6gw996.DMyczDW9.webp",
-      "sha256": "dc491bc7b1e902af22513db1c254ac7580d5371bc82eaa36c479421f38e0306a",
-      "bytes": 138348
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_1t2qFW.avif",
+      "sha256": "1dc3d07c650bd06c73a3d37d86a6d5aa9612851ff2c9cc5f01dda1c2c5dbb739",
+      "bytes": 39787
+    },
+    {
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_2icIwj.avif",
+      "sha256": "35d29256fe2ed1de323052cc1c9cbf6a973150c1791966bb6466bbb2f26531a1",
+      "bytes": 22067
+    },
+    {
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_2pfVSa.avif",
+      "sha256": "b21d30ffcacbbe20ad91d683043221665686ebec3989fabd6a1815a2cd8717b5",
+      "bytes": 10122
+    },
+    {
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_FIaPM.avif",
+      "sha256": "ff4da594e444606a5f48a3429a11a1936a3d11050e4a2f232f23689283ca72e5",
+      "bytes": 65232
+    },
+    {
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_ivIz0.webp",
+      "sha256": "dacfe562420e1e43e328480484f797f2634f000d47b863617bd56d886de92382",
+      "bytes": 124244
+    },
+    {
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_kJV6d.webp",
+      "sha256": "1f8df93f0c310358f2df88b4fd06c6056402d50d8124eb4d1e986d62768cd3c7",
+      "bytes": 42932
+    },
+    {
+      "caminho": "_astro/produto-b07mmbkg7c.DSjyB6GK_rN9s4.webp",
+      "sha256": "6adbd1aaf6d994df09e294d2c1f1a0aa50b1a9bdcb78cf5822a87d2eddd2b1ae",
+      "bytes": 19772
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_11WoKi.avif",
+      "sha256": "0647d905d9385e282f93c88c6797b999dad2d24e954291cd449ac189fb52887a",
+      "bytes": 43502
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_1ii5mM.avif",
+      "sha256": "da03c39b7b507f2cbf83fe35eedb66a3dd41345594c38410f1270197a41fddfc",
+      "bytes": 24351
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_1ldwjs.webp",
+      "sha256": "2a6b13fc5fe99cb1b1b8b09f1927c5893c4c1219977e3cab629205961e344e50",
+      "bytes": 79418
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_1pliID.avif",
+      "sha256": "03d3958072d20ef6b30cc98a1e94f0825f9bd23f7536a357bfc3772510d0ca84",
+      "bytes": 11237
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_Z8yilE.webp",
+      "sha256": "1275e65294e4a519b2ec5841fa23702022cce19b592dfd9e90c2fa0c975371ba",
+      "bytes": 128056
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_ZE9H3j.webp",
+      "sha256": "82f1d3ff05ed49272bb5ec8ee42c986061fe215754dbad237981976bfdece57a",
+      "bytes": 48094
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_Zx6tGs.webp",
+      "sha256": "cb753abb4c47d27607c3416fca85c1cf1a4da7fe94a31fab9f7ba3ac9c9b4cc3",
+      "bytes": 23444
+    },
+    {
+      "caminho": "_astro/produto-b07p6gw996.DMyczDW9_eD8U8.avif",
+      "sha256": "15b7ccac0eed7cc2aba20c94998b989a931b0dc25608afee2eb79c8e687ecb31",
+      "bytes": 69600
     },
     {
       "caminho": "_astro/produto-b07qhxqkc9.B1rfN2P-.webp",
@@ -2439,9 +2819,44 @@
       "bytes": 112850
     },
     {
-      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5.webp",
-      "sha256": "d18bbff02c53a3e882a4e6fc4b32801ae8476d882ae28bcbab434d365c898a3c",
-      "bytes": 165220
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_10VYLa.webp",
+      "sha256": "240c81b16540517def1376078db7ecd5e1e3f85f310eab440625eefb7ab00c31",
+      "bytes": 157044
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_1o9r2W.avif",
+      "sha256": "50e7b4f4c101ab31fb1f3717234d649fde143984014b824c164c575034b0bedf",
+      "bytes": 78775
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_2bsGS7.avif",
+      "sha256": "61b1f28bbba82846da4d3acf77f173ebedb6f7223175fc8cc3e21d775fba0702",
+      "bytes": 47316
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_2jBbAD.avif",
+      "sha256": "e4e58246c05f1fd25a99afbd7c957072eebba3c9c08c6def6aff54267189475f",
+      "bytes": 25093
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_2qEoWu.avif",
+      "sha256": "5e00876187fb79398fe8b4666eb72ff8d35880aa3d114b9e3b0c0536bfc2dcc3",
+      "bytes": 10730
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_2uIOrh.webp",
+      "sha256": "4fff098316e14a91abf3d4b72c866c09efbddc50c0aaa34494f65ebe489c0a11",
+      "bytes": 89812
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_m9oax.webp",
+      "sha256": "1fbb94432d184f9dc3136d9cf0fd42963008819277f7faf3bd040b928d5bca00",
+      "bytes": 48862
+    },
+    {
+      "caminho": "_astro/produto-b07v3wlfcz.GZpI5_a5_tcBwo.webp",
+      "sha256": "4c5597eb384e7b6dca1e951c990d9618ab6b534d511ff120a6bf37418b059232",
+      "bytes": 20748
     },
     {
       "caminho": "_astro/produto-b083dmsxsk.BmpTGWv7.webp",
@@ -2454,9 +2869,44 @@
       "bytes": 86974
     },
     {
-      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz.webp",
-      "sha256": "f612912001f082429216021717ed439200f9fb463e73fce79fb1498b049a42df",
-      "bytes": 157722
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_1Pwbcf.webp",
+      "sha256": "83342d99e4ad68f8598801067c69c16855742b1dc324c7f155fe03a6033c2c51",
+      "bytes": 51176
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_1Wzoy6.webp",
+      "sha256": "aacb336ae4256ffa0752a8b0d4c75ea199504b142db8adddf116277286fe20ab",
+      "bytes": 22502
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_1aJ6gB.webp",
+      "sha256": "d8b36cc5aa9ba041ea96784e05ac4567be78e63f069484b1b4f8c4c94e975a3f",
+      "bytes": 148552
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_1xVxxo.avif",
+      "sha256": "153bbdcf0d8653ddd24a78eace96a2cf7184ba6ce3aebaf5bcd32ac9266b23bf",
+      "bytes": 76135
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_2lfNny.avif",
+      "sha256": "243b41ad40a1ff70184a6f95f53ed2623a55ea5b5b6c0bcdadaca91495b9aacb",
+      "bytes": 47241
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_Z1a9VOJ.avif",
+      "sha256": "edf4156c428274b271ea9ab7588000bf6df3a4b79d602ad7f28a47aea2010e9f",
+      "bytes": 11578
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_Z1hdabA.avif",
+      "sha256": "d0e53e2dc7847efe9a4ad3f3fb12d29c9b953181d7835bf8852ada12b8c02f3a",
+      "bytes": 26048
+    },
+    {
+      "caminho": "_astro/produto-b08dgzthv9.mKP90tYz_Z2pFcRd.webp",
+      "sha256": "2506016c25456fb4b8d72d6afd5127caea034052a0299455957238645616f322",
+      "bytes": 89542
     },
     {
       "caminho": "_astro/produto-b08k41blxm.C7KWqdy_.webp",
@@ -2464,14 +2914,84 @@
       "bytes": 125010
     },
     {
-      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa.webp",
-      "sha256": "f60453cf330013ce8d1b6396a96f6c6bef3eaef0048350490e8cabb2b299b8ea",
-      "bytes": 175460
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_1AWWh1.webp",
+      "sha256": "98c684afbe59fcc53b219c6ac1a6598c6888617a8407adb2af6dc474803a6f87",
+      "bytes": 27616
     },
     {
-      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi.webp",
-      "sha256": "47cc209e1df255952c3e74ec3e78b75e71d1dc0257527fc59c3a267ceba89d3b",
-      "bytes": 97272
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_1PSlT3.webp",
+      "sha256": "3af4275850411ca57b7c31e859891d090be674d8d18d3826248722c8cdc76a24",
+      "bytes": 102096
+    },
+    {
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_1tTIUa.webp",
+      "sha256": "37814a30ed05e2bdd965f6ad58fd6e5f24bb55ea849c7f557b0f85acab7768e0",
+      "bytes": 59664
+    },
+    {
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_1wCekS.avif",
+      "sha256": "9292ee028466be1740c8c979f3917369c47d46885967c297040812bf2f863ab3",
+      "bytes": 52805
+    },
+    {
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_JiXuI.avif",
+      "sha256": "99da540d17eeadfeb7a44cca659b4b629eecb409e7cb56cbf97c1fe2111274c2",
+      "bytes": 82039
+    },
+    {
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_Z1COBsF.avif",
+      "sha256": "f2a2f8424e0768686079177762a8c6173922043130bbd38b7da92d2711dfabca",
+      "bytes": 29664
+    },
+    {
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_Z1vLo6O.avif",
+      "sha256": "6a793c5f818d240d8fa86514134c907e45d7d4c25772fd1e89f2e65499211394",
+      "bytes": 13241
+    },
+    {
+      "caminho": "_astro/produto-b08ptbp5vy.GZWotfwa_m6wdV.webp",
+      "sha256": "931f09e927cf57c261a63aec69d3782a0411fe8d092cadadbf3e2561b20364e0",
+      "bytes": 165174
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_Z1IPWEb.avif",
+      "sha256": "6e10ea675c6a87b025a828bc9e22da6a6cfcb472cc779bc31132e930208175fc",
+      "bytes": 48557
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_Z273oUX.webp",
+      "sha256": "66a83d790fe39cd068d4c8d2c3257acf12955c04b6dd82a30da0f4ed365bdb49",
+      "bytes": 86710
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_Z2p3SFD.webp",
+      "sha256": "31f7817b46215fc417bb7b6140fbf1505288029b88c61573c80c895d0953eda8",
+      "bytes": 9730
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_Z2w772u.webp",
+      "sha256": "25569b9aae71b7911de693c61dfe7266c2f72936fbffe95c58947f2f486bd33b",
+      "bytes": 24658
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_ZCgzfQ.webp",
+      "sha256": "c79505b5830f0aaacb5c49410952acb4cb468f2b1235dadd4fb7c4b187d5ad59",
+      "bytes": 44632
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_ZVwGO1.avif",
+      "sha256": "17dd107f7b06747573d59b62f2c414ded6e8246c9e24fef33c792987e1b55c53",
+      "bytes": 26957
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_ZrB6fx.avif",
+      "sha256": "3f814b9cf62a99a647c1ebd55d26a8237a81961df3721f862fb490c2ce0fdbc2",
+      "bytes": 6113
+    },
+    {
+      "caminho": "_astro/produto-b093g21yj8.DD9xUiyi_ZyEjBo.avif",
+      "sha256": "3fab562bca4bdd9e3b520f02ef83982a53b350aed82bef7d21d11afd2059ade4",
+      "bytes": 14189
     },
     {
       "caminho": "_astro/produto-b099nnf16t.C4a6TO97.webp",
@@ -2484,39 +3004,284 @@
       "bytes": 119504
     },
     {
-      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj.webp",
-      "sha256": "856df67f4c6fe78e3dcbf4c34db792e4e4cff205f1640de37f0ed7dbcfe2b3fd",
-      "bytes": 172772
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_BPonA.webp",
+      "sha256": "fe2fdd263223c982c9f66718fead027d42415d01b7091d1c688a7337a0240c63",
+      "bytes": 55950
     },
     {
-      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J.webp",
-      "sha256": "4d460177078418918429607af662f0b8e6514ea37ee5ca1b4ccd3bd616a8de3f",
-      "bytes": 113256
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_ISBJr.webp",
+      "sha256": "7c60cbd89cf2c70dae108ae191e11f51bf730367929b3437158d778a7a71a28f",
+      "bytes": 25844
     },
     {
-      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6_.webp",
-      "sha256": "ac072f37d23e86290fe1948cac0153f863ed1718f3dab4af3e5d596b7b5db089",
-      "bytes": 127570
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_Z1b6beb.webp",
+      "sha256": "a0386b118b65a1ec70b04b231f917edb7ead0d65001e48c473710c131c0b814e",
+      "bytes": 162602
     },
     {
-      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0.webp",
-      "sha256": "cf546733e69237e20f81c22754e4cbd3699aa923fe9e9f8496c6fdf0e6104594",
-      "bytes": 113312
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_Z2nPIDo.avif",
+      "sha256": "e2059d0928f4d0db50ad55799ea1058baa7d4bad9f658eb7fd045a8e30033e70",
+      "bytes": 12619
     },
     {
-      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek.webp",
-      "sha256": "8538a5b91d7cace6cac6c86361526d1f47beb3f3818c2551a8e687be395e3bda",
-      "bytes": 161936
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_Z2uSW0f.avif",
+      "sha256": "be49edbda5f07606b8bae68311604913ca7bbf5513ee39b9d7a466d6bffe2428",
+      "bytes": 28199
     },
     {
-      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM.webp",
-      "sha256": "ca053416d6c50050edb55d1730b191f6c817ac4698b9075ab5fb957f0df42352",
-      "bytes": 120392
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_ZMSIWo.avif",
+      "sha256": "cf58f23b8e499ac33ef02160bdebd5f6fc6ddb53fe89485cc054d40676d1db04",
+      "bytes": 82846
     },
     {
-      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4.webp",
-      "sha256": "f3faa9772111b57f95dde2db3b3710023f6ca24633581bc9640b6178d7815fdc",
-      "bytes": 181250
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_Zzt7e.avif",
+      "sha256": "37c79edca9d8f3918ca72b687b10465e8dc33d77af6fb5faed65a5cdcdfcc612",
+      "bytes": 51206
+    },
+    {
+      "caminho": "_astro/produto-b0bcxg16gg.DOgVIEBj_iFDqV.webp",
+      "sha256": "e078f458565f91abf1badc6ac132ea95fc59b99a83b6e267f87b6ece2d817dc8",
+      "bytes": 96636
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_2rYmBX.webp",
+      "sha256": "e35f33d83a79be7d345d214300ed89f0e5d6babe2b1bf0ec90b065f3a3d1e9c9",
+      "bytes": 104090
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_FqkAx.avif",
+      "sha256": "550f9e8161ed17d09320cf85dc8c9421c5c8da27d1731ebd0ea604240a328e94",
+      "bytes": 10307
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_Z18pVvQ.webp",
+      "sha256": "a8769dbb9f693e3b671f6bbab956038619b926913e3766ae1c2ae651b300b102",
+      "bytes": 64898
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_Z1h1rOy.webp",
+      "sha256": "e182ccff4542972ab3daa3bfa665779891d64f865eb3d40f77ae30412bc08add",
+      "bytes": 19634
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_Z1o4Fbp.webp",
+      "sha256": "ca3de7222bfef1e3441a8bf73eeca6dcfc7d936a8d78c46b2675e6888f345e2e",
+      "bytes": 40196
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_Z1rG451.avif",
+      "sha256": "56efd73e8bc7bb2cc11fe115d63e968816836980b9689f551660c3388041ff93",
+      "bytes": 36782
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_Z2f0jUb.avif",
+      "sha256": "fa17de99a667fb18cc4afffc08c96c78124cbd1ee9dac356f87b91edc8cf1c17",
+      "bytes": 58289
+    },
+    {
+      "caminho": "_astro/produto-b0bffz7xrr.BSsiA23J_yn7eG.avif",
+      "sha256": "e38ee120a43564c81e0aa8c56a7902fd07e695320d97cdf150819b5e3dacb004",
+      "bytes": 21043
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__2aeXSN.webp",
+      "sha256": "df2c29b3c7d334fdf58feb8510abb8d6e64fcd35af567aaeb375548b9ef2b2b9",
+      "bytes": 119552
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__Z1BB9tC.webp",
+      "sha256": "d8dedc6a2cec8eec3b0b354392ab65202dee93a8511b429857dbc9436fec5e07",
+      "bytes": 18504
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__Z1IEmPt.webp",
+      "sha256": "4af84529c95bb398e84521e7b5f17aecb85cb41cfeae23e04bc234411f3c94b7",
+      "bytes": 41492
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__Z1JqrNb.avif",
+      "sha256": "977315b112a6fdd0e6efe023a82313e82a9e239f69d5f10da97ff71c42aaed20",
+      "bytes": 39716
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__Z1qakf1.webp",
+      "sha256": "ec5b20a257fd36520e06c2c0e1da3df567ef277f8b186c5f89ce29073d2c700e",
+      "bytes": 72864
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__Z2wJHDl.avif",
+      "sha256": "7155aa773728c146561d656b213a81c923ea89fb5c465a4b0816fefc856c9050",
+      "bytes": 63124
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__dMpzC.avif",
+      "sha256": "be321e487fb5a9674ce6d634e656e2f5f12213c46ab3f6ebd33704a27191e78f",
+      "bytes": 22199
+    },
+    {
+      "caminho": "_astro/produto-b0bryj2jw5.CK4sCI6__kPCVt.avif",
+      "sha256": "176e8b6be6b7fdfbd91a177ef9d530246ce8932db0b96bc3602dd74b710f48c7",
+      "bytes": 9479
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_239uPC.webp",
+      "sha256": "1ba123c907a693be1b1a5fd038c1eaa8760ca2b40071cb178884f0f605641cdf",
+      "bytes": 105748
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_2qlW7p.avif",
+      "sha256": "0b467ba490533cc05667b98286404941c813c8fcd9878c70a679b1d8eeeef253",
+      "bytes": 58390
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_ECsIQ.avif",
+      "sha256": "c55dad7f4ee2e28bac3f16ae6e9563e4f74a8656418b27a1b4b83de73bcc797e",
+      "bytes": 10444
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_Z1QvUQm.avif",
+      "sha256": "43bd5f777b52cbfe9c953db933fbeeefb05ed85f853ad4e9ef2f8d271263f7b2",
+      "bytes": 37992
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_Z1hOjGf.webp",
+      "sha256": "4cac5354a36451c1a731eab99ddb1e5b166c352eda5e3fe525dee273aeb69d57",
+      "bytes": 19998
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_Z1oRx36.webp",
+      "sha256": "58aaea7f81140df0bee9c1359c4c9cfee947a4372de46058cbf8e61b16937a7e",
+      "bytes": 40940
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_Z1xfNic.webp",
+      "sha256": "60fb40547c986e68b8ea4e347a008b5484099b03c0db4284092cc8dab3876784",
+      "bytes": 66940
+    },
+    {
+      "caminho": "_astro/produto-b0bzfm42m7.CmYqukY0_xzfn0.avif",
+      "sha256": "99e8881acf6c30c1623ac014ce7fa0a9362a9f477b6a7c39bff7970bc14ddad3",
+      "bytes": 22199
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_16zYso.avif",
+      "sha256": "757809d409ea8e49bffc65154be16660c3dbbd97e6603e2b9ac534cf4385e3da",
+      "bytes": 11506
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_1ENT8x.avif",
+      "sha256": "02948eb8b91c8dd5ba1d07938afb18656ce853b9221d282a45da8381c601bca8",
+      "bytes": 48877
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_1Y51GH.webp",
+      "sha256": "a40b264fa84989d9b49b15bb4dd9265316a6ce8bdd70a0fa8a3cad15cca1164c",
+      "bytes": 86006
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_RuDin.avif",
+      "sha256": "9882fad489cb4eb724861f580190326abff33b70102255902c512e92df40c554",
+      "bytes": 80094
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_YwL6x.avif",
+      "sha256": "5e9c85b24141a5fc66f16c5d625ed35f8a99c231d9bfaa6543e41442d3cae382",
+      "bytes": 26725
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_ZPQMWH.webp",
+      "sha256": "b1a2b4d93a74892f7125965a8658f26beaa8be66f05957521de5ffbb928309d8",
+      "bytes": 21580
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_ZWU1jy.webp",
+      "sha256": "5e7b2c3b71ab19b65b7497572daa5fa8f177ca4613d072a4c50394fc9eeed735",
+      "bytes": 49958
+    },
+    {
+      "caminho": "_astro/produto-b0bzwmtyyl.BCeVSYek_uic1A.webp",
+      "sha256": "ed21554dbf4593748c5e81cab0794d0e63b3cf1738c11b354f7a215e42934c95",
+      "bytes": 148828
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_40O3J.avif",
+      "sha256": "0d4c154c9fbe5dbd677c74f9490b98bbb974177ee548245c52388f899ca78f9c",
+      "bytes": 9443
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_Z1SqXmm.webp",
+      "sha256": "9cea6cfc542f1e7a44564c14d83bed0193fbdc595783285c2fbdd145639e53d0",
+      "bytes": 17802
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_Z1indA8.webp",
+      "sha256": "6b9049001f46d0f600bd62f03336f1fb5f7e36935d70385d0d403ec31593a1e7",
+      "bytes": 111310
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_Z20ubId.webp",
+      "sha256": "f9a5845b4c78dca3a1507191f48da29c7d003458223bcd54c6da14870da69c7a",
+      "bytes": 39134
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_Z32oi7.avif",
+      "sha256": "14ff43f333de84d19d066a97cf7de1aa0e9f70b4bc1e668bfde99d746fdecbf6",
+      "bytes": 21579
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_Z7Qvtb.avif",
+      "sha256": "b5d1889278952139e3afb64f7ff4f9d5bc736d58e22fa452a485a081ed3d41bf",
+      "bytes": 39024
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_ZUaLjl.avif",
+      "sha256": "2e024902f197db759b9d7b763194333f997cb1456b6ed892b66883ed5b7f2511",
+      "bytes": 62968
+    },
+    {
+      "caminho": "_astro/produto-b0d1rjxl4s.Caixw_zM_boB4Y.webp",
+      "sha256": "19884bcbe7483b206f5753549ab88a9e885e7b44e495b6541311322f758aaf8c",
+      "bytes": 66428
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_143stc.webp",
+      "sha256": "b308c650bbbee69e9aeb1b328902efb5c71253678225575ce7147368c08b85b4",
+      "bytes": 23574
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_41vYh.avif",
+      "sha256": "0c0662a7f46e95e90fe2d6ff79520f4a68eaa78852d9993ef3bc0af289d5184a",
+      "bytes": 52940
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_W0f7l.webp",
+      "sha256": "6953f1c24c8d22a4651c87279a1e7d30a95f5c8499b615dbc328c3b7bebf8379",
+      "bytes": 54804
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_Z16ub7F.webp",
+      "sha256": "8544aa357ce1917c84fcc3124f9c91589c5f199b1873e552361b54281490dedf",
+      "bytes": 170692
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_Z23FRTD.avif",
+      "sha256": "d0252be57593126681267d100c3b8f3bbd18cec82f42346aef983a3f5c6d0a86",
+      "bytes": 11882
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_Z2aJ6gu.avif",
+      "sha256": "b00e325de7f2a49fbf367517a7331d9b8011e1fd42b46a57e1cc0dc4cd390b48",
+      "bytes": 28337
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_ZIhIPS.avif",
+      "sha256": "db3486ee70497f6ef362a2021ea1ab5a9660048340d76e8f7c177b55d122652a",
+      "bytes": 86860
+    },
+    {
+      "caminho": "_astro/produto-b0d34nww8y.CQaQyrn4_nhDxr.webp",
+      "sha256": "5c5fdb7492b28b25f81fead6a24e72e518e2d67fa90fd59d6e4911763a43129b",
+      "bytes": 99570
     },
     {
       "caminho": "_astro/produto-b0drvgcvpd.CTn_be3Q.webp",
@@ -2524,19 +3289,124 @@
       "bytes": 119698
     },
     {
-      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-.webp",
-      "sha256": "b9b00d0551879fb2f358673280e7437db67971c840417c88ed2c86e8d5a771f7",
-      "bytes": 128740
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_2fGAJ3.webp",
+      "sha256": "cb7ec167eefdef43adf37ba0c757c111e0050020ec992caae4dff0c6cf6bcee6",
+      "bytes": 119916
     },
     {
-      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c.webp",
-      "sha256": "e785f9ffcfb30d375cd03b00811944e1e2499f63cd161f18a850cf51bca678f8",
-      "bytes": 107652
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_2m3eKp.avif",
+      "sha256": "3217903797fa296b2982395c14dd567641b9070112bb6e8f227d89562c56be25",
+      "bytes": 24097
     },
     {
-      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l.webp",
-      "sha256": "5ffb5edb3a18ab05b3a73efb1e5a2ae51120dad02286ec1dd107c526c7f79b9e",
-      "bytes": 118188
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_2t6s7g.avif",
+      "sha256": "441f49008cfcb80d800f6bb568117fa707746a87845a71a7bba5bedfbc78ff4a",
+      "bytes": 11112
+    },
+    {
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_Z1DXOWV.avif",
+      "sha256": "fb67055d444462c5cb72162d5aa78741c59357cde512cee1f6933ffc7f9b7547",
+      "bytes": 41991
+    },
+    {
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_Z1kHHoL.webp",
+      "sha256": "6afe3971d3e26913a0146e4f5ce57ac11c4f2b3d5bf35bab5d592dd894c775c2",
+      "bytes": 73948
+    },
+    {
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_Z2ri5N6.avif",
+      "sha256": "51bc6292dca3cb4d5a68323739995500846dcadc273c872c66ba215184c9eaf2",
+      "bytes": 65313
+    },
+    {
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_oArkj.webp",
+      "sha256": "c917059080e3a84526021787a9e525353fc91819793b28fe6c803b96f4d6e9ca",
+      "bytes": 46098
+    },
+    {
+      "caminho": "_astro/produto-b0dy2p9f8q.RiiN-_D-_vDEGa.webp",
+      "sha256": "d9b108e09c7164b6761ddd21bdc0c5f8756a0331729b2e30affe79e09040922e",
+      "bytes": 22204
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_25azXL.webp",
+      "sha256": "146664258413c82651e554dc6ab0fb87690047b24245c956446eca3da2ecb56e",
+      "bytes": 38960
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_2cdNkC.webp",
+      "sha256": "3239ade29c38add6f1baddb4834a922cb01f0fd8e926034a8803ce06d758b863",
+      "bytes": 18736
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_Z12yKp4.avif",
+      "sha256": "1bd7308895e7394eb5f8cc2c1dfe2d598d0341618d2f2bc73b650adbb4eebce8",
+      "bytes": 20379
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_Z1aq8Vd.avif",
+      "sha256": "e0cdb8c22c9562dcc43f06028e1e186f74b99d0888e63f59ee2bbe6febb060ea",
+      "bytes": 54379
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_Z1xCAd0.webp",
+      "sha256": "5c19d2517cc44d4d7922347abe854248324b1b6e7637f12ba851351ec212bc9d",
+      "bytes": 100408
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_Z3PKwS.webp",
+      "sha256": "a4f973c6333176581b9f46e01ea7dd5a4610b9d55a28f6864c997f9e6ccd6c4c",
+      "bytes": 63128
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_ZUvx3d.avif",
+      "sha256": "7d25524c952935c088728cbb06a20be132d9d9fd61ea01955e80c189d7b29a54",
+      "bytes": 9775
+    },
+    {
+      "caminho": "_astro/produto-b0f2jmypq9.CJif9m3c_Zn6S63.avif",
+      "sha256": "22b27e071ffc993633ea00fbe2210ca60f2864d631a3c332ad1746898f5c0902",
+      "bytes": 35291
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_2otW8T.avif",
+      "sha256": "f3548838dd4821f5d8dd06e6aca7fcf4befe3b374b4bea41a493a4611765fcc2",
+      "bytes": 22555
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_2vxauK.avif",
+      "sha256": "e4af6e5fb0f9b3f2dd0e5db3a4e770377b61100522d088e5f18197fa305386c6",
+      "bytes": 10317
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_Z1cI2QQ.avif",
+      "sha256": "3ed2b887e786ae52dca97c58217e1398b77ce572ee17145e4fc82e1af29b4b18",
+      "bytes": 61359
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_Z1zUu8D.webp",
+      "sha256": "aeae0cfb2739e692c529a526a26665f162e89a730d90d66228bc6ca48cb8b54c",
+      "bytes": 110900
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_Z68Esw.webp",
+      "sha256": "ac64941fa9a4b870b9aa066525c0165acc20f12eca9179f3e244a7c0f7315a01",
+      "bytes": 68668
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_ZpoM1G.avif",
+      "sha256": "5941b5dd99ddbbb1bad5167672d6731203e2c8d7061fb8de99646a09c617fc7a",
+      "bytes": 39393
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_r29HN.webp",
+      "sha256": "5aa9e76b5733042f8d9d4596e2f16ae45a107200460ba1583bf49bf3ce1c17f2",
+      "bytes": 40984
+    },
+    {
+      "caminho": "_astro/produto-b0fyjckzwc.X-NXES4l_y5n4E.webp",
+      "sha256": "398d6f53952ddb91e135aa45c84f5068f845efa488cc0ee8be694ef7bb527597",
+      "bytes": 19714
     },
     {
       "caminho": "_astro/produto-b0glffpg1c.BbEaJOr9.webp",
@@ -2544,9 +3414,44 @@
       "bytes": 138916
     },
     {
-      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g.webp",
-      "sha256": "f08b1169354520a3176f277c5662005fe9fa5ffac2c42bb8b4c6d693f464d9ec",
-      "bytes": 129516
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_8xp5u.avif",
+      "sha256": "5d974cfb5b7308347f3fa7a25d659b825959c1f6cf653525368a955921d35e85",
+      "bytes": 22862
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_F8qGG.avif",
+      "sha256": "73425af88b77f21664c4b069f583ff9379b17379264e27fb022c4b4491b86b44",
+      "bytes": 41551
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_YoyfQ.webp",
+      "sha256": "0828e9e9b109e52a36a744035f9e394204487508fc29ea866359c6893c89fd60",
+      "bytes": 71292
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_Z1GQ9XK.webp",
+      "sha256": "c3be71fdb75bdc25b71b62e7be9efae07344d49bb08dbc359ffd42621863805d",
+      "bytes": 18532
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_Z1NTnkB.webp",
+      "sha256": "781c05fad1a8791155cc179564d01578d34159eefea77741aa40784eb629aac0",
+      "bytes": 40722
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_Z7aO8t.avif",
+      "sha256": "ee9b083423a443a207585a4b9e49afd7078d5e393d5c5949f1ee9bcb20f42c50",
+      "bytes": 67954
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_Zungpg.webp",
+      "sha256": "d7bc10ebe79958ad5d27f26a8e702924f86c0d125ea1f5756a4d1c179a7a2f0c",
+      "bytes": 119862
+    },
+    {
+      "caminho": "_astro/produto-b0gwlzyg3b.DVqZwt7g_fACrl.avif",
+      "sha256": "65070588ecc4dc86008d1228e741de2d97d8ea5b1754d406ac13f29bcbc46606",
+      "bytes": 9968
     },
     {
       "caminho": "_astro/serra_circular.BXYxtsgz.webp",
@@ -2574,89 +3479,124 @@
       "bytes": 68480
     },
     {
-      "caminho": "_astro/serra_tico_tico.BrBTyxUQ.webp",
-      "sha256": "be12498e3d359f02401c14c69bffc468e839b5ba4d4c81dc12a087fafe90aa49",
-      "bytes": 114192
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_1BTMwg.avif",
+      "sha256": "24109d6050e29b9c4d1fa9ef9dee2203e3f832019273184efb239a4e6c757569",
+      "bytes": 53291
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_1lsI1X.avif",
+      "sha256": "c701de8babf2a40c2fa10a6eb7c97cd62360bdc230575e218468dc30f5d11a1f",
+      "bytes": 30481
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_1o3l6c.webp",
+      "sha256": "8c69fdf3c5930ab01bb2c0d20edcb4487d26c485a092919335a0e205c0d570bc",
+      "bytes": 106186
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_1s0gtm.avif",
+      "sha256": "fbca435497bd4f542796ddb84dc7e5c173e5e83b05380cf8faf923af18dd361b",
+      "bytes": 15972
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_2u4bFU.webp",
+      "sha256": "6060c0804f88142c58786c483378fbe5e4c8bc575b42a25391af25f2e2a74ddf",
+      "bytes": 58116
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_8t3Pb.webp",
+      "sha256": "ee19e5e4ee34d7961e7eca57359a6284c7fcf4eaa64f1eb7d329bba31f13b9f5",
+      "bytes": 13794
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_Z1GPc1h.avif",
+      "sha256": "34a3b2362db194847690055b710acd69780ffee60c98ae27ad2f6fa2537335a0",
+      "bytes": 7153
+    },
+    {
+      "caminho": "_astro/serra_tico_tico.BrBTyxUQ_Z1LRBt7.webp",
+      "sha256": "a96f3320191c54c1c6fa63919e05f0d8cbd64f9f7188e8d3a140e7b609a32c9c",
+      "bytes": 31474
     },
     {
       "caminho": "bateria-2ah-ou-4ah-parafusadeira/index.html",
-      "sha256": "7aa187f83083d4066c1c6f8446855db5508858d9dcef297bf3feb7c14047b7b7",
-      "bytes": 34567
+      "sha256": "e4b42336b79c6e6fbbd62b20ef8db729bb3acada63912a9904b0264506e687ad",
+      "bytes": 35125
     },
     {
       "caminho": "bateria-parafusadeira-serve-em-outra-marca/index.html",
-      "sha256": "0b1f22465d731159c9859be1225e28feeb44a1eec895cee944fb92f95eb81d6d",
-      "bytes": 58064
+      "sha256": "e9583151ef24d9c681b006ffe1ad1a09753973bdfee433a86e0ac35eb96a00d1",
+      "bytes": 47209
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "02d427e1f69bfb7c4505e5c1b2ca635b24962fbb29f5bfaebfaf36e996ecafc8",
-      "bytes": 13428
+      "sha256": "1f6492965954003fe375b491e4daf5ecf314b6bcae242584b6c1699fab576c14",
+      "bytes": 13457
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
-      "sha256": "8c960ce8536a9523ef5c2eefd4a1dedf7d23300dd82c23c8f101cf7fd99d0b2f",
-      "bytes": 33152
+      "sha256": "2945faaef0069de11e4ae6bd3d1f3e335d87d2592cbc4931acac684bbc26b9b1",
+      "bytes": 33039
     },
     {
       "caminho": "bosch-gbh-2-24-d-e-bom/index.html",
-      "sha256": "051361ac7ffb4c896e87e2c68d310e15177b198af525157e7c22e69986a75311",
-      "bytes": 31869
+      "sha256": "0d043084aaeaa67b2a45d738e9af5fb2d3fc15ddbfea7ef89d18ab325cfaeaa8",
+      "bytes": 35469
     },
     {
       "caminho": "bosch-gds-18v-350-vale-a-pena/index.html",
-      "sha256": "f75e2401071cc864bbe49cdff9cdb6c3486b6ba90333cdd7dfde6f8dc02232b7",
-      "bytes": 38760
+      "sha256": "ef6bf8689b20b8424b546c3634e5aff048fedef4d3fa4b0142f6f0a68d55f407",
+      "bytes": 42914
     },
     {
       "caminho": "bosch-gsb-550-re-e-boa/index.html",
-      "sha256": "5d8ade446c1a68a87ad95bb232b35bbe2651d929bfac4ab90b0047add72fa285",
-      "bytes": 35825
+      "sha256": "b1e3d1b1ab3135d743dc7a375f74491e6884848d02d9e18d53d06545cfe468ba",
+      "bytes": 35378
     },
     {
       "caminho": "bosch-ou-makita-parafusadeira/index.html",
-      "sha256": "1f74352f7ae4468c15e99e7b4d57d7fb4a073c33ceeaa050d4be7bbb7b61e134",
-      "bytes": 40241
+      "sha256": "7912c5fd42f772511556aeb607d1e987a435937ce9a4dc925b017e14f2ec0ada",
+      "bytes": 38181
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
-      "sha256": "51c30107d9f92b7ad32755adff22492a90638d9c602940a5734f6ac4ecd4315a",
-      "bytes": 50171
+      "sha256": "dbe02b67eb2a5f4f9f074d8935a548051890c5d6bd50fac893bf71825fd1f2f5",
+      "bytes": 44334
     },
     {
       "caminho": "broca-ideal-para-furar-ferro/index.html",
-      "sha256": "501d4e2583aabfeb714bb8172e85481c6c1245414c3533536d78cef662fc45fe",
-      "bytes": 49256
+      "sha256": "1b936e395627d2fe8ae39c1779367b5baf4b316fd5234227c8244f0e6b262d0e",
+      "bytes": 47085
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "0787d3c7995baab74c4fb548f0db4e10bab43d43a3bb5bb317418c8b41515566",
-      "bytes": 65537
+      "sha256": "5f164617e5208d5179ceb1727957308dad9ee4a5f3e0dcd3b0072656245f703f",
+      "bytes": 48270
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
-      "sha256": "7471216484cc404f905ac1faab402997531ef1c069fead35b159550f4ea92582",
-      "bytes": 39977
+      "sha256": "eb86f3ac22784ce0081da9c6cf3614e4dd82b4ace12a5006f4c3bac8147101a5",
+      "bytes": 33902
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "03f4730efcc4a7187fa1a87d9364bd429530e797206ec441b1c15813279ea1d3",
-      "bytes": 64510
+      "sha256": "97ef09e49769be96c69e3887c20b32c1f6fe70c39e82432381c7aac455ced2fa",
+      "bytes": 69469
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
-      "sha256": "be68a1b6607644e6201b5feda3f35837c22d3f6161d5e3f4688bb9f091d4852f",
-      "bytes": 59139
+      "sha256": "7ca6d160891068d4e519b6e48a0ec9244f548e40dd326d377aba714d6d296e5b",
+      "bytes": 58897
     },
     {
       "caminho": "como-escolher-furadeira-para-concreto/index.html",
-      "sha256": "51b23acf623613034a747de628392afaddb8fe79dd2bfdfdb19b402c51c7d93c",
-      "bytes": 50755
+      "sha256": "ad43af1bc737c34fe4f4fd8ec24d9d896a270df496928bea37a03582ad2cf219",
+      "bytes": 54212
     },
     {
       "caminho": "como-escolher-serra-tico-tico/index.html",
-      "sha256": "b84f64dabe4e5e7d2deb09c6e5a76c182186b9c818aa195cb86803796caa8ba2",
-      "bytes": 47861
+      "sha256": "058ccc19001e43c0ad5f2fc78e8b0d37ed27510bb19ffe8e0338efe33410622a",
+      "bytes": 48745
     },
     {
       "caminho": "como-trabalhamos/index.html",
@@ -2680,33 +3620,33 @@
     },
     {
       "caminho": "disco-de-corte-diferencas-entre-tipos/index.html",
-      "sha256": "7203aaaa4dd23efd18537e8ae79c6160714a3a1244d64f0119259cd648349191",
-      "bytes": 55767
+      "sha256": "6ad4ab64905bbcb80249481d914c5289db17aaacaebf32b8957f06a61258b38a",
+      "bytes": 52909
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "99cec0c506d547361110954e3c1cb74901a9d4ed946c54155a68de5f74d2970a",
-      "bytes": 41386
+      "sha256": "32ee4ac7bf4abb616fa44eeacde8e0de7bfd124ef2a594c2ed4550e38e827e94",
+      "bytes": 38570
     },
     {
       "caminho": "esmerilhadeira-bosch-gws-850-e-boa/index.html",
-      "sha256": "4c7c569527a57cf58234fc19f803cf757a04756d94a94e81b61e79800b6e05eb",
-      "bytes": 34812
+      "sha256": "7ba42094b07897cda6173e2549acf6ce59f4313193cc055bb67fe555357dbb8f",
+      "bytes": 37035
     },
     {
       "caminho": "esmerilhadeira-ou-lixadeira/index.html",
-      "sha256": "c8987b1578e7f8f7c832b4070f681be3ad49930bf90f9c9ce4de19d99432db22",
-      "bytes": 52089
+      "sha256": "97fc9e03db49f9f59fa8550b311aa0761cb71a03b54ed3068d99059335711769",
+      "bytes": 58421
     },
     {
       "caminho": "esmerilhadeira-para-que-serve/index.html",
-      "sha256": "6aa95f518342524216565faee315015b6ee0e305a1278fae3a57d3944e29282c",
-      "bytes": 53161
+      "sha256": "15c682302707bef5f624f1aaa690c4aad4f9a4d8c7f88ad79fd156f28d6ddf0e",
+      "bytes": 57177
     },
     {
       "caminho": "esmerilhadeira-qual-a-melhor/index.html",
-      "sha256": "699090165b6cc5f7b461bdcccbeac992f2c18a2afb22cbc0e2e4180bcb94ead8",
-      "bytes": 53399
+      "sha256": "6888c92cd2af2436627cbe157ab003a0a45cb668d5590dec588bcec3bead82e3",
+      "bytes": 57800
     },
     {
       "caminho": "favicon.svg",
@@ -2715,33 +3655,33 @@
     },
     {
       "caminho": "furadeira-110v-ou-220v-qual-escolher/index.html",
-      "sha256": "922d89adbc0788fc8d4462d1a633f7caf9e804ea3173d67a80d734ee3fbff99a",
-      "bytes": 36683
+      "sha256": "f76f3ad031141b7ac4fac20ecd5316b4025af94d6cf6f1b162214c7c009144c6",
+      "bytes": 43554
     },
     {
       "caminho": "furadeira-com-fio-ou-a-bateria/index.html",
-      "sha256": "c3ade15429a195684c7ef3561d5a67dd7570382b0dab2ff5f0a84fa419ab5715",
-      "bytes": 40625
+      "sha256": "45baaebdecbcf4e0cce2966f26c6f4f5032ef74c45025c55fe3e77174fb4538e",
+      "bytes": 42300
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
-      "sha256": "db94d9f65d1f207d72907cccda71b3781c1734740f3dc89549e52a528deb5b77",
-      "bytes": 62597
+      "sha256": "11a93a1ed9d92c7b4cb0dc4300b59178d06d317a7abc39925789fd9733b12fdf",
+      "bytes": 64352
     },
     {
       "caminho": "furadeira-makita-hp0300-e-boa/index.html",
-      "sha256": "b86fbbcc29990548bd27fc94fe7ff1c2ade4d3a903b2e066ab855fa9896539ee",
-      "bytes": 33073
+      "sha256": "adcb597625710eb760e44c1475b50d63e7e9b4387d4f22177897441d03ed3d1d",
+      "bytes": 32761
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
-      "sha256": "477bb4662c9ef142385ef304334c6d966b3aa6c569addb1113af9b248afda4bd",
-      "bytes": 46427
+      "sha256": "ab53b5c8e157dcaa3c4c11ddd8adf84aa2393c0896b2ba5135fcc7c943ff14e3",
+      "bytes": 40699
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "85107a460f53cfbfbff2af1ce2e4146cf95297fd8563772524aca62eb7dbf1d3",
-      "bytes": 107735
+      "sha256": "e178ec1ed7256ff62066b3d8b9c9dbb978a6b81ead5f3b3e603170fa7d215ea9",
+      "bytes": 107694
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2990,68 +3930,68 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "c1825e4980af8048128fbb93bf906346a180c272a465fdb8192c35918a14abdc",
-      "bytes": 132105
+      "sha256": "1a1a76a1366aa585cc4fe7aab6c0fad2f6d6809141140c344622bd91d286f4b2",
+      "bytes": 131316
     },
     {
       "caminho": "lixadeira-orbital-roto-orbital-ou-treme-treme-qual-escolher/index.html",
-      "sha256": "f114897a62b641a4c87d2e588d07a4dc3b9e0b141ee11530ec420da17375ca0a",
-      "bytes": 45834
+      "sha256": "7c5719a21c4d2ca9d1a447da747dbb579a00b896bc4a067eb5947c9c130ca7b0",
+      "bytes": 47778
     },
     {
       "caminho": "makita-dhp482z-ferramenta-avulsa-bateria-parafusadeira-furadeira-impacto-v/index.html",
-      "sha256": "9ef5b01c3b7bc76ac47e596b892c91ad4565f79868fb319a1c69506f55c08e1d",
-      "bytes": 34057
+      "sha256": "480310d53223d6ab75a5b46e678acf057e4e43a314b5c241f69f4fe3a393b40f",
+      "bytes": 33990
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
-      "sha256": "f43b3328666d95adbdbff0e3606756a7285339302f104477cd53c3a0a03cc63c",
-      "bytes": 49733
+      "sha256": "0d8c7068969b4cf9a1c9601c87a24149b67543112c483cdbb5916a5653760efb",
+      "bytes": 51368
     },
     {
       "caminho": "martelete-combinado-rompedor-demolidor/index.html",
-      "sha256": "02fd65107e12077f5a7a6ee718aabc699c186e45b846182513c17bc4cbd65646",
-      "bytes": 46524
+      "sha256": "fd8c41f221f7cc5b640b2a1d8788efa6de9a70944423f2222d5209ef3975329b",
+      "bytes": 53578
     },
     {
       "caminho": "nm-chave-de-impacto/index.html",
-      "sha256": "12b619f0dfbde81e6acecfa3af3accf486dddd5394eb99c1ee33f5d039640013",
-      "bytes": 53209
+      "sha256": "ffb8cb5be6f1f3f54ae349d7b75d8f91053e5c57a127438d8f76028bdb867a7d",
+      "bytes": 56956
     },
     {
       "caminho": "o-que-e-serra-policorte-e-para-que-serve/index.html",
-      "sha256": "9d40e64c1d3236496143f7197c51fcb5f21a82713364a766565821790573041e",
-      "bytes": 40209
+      "sha256": "78fce0313e3c69efbfbb9a3e384b06a3afb2de124aed37c3fdf6c8c45968a771",
+      "bytes": 40270
     },
     {
       "caminho": "parafusadeira-12v-ou-18v/index.html",
-      "sha256": "da43197bb23b2f719455ba6c983bca3ed8a9185e7d286e0ee89a4f7e6d04eee2",
-      "bytes": 46986
+      "sha256": "c8c0a5f3eb830f3da704511030e292ad2522f8bbd29e3af420aafda94a7c7953",
+      "bytes": 41848
     },
     {
       "caminho": "parafusadeira-brushless-ou-com-escovas/index.html",
-      "sha256": "76c2507b71df81fa6f6f8d9a308512933e63bda9a8dd8bf1042000598392979e",
-      "bytes": 53280
+      "sha256": "bddcd6b4451b68aa888cbece9a8d303e1dfdbbd8692830f4d4e737b9a9746df1",
+      "bytes": 42525
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
-      "sha256": "67e1f057692e200aba49657206a60971af6407e5a8a3264bd3d192a9f519c1fc",
-      "bytes": 57475
+      "sha256": "4f2418f4c7a87724a5e4d77bab71e72a5d9817e14687056db3115ec823f12993",
+      "bytes": 52218
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
-      "sha256": "ec08bcd19247911124500676f09d1286726e7087c4e225e3be9b950172a93ec0",
-      "bytes": 33117
+      "sha256": "91a3584a2e2a0f67846a21f89a1d764f767e9435b984f3a18239b17b399ab31c",
+      "bytes": 32996
     },
     {
       "caminho": "parafusadeira-para-drywall-precisa-de-uma-especifica/index.html",
-      "sha256": "40da63460760f78eedb96be4945c8252fdb6f96857342661c56e3dd3810be946",
-      "bytes": 49330
+      "sha256": "a99e2b5162b716915b1fe35a157ee2269e9d1a833e6f51adefaa69e2ba528757",
+      "bytes": 43525
     },
     {
       "caminho": "parafusadeira-para-montar-moveis-como-escolher/index.html",
-      "sha256": "c34ec08e3a1b8d18eee21453f49f0492f9c8ea0c853cbe398820229b4f09dcc1",
-      "bytes": 60728
+      "sha256": "f67f2ae836f05491a727419133a5e34586b05aeaa8f9dee9d0360c7a76fd1f55",
+      "bytes": 55163
     },
     {
       "caminho": "privacidade/index.html",
@@ -3060,23 +4000,23 @@
     },
     {
       "caminho": "qual-chave-de-impacto-a-bateria-mais-forte/index.html",
-      "sha256": "0c1d0caf5cdc0373ad2c06e268880fd5d3aa29b60f9ed4fdc75f494d11a8b469",
-      "bytes": 49645
+      "sha256": "ea6f42f0e5cf03334dd3438712c3ed686115c37c48d52439d76cc3c8efecb979",
+      "bytes": 52968
     },
     {
       "caminho": "qual-disco-de-corte-para-ceramica/index.html",
-      "sha256": "aea8543a86b2bc0269510595407d17872b36bcf0bd6eba2e665c5ffcd72ac2a6",
-      "bytes": 52380
+      "sha256": "842ad5aa67a1c05582a3c8af51cd9233d20d20491e25b7cf7114c29d9601b8a1",
+      "bytes": 46692
     },
     {
       "caminho": "qual-potencia-escolher-para-furadeira/index.html",
-      "sha256": "0db00096ab735459c7815bd4951247cdcc3e187aeae91faf3714e9a85001ddcc",
-      "bytes": 63329
+      "sha256": "435f6353bc39d0a8093bb213ee21c6eff79284c1d9aae22840014f333ad5b579",
+      "bytes": 58657
     },
     {
       "caminho": "qual-serra-circular-comprar/index.html",
-      "sha256": "baf4a6e74b6262cbc7ed0b2ba47f74e9005b82fc51df52013bc4773cba358b77",
-      "bytes": 49030
+      "sha256": "548871ca75db710bf7eba2dfd4e4f3fe9dd3fcab8e2d04b039b2ef83345e6039",
+      "bytes": 50098
     },
     {
       "caminho": "robots.txt",
@@ -3085,52 +4025,52 @@
     },
     {
       "caminho": "serra-circular-makita-hs7010-e-boa/index.html",
-      "sha256": "44a94db06903d6d43f193562ba531ecfc73016f794d6b3468eb75b2c4a89add9",
-      "bytes": 30258
+      "sha256": "d3b724fda0152e5834e7db6312cf7ef45ea72989a4778b8eb25d80389e8b6485",
+      "bytes": 31448
     },
     {
       "caminho": "serra-de-esquadria-para-que-serve/index.html",
-      "sha256": "4804de9d03a36821f4ff5274f3e4af552a5c23040cceb1061ba22ffd95bb1f8a",
-      "bytes": 53238
+      "sha256": "71c9b500317d253e58b3396e44eec083711d6e0ec824ff4bb0cb6a2d309aaeac",
+      "bytes": 55573
     },
     {
       "caminho": "serra-marmore-bosch-gdc-150-titan-e-boa/index.html",
-      "sha256": "65b8ad32e054ef21e761c92e41ff80bbff985008e0e8136bcd85c2d4439c9121",
-      "bytes": 34307
+      "sha256": "15089164304721d15bba8edd9bd84383f1074f35515db7c1a8768d3e2fa0e70e",
+      "bytes": 37107
     },
     {
       "caminho": "serra-marmore-e-a-mesma-coisa-que-makita/index.html",
-      "sha256": "b5ea36890645870e74fa4cd1bcf98069bb4e320b2da4fc91a71a39745152ed83",
-      "bytes": 39567
+      "sha256": "9c9b2c297365fce44d10b627e89f22a2f82edd62543c10fa5de258d3b7985741",
+      "bytes": 42262
     },
     {
       "caminho": "serra-marmore-mais-leve-qual-escolher/index.html",
-      "sha256": "c20e50b1b71035eaf9c407efa328f2c3c6960789089109f56b90a6e0ed2a54b9",
-      "bytes": 41024
+      "sha256": "996b956ce3eec068c4041ac23b38cd61b4d8b5496e76cc7616df0d085e7913b7",
+      "bytes": 45081
     },
     {
       "caminho": "serra-marmore-ou-esmerilhadeira-qual-escolher/index.html",
-      "sha256": "b1e48e13a55863495748a71762aabd94be6cda9e1a763fcf6ce3b7f9ed01b846",
-      "bytes": 52494
+      "sha256": "a92ddcf716a3ea2f11c67c57d3d55f3da629e03f8ed31550edbda7fb367a6ac0",
+      "bytes": 58088
     },
     {
       "caminho": "serra-marmore-tamanhos-e-diferencas/index.html",
-      "sha256": "043d3b780611de2936bf3486bfbc8bfed1983149dd29c0cc5eed45fbb4768437",
-      "bytes": 39609
+      "sha256": "3c60a12cc0f6804d1a262be0ac8083314a97a7eba246e80815f685fd1eb55024",
+      "bytes": 42883
     },
     {
       "caminho": "serra-sabre-makita-m4501kb-e-boa/index.html",
-      "sha256": "2aaa880b5739fc5402764061d85ff924fb11ded4d552f60d3915556d93f37494",
-      "bytes": 33662
+      "sha256": "cbf8ad7bfc4d0d9171d77c5ee0b7456953a99a939d283218d64f9c5ebe4015ff",
+      "bytes": 34535
     },
     {
       "caminho": "serra-tico-tico-ou-serra-sabre-qual-escolher/index.html",
-      "sha256": "07156a9da96b21e2a1d67c156014436f2623f41404173e7e816a8594b1cc6998",
-      "bytes": 41265
+      "sha256": "5cc7bce95fd027a3219bdc69487bffee0122acc6921fdeab68e18f39103403ce",
+      "bytes": 45059
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "18b27cff8ffe5fc351b26b90a2d05e6e78986744d1abccdcc68c27173c66c3fa",
+      "sha256": "f59fd9acbfb94a8bb84564ffac8d8d640be4bc1e07fe89bd45906b1259964068",
       "bytes": 7476
     },
     {
@@ -3140,33 +4080,33 @@
     },
     {
       "caminho": "tamanhos-de-disco-de-corte/index.html",
-      "sha256": "7d7103e92de8100993606428c1673e0be851e68a9aa927edfcb6b29324c6b235",
-      "bytes": 43182
+      "sha256": "542bad92a0924982800a7cc8ef296544fb79774c1ac3bd83160dd46df34d6d2e",
+      "bytes": 58753
     },
     {
       "caminho": "tipos-de-brocas/index.html",
-      "sha256": "59b7a3029825ffd364abcd2531086249ca4e6de582f26f5cef66bbd29188376a",
-      "bytes": 60892
+      "sha256": "6a3afafb20a7b302682399aabc25eb20011bad2fcf47c06d8dc416e7ac757960",
+      "bytes": 57462
     },
     {
       "caminho": "tipos-de-disco-para-serra-marmore-como-escolher/index.html",
-      "sha256": "e73e4a077e8b1cf15ac44af5090f5a3e49dbd9cb689f90f2fd628df0ae271ddb",
-      "bytes": 50282
+      "sha256": "b80120ba8eda66870e03f30f560ed2322269ec7377e540b7eabe305f7ce85b13",
+      "bytes": 46786
     },
     {
       "caminho": "tipos-de-serra-sabre/index.html",
-      "sha256": "3be35aa3000ffa0751fd82ce61d721beccfca8ed587fcd7419760d79fe162e3d",
-      "bytes": 57683
+      "sha256": "64ce5ca7d7efbf1a747e24cd8ded374f89ff17714fe84d29d017e9825dea10bf",
+      "bytes": 62665
     },
     {
       "caminho": "torque-nm-parafusadeira/index.html",
-      "sha256": "82ef7d26ac396a98e9d5b850862d94ab89607d0524b958bc79b52e6e4bacccd5",
-      "bytes": 58403
+      "sha256": "3b25a2c1aa2a650034c20a662ddde99d44d854d97841b65f72ebc954082cd78c",
+      "bytes": 56306
     },
     {
       "caminho": "velocidade-1-ou-2-da-parafusadeira-quando-usar-cada-uma/index.html",
-      "sha256": "7543473bc98c4ee84b004af5969c4de238927b0aa9edf7f16bc8959e2193c6d5",
-      "bytes": 51097
+      "sha256": "878c388c5906824d9c14965fba444c9a50d259bda515a2c93cae34c8c79f5090",
+      "bytes": 44246
     }
   ],
   "rollback": "republicar o V1 a partir de 642004d (ou o ZIP do V1 gerado por scripts/artefato-v1.sh); ver docs/V2-DEPLOY.md"
