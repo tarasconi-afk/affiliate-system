@@ -1,6 +1,6 @@
 {
-  "commit": "83a7d5648e1e9e125564142b3041ddf8b8abca85",
-  "gerado_em": "2026-12-28T10:38:15.062Z",
+  "commit": "979db8e73c3d98402b2f2bc807e18ab9837787de",
+  "gerado_em": "2026-12-28T13:28:48.240Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -47,7 +47,7 @@
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 83a7d56 + npm ci"
+      "msg": "checkout limpo de 979db8e + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-83a7d56.zip",
-    "sha256": "56562b89a3d9c28f9d234f97ce9173da3246aee0d8a65185e808a86871da4f3d",
+    "arquivo": "ferramenta-clara-v2-979db8e.zip",
+    "sha256": "55e3ba5534abb8e648ffd5b5ebb16ac1c15f36596de24939e7141b65dfb0c4d4",
     "arquivos": 567
   },
   "arquivos": [
@@ -2594,8 +2594,8 @@
     },
     {
       "caminho": "black-friday/index.html",
-      "sha256": "87823e16d5c1b8577ca3c0f2e3e2fd76c756176feae84decf03d9b02eaf4054a",
-      "bytes": 13486
+      "sha256": "4d4b12c39ff589c48f0ea7aaa8f364ad20c8c865a38a2a0a9030e1c35fda2776",
+      "bytes": 13493
     },
     {
       "caminho": "bosch-185-li-gsb/index.html",
@@ -2619,8 +2619,8 @@
     },
     {
       "caminho": "bosch-ou-makita-parafusadeira/index.html",
-      "sha256": "731d5d9d4a005d30e08c7312f83b8a1944ff838b3d4f8acdaed84dcfb241f8fe",
-      "bytes": 40187
+      "sha256": "f98b7e927026949e7ff21764c9491035b7eb4a8e32b4e0288d9304e495d530a9",
+      "bytes": 40192
     },
     {
       "caminho": "broca-escalonada-para-que-serve-e-quando-usar/index.html",
@@ -2634,8 +2634,8 @@
     },
     {
       "caminho": "broca-ideal-para-furar-parede/index.html",
-      "sha256": "13c681c14c93c0cf6163a2416640c312a5db3f33aa4b6a27e720b886c204023a",
-      "bytes": 65635
+      "sha256": "b4ce16a7ebf540c99e3c1162cb4bca279954a162cde98c20082feb3a14322214",
+      "bytes": 65694
     },
     {
       "caminho": "broca-para-porcelanato-diamantada-ou-videa-com-ou-sem-agua/index.html",
@@ -2644,8 +2644,8 @@
     },
     {
       "caminho": "chave-de-impacto-ou-parafusadeira-qual-escolher/index.html",
-      "sha256": "8a328abafc9765517f4f561058eca47fe798344cbb3d3a27599f5fb21095f8c5",
-      "bytes": 64584
+      "sha256": "245dd5fe03aeb48983cf311fc5e992fda608a0f9e13637dd405479e323558d86",
+      "bytes": 64589
     },
     {
       "caminho": "como-escolher-furadeira/index.html",
@@ -2744,8 +2744,8 @@
     },
     {
       "caminho": "guias/index.html",
-      "sha256": "b0ac6895d8522d3e5e401d4c656146ede3d0d72461e1f407af03efd510404bf4",
-      "bytes": 107728
+      "sha256": "f8afddf26c65605af5c96180b5ebe323fc771c8bc2c3e0a2a3bf92b4ecc4daea",
+      "bytes": 107735
     },
     {
       "caminho": "images/bosch-12v-cc-1600.webp",
@@ -2994,7 +2994,7 @@
     },
     {
       "caminho": "index.html",
-      "sha256": "8d9192be9003afc89cf2011d5dced36a3f02dd9f58829c9550f15de4996212e1",
+      "sha256": "8deaeaf39219e7138281f3bca31c87801a3903225031e57dad188942be5d75f4",
       "bytes": 132105
     },
     {
@@ -3039,8 +3039,8 @@
     },
     {
       "caminho": "parafusadeira-com-ou-sem-impacto/index.html",
-      "sha256": "61a301cb70a5bf334640ae93cd9174181e39f42d96bfeb57cfe12bad572f8ca3",
-      "bytes": 57510
+      "sha256": "a54e3b706a8466116096a22295e77e4987e4cb2ff480aa4f02a3865b681557d1",
+      "bytes": 57537
     },
     {
       "caminho": "parafusadeira-dewalt-dcd777-vale-a-pena/index.html",
@@ -3134,7 +3134,7 @@
     },
     {
       "caminho": "sitemap.xml",
-      "sha256": "4e14b2868185b351aac67361a53f5b0e9311851a1f19dbc57b02332604ae5eba",
+      "sha256": "18b27cff8ffe5fc351b26b90a2d05e6e78986744d1abccdcc68c27173c66c3fa",
       "bytes": 7476
     },
     {
