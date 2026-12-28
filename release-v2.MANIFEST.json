@@ -1,6 +1,6 @@
 {
-  "commit": "42bd66e2c249bba42e86d21f4ecbb2570bc5d036",
-  "gerado_em": "2026-12-27T15:38:20.020Z",
+  "commit": "83a7d5648e1e9e125564142b3041ddf8b8abca85",
+  "gerado_em": "2026-12-28T10:38:15.062Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 32.8 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 31.6 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 42bd66e + npm ci"
+      "msg": "checkout limpo de 83a7d56 + npm ci"
     },
     {
       "estado": "PASS",
@@ -332,8 +332,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-42bd66e.zip",
-    "sha256": "569f4d16d8c1af57403f378a499497dfd19ec342b5ef93f359716290e27acb4a",
+    "arquivo": "ferramenta-clara-v2-83a7d56.zip",
+    "sha256": "56562b89a3d9c28f9d234f97ce9173da3246aee0d8a65185e808a86871da4f3d",
     "arquivos": 567
   },
   "arquivos": [
@@ -2689,8 +2689,8 @@
     },
     {
       "caminho": "disco-de-corte-para-ferro-qual-escolher/index.html",
-      "sha256": "a57c0c2a65aac7f8ea25f5341f353014a6c9d1e6561cae9c9fc19c0eb4acea05",
-      "bytes": 42107
+      "sha256": "8f1b1f2f6f43c2d059e67497b1a0ec18b6fb08eb55f223c162bd1e13d3d78e23",
+      "bytes": 41473
     },
     {
       "caminho": "esmerilhadeira-bosch-gws-850-e-boa/index.html",
