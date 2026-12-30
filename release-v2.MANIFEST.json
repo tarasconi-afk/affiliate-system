@@ -1,6 +1,6 @@
 {
-  "commit": "a816aaf7c47dc7f9c2f4233699be6e554acfc310",
-  "gerado_em": "2026-12-29T10:39:11.114Z",
+  "commit": "a47180e0971e65bad2ca58c8e61dadf1dc9c9876",
+  "gerado_em": "2026-12-30T10:38:34.121Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 30.2 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 28.9 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de a816aaf + npm ci"
+      "msg": "checkout limpo de a47180e + npm ci"
     },
     {
       "estado": "PASS",
@@ -264,8 +264,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-a816aaf.zip",
-    "sha256": "d52492c225cc211370bfa912e4713d00fa4fb1043436f196f91dfd1c5789a214",
+    "arquivo": "ferramenta-clara-v2-a47180e.zip",
+    "sha256": "f7ed81b280048562566ed3a3ea8fd2b9b43efc0667eacdeb79771c89dc10e57c",
     "arquivos": 768
   },
   "arquivos": [
@@ -3666,8 +3666,8 @@
     },
     {
       "caminho": "furadeira-de-impacto-ou-martelete/index.html",
-      "sha256": "0ac3f618b5a9c9b5a10bd45400fef4b639995e81fcd9dd03e7aca699500c1808",
-      "bytes": 59065
+      "sha256": "f1c245e98d25a2f3035d62f7f2e884d17f5846f68e3a3000f0139d92f656b860",
+      "bytes": 60001
     },
     {
       "caminho": "furadeira-makita-hp0300-e-boa/index.html",
