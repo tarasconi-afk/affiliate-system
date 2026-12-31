@@ -1,6 +1,6 @@
 {
-  "commit": "a47180e0971e65bad2ca58c8e61dadf1dc9c9876",
-  "gerado_em": "2026-12-30T10:38:34.121Z",
+  "commit": "aecafa722c0b7ac8d18b24af4f4a2a1aa8f975fe",
+  "gerado_em": "2026-12-31T10:38:03.996Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 28.9 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 27.6 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de a47180e + npm ci"
+      "msg": "checkout limpo de aecafa7 + npm ci"
     },
     {
       "estado": "PASS",
@@ -264,8 +264,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-a47180e.zip",
-    "sha256": "f7ed81b280048562566ed3a3ea8fd2b9b43efc0667eacdeb79771c89dc10e57c",
+    "arquivo": "ferramenta-clara-v2-aecafa7.zip",
+    "sha256": "0106c8829fb723c23a9f67627f18d70022257fc257ce1ee6a96e1091018ffe4f",
     "arquivos": 768
   },
   "arquivos": [
@@ -3676,8 +3676,8 @@
     },
     {
       "caminho": "furadeira-ou-parafusadeira/index.html",
-      "sha256": "f7b5532b8cf86bd1eca6807f0e1759ebafb5dbe4246c5794bb1f7d0780a9e319",
-      "bytes": 40335
+      "sha256": "e3564774d3ff35eaf0e900c389eae510a267e196738e7ee87661946adac81dfd",
+      "bytes": 41280
     },
     {
       "caminho": "guias/index.html",
