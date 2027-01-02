@@ -1,6 +1,6 @@
 {
-  "commit": "99383577ed9f1278a88a0e82938cf44ff02fcc61",
-  "gerado_em": "2027-01-01T10:38:32.401Z",
+  "commit": "1093476bf0137a53abe41741165bb5be671a4ec1",
+  "gerado_em": "2027-01-02T10:38:43.140Z",
   "node": "22.23.2",
   "ambiente": {
     "SITE_INDEXABLE": "true",
@@ -43,11 +43,11 @@
     },
     {
       "estado": "PASS",
-      "msg": "disco livre na pasta temporária: 26.3 GB (mínimo 3)"
+      "msg": "disco livre na pasta temporária: 24.9 GB (mínimo 3)"
     },
     {
       "estado": "PASS",
-      "msg": "checkout limpo de 9938357 + npm ci"
+      "msg": "checkout limpo de 1093476 + npm ci"
     },
     {
       "estado": "PASS",
@@ -264,8 +264,8 @@
   ],
   "sitemap_urls": 64,
   "artefato": {
-    "arquivo": "ferramenta-clara-v2-9938357.zip",
-    "sha256": "65d7dee9ccbe094d051c4a4434732563a613a3fc592c17e1a12f77b748ece5cd",
+    "arquivo": "ferramenta-clara-v2-1093476.zip",
+    "sha256": "0833b2696b2d8cec6733b75ee180a0d7d87e525d782736f64efe6570389ee0ec",
     "arquivos": 768
   },
   "arquivos": [
@@ -3941,8 +3941,8 @@
     },
     {
       "caminho": "makita-dhp482z-ferramenta-avulsa-bateria-parafusadeira-furadeira-impacto-v/index.html",
-      "sha256": "d500f60a400fe60bd7a45b769e69e3a778238078639135acc4ffe3e85d3b516d",
-      "bytes": 35870
+      "sha256": "fe245924c5632cc865426861e45c4e224046afde0637b0668f72d9ad90ce2988",
+      "bytes": 36492
     },
     {
       "caminho": "mandril-10mm-ou-13mm/index.html",
